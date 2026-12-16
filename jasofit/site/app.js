@@ -2,7 +2,7 @@
   var C = window.JF, mode = "write", last = "", $ = function(id){ return document.getElementById(id); };
   var LBL = { write: "AI로 작성하기", revise: "AI 첨삭 받기", interview: "예상질문 뽑기" };
   // 입력값 기억
-  ["company","role","question","limit","experiences","draft"].forEach(function(k){
+  ["company","role","question","limit","experiences","draft","posting"].forEach(function(k){
     var v = localStorage.getItem("jf_"+k); if (v) $(k).value = v;
     $(k).addEventListener("input", function(){ localStorage.setItem("jf_"+k, $(k).value); if (k==="draft") dc(); });
   });
@@ -20,6 +20,9 @@
   document.querySelectorAll(".fl").forEach(function(e){ e.textContent = C.freeLimit; });
   document.querySelectorAll(".pl").forEach(function(e){ e.textContent = C.proLimit; });
   $("price").textContent = C.price;
+  $("price7").textContent = C.price7 || "4,900원";
+  if (C.checkoutUrl7) $("buy7").href = C.checkoutUrl7; else $("weekPlan").classList.add("hide");
+  if ($("posting").value) $("postBox").open = true;
   if (C.checkoutUrl) $("buy").href = C.checkoutUrl; else { $("buy").textContent = "오픈 준비 중"; $("buy").removeAttribute("href"); $("buy").style.opacity = .6; }
   var lic = localStorage.getItem("jf_lic") || ""; $("lic").value = lic;
   $("licSave").onclick = function(){ lic = $("lic").value.trim(); localStorage.setItem("jf_lic", lic); status(true); };
@@ -49,7 +52,7 @@
     e.preventDefault();
     var body = { mode: mode, company: $("company").value, role: $("role").value, question: $("question").value,
       limit: +$("limit").value || 0, withSpaces: document.querySelector("input[name=sp]:checked").value === "1",
-      experiences: $("experiences").value, draft: $("draft").value };
+      experiences: $("experiences").value, draft: $("draft").value, posting: $("posting").value };
     $("err").classList.add("hide"); $("go").disabled = true;
     $("go").innerHTML = '<span class="spin"></span>AI가 작성 중입니다 (20~60초)';
     api(body).then(function(j){
@@ -63,7 +66,7 @@
     .finally(function(){ $("go").disabled = false; $("go").textContent = LBL[mode]; });
   };
   $("copy").onclick = function(){
-    var t = last; if (t.indexOf("===수정본===") > -1) t = t.split("===수정본===").pop().trim();
+    var t = last; if (t.indexOf("===수정본===") > -1) t = t.split("===수정본===").pop(); t = t.split("===공고 키워드 매칭===")[0].trim();
     navigator.clipboard.writeText(t).then(function(){ $("copy").textContent = "복사됨 ✓"; setTimeout(function(){ $("copy").textContent = "복사"; }, 1500); });
   };
 })();

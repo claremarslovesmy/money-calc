@@ -95,19 +95,21 @@ type Input = {
   mode: "write" | "revise" | "interview";
   company?: string; role?: string; question?: string;
   limit?: number; withSpaces?: boolean;
-  experiences?: string; draft?: string;
+  experiences?: string; draft?: string; posting?: string;
 };
 
 function clip(s: unknown, n: number) { return String(s ?? "").slice(0, n).trim(); }
 
 function buildPrompt(x: Input) {
-  const head = `[지원 회사] ${x.company || "미입력"}\n[지원 직무] ${x.role || "미입력"}\n[문항] ${x.question || "미입력"}`;
+  const head = `[지원 회사] ${x.company || "미입력"}\n[지원 직무] ${x.role || "미입력"}\n[문항] ${x.question || "미입력"}` +
+    (x.posting ? `\n[채용공고 원문]\n${x.posting}\n(채용공고의 담당 업무·자격 요건·우대 사항에서 핵심 역량 키워드를 뽑아, 지원자의 실제 경험과 연결되는 것만 자연스럽게 반영하세요.)` : "");
+  const kw = x.posting ? `\n===공고 키워드 매칭===\n공고의 핵심 키워드 5~8개를 뽑아, 각각 글에 반영됨/미반영으로 표시하고 미반영 키워드는 어떤 경험으로 보강하면 좋을지 한 줄씩.` : "";
   const lim = x.limit ? `${x.limit}자(${x.withSpaces ? "공백 포함" : "공백 제외"})` : "";
   if (x.mode === "write") {
     return `${head}\n[글자수 제한] ${lim || "700자(공백 포함)"}\n[지원자 경험·소재]\n${x.experiences}\n\n위 정보로 이 문항에 대한 자기소개서 답변을 작성하세요.
 - 첫 줄에 [소제목]을 대괄호로 붙입니다.
 - 분량은 글자수 제한의 90~100% 사이로 맞춥니다. 절대 초과하지 않습니다.
-- 답변 본문만 출력하고 다른 설명은 붙이지 않습니다.`;
+- 답변 본문만 출력하고 다른 설명은 붙이지 않습니다.` + (x.posting ? `\n- 답변 다음 줄에 아래 형식을 덧붙입니다.${kw}` : "");
   }
   if (x.mode === "revise") {
     return `${head}\n[글자수 제한] ${lim || "원문 분량 유지"}\n[지원자 원문]\n${x.draft}\n\n다음 형식으로 첨삭하세요.
@@ -116,7 +118,7 @@ function buildPrompt(x: Input) {
 ===고칠 점===
 가장 중요한 순서로 3~5개. 원문 문장을 인용하고 왜, 어떻게 고칠지.
 ===수정본===
-[소제목]을 붙인 수정본. 원문의 사실만 사용하고, 글자수 제한이 있으면 90~100% 사이로 맞춥니다.`;
+[소제목]을 붙인 수정본. 원문의 사실만 사용하고, 글자수 제한이 있으면 90~100% 사이로 맞춥니다.${kw}`;
   }
   return `${head}\n[자기소개서]\n${x.draft}\n\n이 자기소개서를 읽은 면접관이 실제로 물어볼 예상 질문 10개를 만드세요.
 각 질문마다 다음 형식으로 씁니다.
@@ -124,6 +126,11 @@ Q1. 질문
 의도: 면접관이 확인하려는 것 한 줄
 답변 방향: 자기소개서 내용을 근거로 한 답변 뼈대 2~3문장
 꼬리질문: 이어질 질문 1개`;
+}
+
+function bodyOf(text: string, mode: string) {
+  const b = mode === "revise" ? (text.split("===수정본===")[1] ?? text) : text;
+  return b.split("===공고 키워드 매칭===")[0];
 }
 
 async function callClaude(client: Anthropic, user: string, prev?: string, fix?: string) {
@@ -170,7 +177,7 @@ Deno.serve(async (req) => {
   x = {
     mode: x.mode, company: clip(x.company, 60), role: clip(x.role, 60), question: clip(x.question, 400),
     limit: Math.min(Math.max(Math.round(Number(x.limit) || 0), 0), 3000), withSpaces: x.withSpaces !== false,
-    experiences: clip(x.experiences, 3000), draft: clip(x.draft, 5000),
+    experiences: clip(x.experiences, 3000), draft: clip(x.draft, 5000), posting: clip(x.posting, 4000),
   };
   if (x.mode === "write" && x.experiences!.length < 20) return out(400, { error: "경험·소재를 20자 이상 입력해 주세요." });
   if (x.mode !== "write" && x.draft!.length < 50) return out(400, { error: "자기소개서 원문을 50자 이상 입력해 주세요." });
@@ -203,14 +210,14 @@ Deno.serve(async (req) => {
     // 글자수 정밀 맞춤 (작성/첨삭 모드): 범위를 벗어나면 최대 2회 다시 맞춤
     if (x.limit && x.mode !== "interview") {
       for (let i = 0; i < 2; i++) {
-        const body = x.mode === "revise" ? (text.split("===수정본===")[1] ?? text) : text;
+        const body = bodyOf(text, x.mode);
         const n = countChars(body.trim(), x.withSpaces!);
         if (n <= x.limit && n >= Math.floor(x.limit * 0.88)) break;
-        const fix = `${x.mode === "revise" ? "수정본" : "답변"} 분량이 ${n}자(${x.withSpaces ? "공백 포함" : "공백 제외"})입니다. 제한은 ${x.limit}자입니다. ${n > x.limit ? "내용의 핵심을 유지하며 줄여서" : "구체적 근거를 보강해 늘려서"} ${Math.floor(x.limit * 0.93)}자 안팎으로 맞추고, 같은 형식으로 전체를 다시 출력하세요.`;
+        const fix = `${x.mode === "revise" ? "수정본" : "답변"} 분량이 ${n}자(${x.withSpaces ? "공백 포함" : "공백 제외"})입니다. 제한은 ${x.limit}자입니다. ${n > x.limit ? "내용의 핵심을 유지하며 줄여서" : "구체적 근거를 보강해 늘려서"} ${Math.floor(x.limit * 0.93)}자 안팎으로 맞추고, 같은 형식으로 전체를 다시 출력하세요. 글자수는 "===공고 키워드 매칭===" 앞의 본문만 셉니다.`;
         text = await callClaude(client, prompt, text, fix);
       }
     }
-    const body = x.mode === "revise" ? (text.split("===수정본===")[1] ?? text) : text;
+    const body = bodyOf(text, x.mode);
     return out(200, {
       text, plan, used, limit,
       chars: x.mode === "interview" ? null : { withSpaces: countChars(body.trim(), true), noSpaces: countChars(body.trim(), false) },

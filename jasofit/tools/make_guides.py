@@ -54,13 +54,22 @@ def page(slug, short, title, desc, steps, avoid, struct):
 <a class="btn" href="../">AI로 {e(short)} 쓰기 →</a></section>
 <section class="card"><h2 style="margin-top:0;font-size:18px">다른 문항 가이드</h2><div class="badges">{others}</div></section>
 </main><div id="ftr"></div><script>window.JF_BASE="../";</script><script src="../common.js"></script></body></html>'''
-for g in G:
+def build():
+  for g in G:
     open(os.path.join(OUT, g[0] + ".html"), "w").write(page(*g))
-idx = "".join(f'<a class="card" style="display:block;text-decoration:none;color:inherit" href="./{s}.html"><b>{e(t)}</b><div class="meta">{e(d)}</div></a>' for s, n, t, d, *_ in G)
-open(os.path.join(OUT, "index.html"), "w").write(f'''<!DOCTYPE html>
+  idx = "".join(f'<a class="card" style="display:block;text-decoration:none;color:inherit" href="./{s}.html"><b>{e(t)}</b><div class="meta">{e(d)}</div></a>' for s, n, t, d, *_ in G)
+  open(os.path.join(OUT, "index.html"), "w").write(f'''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>자소서 문항별 작성 가이드 | 자소서핏</title><meta name="description" content="지원동기, 성장과정, 성격 장단점, 직무역량, 갈등 해결, 입사 후 포부까지 자주 나오는 자소서 문항별 작성법과 추천 구조.">
 <link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="../style.css"><script src="../config.js"></script></head>
-<body><div id="hdr"></div><main class="wrap"><section class="hero"><h1>자소서 문항별 작성 가이드</h1><p>자주 나오는 문항 6가지의 작성 순서, 피해야 할 표현, 추천 구조.</p></section>{idx}</main>
+<body><div id="hdr"></div><main class="wrap"><section class="hero"><h1>자소서 문항별 작성 가이드</h1><p>자주 나오는 문항과 직무별로 작성 순서, 피해야 할 표현, 추천 구조를 정리했습니다.</p></section>{idx}</main>
 <div id="ftr"></div><script>window.JF_BASE="../";</script><script src="../common.js"></script></body></html>''')
-print("ok", len(G))
+  print("ok", len(G))
+
+if __name__ == "__main__":
+    try:
+        from make_role_guides import R
+        G += R
+    except ImportError:
+        pass
+    build()

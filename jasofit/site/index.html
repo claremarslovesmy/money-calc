@@ -18,7 +18,7 @@
   <section class="hero">
     <h1>내 경험만 넣으면,<br>글자수에 딱 맞는 자소서가 나옵니다</h1>
     <p>회사·직무·문항에 맞춰 쓰고, 항목별 점수로 첨삭하고, 면접 예상질문까지 뽑아 드립니다.</p>
-    <div class="badges"><span class="badge">글자수 자동 맞춤 (공백 포함/제외)</span><span class="badge">경험을 지어내지 않음</span><span class="badge">회원가입 없이 하루 2회 무료</span></div>
+    <div class="badges"><span class="badge">글자수 자동 맞춤 (공백 포함/제외)</span><span class="badge">채용공고 키워드 반영</span><span class="badge">경험을 지어내지 않음</span><span class="badge">회원가입 없이 하루 2회 무료</span></div>
   </section>
 
   <section class="card">
@@ -34,6 +34,10 @@
       </div>
       <label for="question">자소서 문항</label>
       <input type="text" id="question" maxlength="400" placeholder="예: 본인이 이룬 가장 도전적인 성과와 그 과정에서 배운 점을 기술하시오.">
+      <details class="m-write m-revise" id="postBox" style="margin-top:14px">
+        <summary style="cursor:pointer;font-weight:600;font-size:14px">채용공고 붙여 넣기 <small style="font-weight:400;color:var(--sub)">(선택, 공고 키워드에 맞춰 쓰고 빠진 키워드를 알려 드려요)</small></summary>
+        <textarea id="posting" maxlength="4000" style="min-height:110px;margin-top:8px" placeholder="채용공고의 담당 업무, 자격 요건, 우대 사항을 복사해 붙여 넣으세요."></textarea>
+      </details>
       <div class="m-write m-revise">
         <label>글자수 제한 <small>(비우면 제한 없음)</small></label>
         <div class="inline">
@@ -57,6 +61,7 @@
     </form>
   </section>
 
+
   <section class="card hide" id="result">
     <div class="inline" style="justify-content:space-between">
       <h2 style="margin:0;font-size:18px">결과</h2>
@@ -66,10 +71,20 @@
     <div class="out" id="out"></div>
     <p class="meta">AI 결과는 초안입니다. [ ] 표시는 직접 채워 넣고, 사실과 다른 부분이 없는지 꼭 확인하세요.</p>
   </section>
+  <section class="card" id="sample">
+    <h2 style="margin-top:0;font-size:18px">이렇게 나옵니다 <small class="meta" style="font-weight:400">(예시 입력으로 만든 결과 예시)</small></h2>
+    <div class="row">
+      <div><div class="meta"><b>입력</b> · 식품회사 / 영업관리 / "직무 관련 성과 경험" / 500자(공백 포함)</div>
+        <div class="out" style="background:#fafbfd;border-radius:10px;padding:12px;font-size:14px">카페 아르바이트 1년. 재고를 수기로 관리해서 우유·디저트 폐기가 많았음. 요일별 판매량을 엑셀로 정리해 발주표를 만듦. 3개월 후 폐기율 30% 감소, 점장님이 다른 2개 매장에도 적용함.</div></div>
+      <div><div class="meta"><b>결과</b> · 공백 포함 468자</div>
+        <div class="out" style="background:#f2f5ff;border-radius:10px;padding:12px;font-size:14px">[판매 데이터로 폐기율 30%를 줄인 발주표]
+카페에서 1년간 일하며 판매 데이터로 발주 방식을 바꿔 폐기율을 30% 줄였습니다. 당시 매장은 재고를 수기로 관리해, 유통기한이 짧은 우유와 디저트가 매주 버려졌습니다. 저는 문제가 '감'에 의존한 발주에 있다고 보고, 3개월치 영수증을 요일별 품목 판매량으로 엑셀에 정리했습니다. 이를 바탕으로 요일마다 적정 발주량을 정한 발주표를 만들어 점장님께 제안했고, 매일 마감 때 실제 판매량을 기록하며 수치를 보정했습니다. 그 결과 3개월 만에 폐기율이 30% 줄었고, 점장님의 추천으로 같은 브랜드 2개 매장에도 이 발주표가 적용되었습니다. 이 경험으로 숫자에서 문제의 원인을 찾고, 현장에서 바로 쓸 수 있는 도구로 바꾸는 일의 가치를 배웠습니다. 영업관리 직무에서도 거래처별 판매 데이터를 꾸준히 기록·분석해 적정 재고와 발주를 제안하고, 거래처의 손실을 줄이는 영업관리자가 되겠습니다.</div></div>
+    </div>
+  </section>
 
   <section class="card" id="pricing">
     <h2 style="margin-top:0">요금</h2>
-    <div class="plans">
+    <div class="plans" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
       <div class="plan">
         <h3>무료</h3><div class="price">0원</div>
         <ul><li>하루 <span class="fl">2</span>회 (작성·첨삭·면접질문 합산)</li><li>회원가입 없음</li><li>글자수 세기 무제한</li></ul>
@@ -78,9 +93,14 @@
         <h3>프로</h3><div class="price" id="price">월 9,900원</div>
         <ul><li>한 달 <span class="pl">60</span>회</li><li>여러 회사·문항 동시 준비</li><li>언제든 해지, 다음 결제부터 청구 안 됨</li></ul>
         <a class="btn block" id="buy" href="#" target="_blank" rel="noopener">프로 시작하기</a>
-        <p class="meta">결제 후 메일로 받은 <b>이용권 키</b>를 아래에 입력하면 바로 적용됩니다.</p>
+      </div>
+      <div class="plan" id="weekPlan">
+        <h3>7일 이용권</h3><div class="price" id="price7">4,900원</div>
+        <ul><li>7일 동안 프로와 같은 기능</li><li>자동 결제 없음, 한 번만 결제</li><li>공채 마감 직전에 딱 필요할 때</li></ul>
+        <a class="btn block ghost" id="buy7" href="#" target="_blank" rel="noopener">7일권 사기</a>
       </div>
     </div>
+    <p class="meta">결제 후 메일로 받은 <b>이용권 키</b>를 아래에 입력하면 바로 적용됩니다.</p>
     <label for="lic">이용권 키</label>
     <div class="inline"><input type="text" id="lic" placeholder="결제 후 받은 키를 붙여 넣으세요" style="flex:1;min-width:220px"><button class="btn ghost" id="licSave" type="button">적용</button></div>
     <div class="meta" id="licMsg"></div>
