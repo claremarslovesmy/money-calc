@@ -42,14 +42,15 @@
     },
     {
       "q": "usb hub",
+      "search": [
+        "usb hub",
+        "type c hub",
+        "docking station"
+      ],
       "any": [
         "hub",
         "docking",
-        "dock",
-        "splitter"
-      ],
-      "all": [
-        "usb"
+        "dock"
       ],
       "none": [
         "car",
@@ -61,7 +62,8 @@
         "audio",
         "headphone",
         "cooling",
-        "rack"
+        "rack",
+        "bracket"
       ]
     },
     {
@@ -80,15 +82,16 @@
     },
     {
       "q": "travel adapter",
+      "search": [
+        "travel adapter",
+        "universal travel plug"
+      ],
       "all": [
         "adapter"
       ],
       "any": [
         "travel",
-        "universal",
-        "plug",
-        "converter",
-        "conversion"
+        "universal"
       ],
       "none": [
         "cable",
@@ -98,7 +101,10 @@
         "remote",
         "wifi",
         "audio",
-        "bluetooth"
+        "bluetooth",
+        "hdmi",
+        "vga",
+        "tv"
       ]
     },
     {
@@ -116,12 +122,15 @@
     },
     {
       "q": "desk lamp",
+      "search": [
+        "desk lamp",
+        "led reading lamp"
+      ],
       "all": [
         "lamp"
       ],
       "any": [
         "desk",
-        "table",
         "reading",
         "study",
         "office"
@@ -141,7 +150,10 @@
         "crystal",
         "moon",
         "lava",
-        "cartoon"
+        "cartoon",
+        "night",
+        "mushroom",
+        "bedside"
       ]
     },
     {
@@ -156,6 +168,10 @@
     },
     {
       "q": "bluetooth keyboard",
+      "search": [
+        "bluetooth keyboard",
+        "wireless keyboard"
+      ],
       "all": [
         "keyboard"
       ],
@@ -312,7 +328,8 @@
     ],
     "searchSize": 50,
     "maxShipUsd": 12,
-    "maxPriceUsd": 79.99
+    "maxPriceUsd": 79.99,
+    "searchPages": 3
   },
   "pricing": {
     "markup": 2,

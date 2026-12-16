@@ -59,8 +59,8 @@ export class CJ {
     if (r.result === false || (r.code && r.code !== 200)) throw new Error(`CJ ${pathq}: ${r.code} ${r.message}`);
     return r.data;
   }
-  search(keyWord, size = 20) {
-    const q = new URLSearchParams({ keyWord, page: '1', size: String(size), orderBy: '1', sort: 'desc', countryCode: 'CN' });
+  search(keyWord, size = 20, page = 1) {
+    const q = new URLSearchParams({ keyWord, page: String(page), size: String(size), orderBy: '1', sort: 'desc', countryCode: 'CN' });
     return this.call('GET', `product/listV2?${q}`);
   }
   detail(pid) { return this.call('GET', `product/query?pid=${encodeURIComponent(pid)}`); }

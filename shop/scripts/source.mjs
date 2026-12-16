@@ -28,11 +28,19 @@ function relevant(name, n) {
 
 for (const n of cfg.niche) {
   const kw = n.q;
-  let list = [];
-  try {
-    const d = await cj.search(kw, s.searchSize || 50);
-    list = (d.content || []).flatMap((c) => c.productList || []);
-  } catch (e) { console.warn(`search "${kw}" failed: ${e.message}`); continue; }
+  // The supplier's search is loose, so each category reads several result pages and phrasings.
+  const list = [];
+  for (const query of n.search || [kw]) {
+    for (let page = 1; page <= (s.searchPages || 1); page++) {
+      try {
+        const d = await cj.search(query, s.searchSize || 50, page);
+        const got = (d.content || []).flatMap((c) => c.productList || []);
+        list.push(...got);
+        if (got.length < (s.searchSize || 50)) break;
+      } catch (e) { console.warn(`search "${query}" page ${page} failed: ${e.message}`); break; }
+    }
+  }
+  if (!list.length) continue;
 
   let taken = 0;
   for (const item of list) {
