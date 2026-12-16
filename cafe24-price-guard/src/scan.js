@@ -62,8 +62,14 @@ export async function scanAll({ store, client, notify, now = new Date(), log = c
       const mall = store.getMall(mallId);
       if (pending.length && notify && mall.alert_email) {
         const names = Object.fromEntries((r.alerts ?? []).map((a) => [a.id, a.product_name]));
-        await notify(mall.alert_email, alertEmail(mallId, pending.map((a) => ({ ...a, product_name: names[a.id] }))));
-        store.markNotified(pending.map((a) => a.id), now.toISOString());
+        // 발송에 실패하면 표시하지 않고 두었다가 다음 점검 때 다시 보낸다.
+        try {
+          await notify(mall.alert_email, alertEmail(mallId, pending.map((a) => ({ ...a, product_name: names[a.id] }))));
+          store.markNotified(pending.map((a) => a.id), now.toISOString());
+        } catch (e) {
+          results[mallId].mailError = e.message;
+          log.error?.(`[mail] ${mallId}: ${e.message}`);
+        }
       }
     } catch (e) {
       // 운영자가 앱을 지웠거나 토큰이 만료된 경우. 한 쇼핑몰의 실패가 다른 쇼핑몰 점검을 막지 않게 한다.

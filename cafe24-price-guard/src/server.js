@@ -7,6 +7,7 @@ import { openStore } from './store.js';
 import { createClient, authorizeUrl, isValidMallId } from './cafe24.js';
 import { scanAll, scanMall } from './scan.js';
 import { DEFAULT_SETTINGS } from './rules.js';
+import { createResendNotifier } from './mail.js';
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -156,5 +157,9 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const store = openStore(process.env.DB_PATH ?? './data.sqlite', { tokenSecret: need('TOKEN_SECRET') });
   const client = createClient({ clientId: config.clientId, clientSecret: need('CAFE24_CLIENT_SECRET') });
   const port = Number(process.env.PORT ?? 8080);
-  http.createServer(createApp({ store, client, config })).listen(port, () => console.log(`listening on ${port}`));
+  // 메일 설정이 없으면 알림은 화면에만 쌓인다.
+  const notify = process.env.RESEND_API_KEY && process.env.MAIL_FROM
+    ? createResendNotifier({ apiKey: process.env.RESEND_API_KEY, from: process.env.MAIL_FROM })
+    : undefined;
+  http.createServer(createApp({ store, client, config, notify })).listen(port, () => console.log(`listening on ${port}`));
 }
