@@ -30,5 +30,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # deploy-pages sometimes looks for the artifact before GitHub lists it and fails the run.
+      - name: Wait for the uploaded artifact to be listed
+        run: sleep 30
       - id: d
         uses: actions/deploy-pages@v4
