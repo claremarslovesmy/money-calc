@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>퇴직금 계산기 2027 | 입사일·퇴사일로 예상 퇴직금 계산</title><meta name="description" content="입사일, 퇴사일, 월급, 상여금을 입력하면 평균임금 기준 예상 퇴직금을 계산합니다.">
+<meta property="og:title" content="퇴직금 계산기 2027 | 입사일·퇴사일로 예상 퇴직금 계산"><meta property="og:description" content="입사일, 퇴사일, 월급, 상여금을 입력하면 평균임금 기준 예상 퇴직금을 계산합니다."><meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="calc.js"></script>
+</head><body><script src="common.js"></script>
+<main>
+<h1>퇴직금 계산기</h1><p class="lead">1년 이상 근무했다면 받을 수 있는 퇴직금을 계산해 보세요.</p>
+<div class="card"><div class="row"><div><label>입사일</label><input id="s" type="date" value="2022-01-03"></div><div><label>퇴사일 (마지막 근무일)</label><input id="e" type="date" value="2026-12-31"></div></div>
+<label>최근 3개월 월평균 급여 (세전)</label><input id="w" data-money inputmode="numeric" value="3,000,000">
+<div class="row"><div><label>연간 상여금</label><input id="b" data-money inputmode="numeric" value="0"></div><div><label>연차수당 (연간)</label><input id="l" data-money inputmode="numeric" value="0"></div></div>
+<button onclick="run()">계산하기</button></div>
+<div class="card" id="out" style="display:none"></div><div class="ad"></div>
+<article class="card"><h2>퇴직금 계산 공식</h2><p>퇴직금 = 1일 평균임금 × 30일 × (재직일수 ÷ 365). 1일 평균임금은 퇴직 전 3개월 동안 받은 임금 총액(상여금·연차수당은 3/12 반영)을 그 기간의 총 일수로 나눈 값입니다. 계속근로기간이 1년 이상이고 주 15시간 이상 근무했다면 받을 수 있습니다. 퇴직소득세는 별도로 원천징수됩니다.</p></article></main>
+<script>function run(){var r=CALC.severance({start:document.getElementById("s").value,end:document.getElementById("e").value,monthly:num("w"),bonus:num("b"),leavePay:num("l")});
+var o=document.getElementById("out");o.style.display="block";o.innerHTML=r.eligible?'<div>예상 퇴직금 (세전)</div><div class="big">'+won(r.amount)+'</div><table><tr><td>재직일수</td><td>'+r.days.toLocaleString()+'일</td></tr><tr><td>1일 평균임금</td><td>'+won(r.avgDaily)+'</td></tr></table>':'<div class="big">퇴직금 대상 아님</div><p>재직기간이 '+r.days+'일로 1년(365일) 미만입니다.</p>'}run();</script></body></html>
