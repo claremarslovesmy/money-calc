@@ -15,31 +15,60 @@
       ],
       "none": [
         "car",
-        "bed"
+        "bed",
+        "phone",
+        "mount",
+        "clip",
+        "tablet"
       ]
     },
     {
-      "q": "portable monitor",
+      "q": "laptop sleeve",
       "all": [
-        "portable",
-        "monitor"
+        "laptop"
+      ],
+      "any": [
+        "sleeve",
+        "bag",
+        "case"
+      ],
+      "none": [
+        "stand",
+        "school",
+        "kid",
+        "women",
+        "girl"
+      ]
+    },
+    {
+      "q": "usb hub",
+      "any": [
+        "hub",
+        "docking",
+        "dock",
+        "splitter"
       ],
       "none": [
         "car",
-        "camera",
-        "baby",
-        "blood",
-        "heart"
+        "bike",
+        "bicycle",
+        "wheel",
+        "motor",
+        "cigarette",
+        "audio",
+        "headphone"
       ]
     },
     {
-      "q": "usb c hub",
+      "q": "mouse pad",
       "all": [
-        "hub"
+        "mouse",
+        "pad"
       ],
-      "any": [
-        "usb",
-        "type"
+      "none": [
+        "anime",
+        "sexy",
+        "girl"
       ]
     },
     {
@@ -49,13 +78,16 @@
       ],
       "any": [
         "travel",
-        "universal",
-        "plug"
+        "universal"
       ],
       "none": [
         "cable",
         "headphone",
-        "car"
+        "car",
+        "smart",
+        "socket",
+        "remote",
+        "wifi"
       ]
     },
     {
@@ -76,6 +108,20 @@
       "all": [
         "desk",
         "lamp"
+      ],
+      "none": [
+        "halloween",
+        "skull",
+        "flower",
+        "rose",
+        "fairy",
+        "cat",
+        "night",
+        "wedding",
+        "atmosphere",
+        "christmas",
+        "gift",
+        "party"
       ]
     },
     {
@@ -96,17 +142,25 @@
       "any": [
         "bluetooth",
         "wireless"
+      ],
+      "none": [
+        "remote",
+        "mouse",
+        "handle",
+        "gamepad",
+        "air",
+        "tv",
+        "chat",
+        "piano"
       ]
     },
     {
       "q": "wireless earbuds",
       "any": [
-        "earbuds",
+        "earbud",
         "earphone",
-        "earphones",
         "headset",
-        "headphone",
-        "headphones"
+        "headphone"
       ],
       "none": [
         "adapter",
@@ -119,12 +173,23 @@
       "all": [
         "backpack"
       ],
+      "any": [
+        "travel",
+        "laptop",
+        "business"
+      ],
       "none": [
         "pet",
         "dog",
         "cat",
-        "kids",
-        "school"
+        "kid",
+        "school",
+        "schoolbag",
+        "women",
+        "girl",
+        "messenger",
+        "shoulder",
+        "riding"
       ]
     },
     {
@@ -150,7 +215,14 @@
         "car",
         "bike",
         "bicycle",
-        "motorcycle"
+        "motorcycle",
+        "case",
+        "charger",
+        "audio",
+        "bluetooth",
+        "speaker",
+        "watch",
+        "laptop"
       ]
     }
   ],
@@ -207,14 +279,17 @@
       "power bank",
       "powerbank",
       "lithium",
-      "battery pack"
+      "battery pack",
+      "xboxone",
+      "halloween",
+      "christmas"
     ],
     "searchSize": 50,
     "maxShipUsd": 12,
     "maxPriceUsd": 79.99
   },
   "pricing": {
-    "markup": 2.0,
+    "markup": 2,
     "minProfitUsd": 7,
     "paypalPct": 0.054,
     "paypalFixedUsd": 0.49,

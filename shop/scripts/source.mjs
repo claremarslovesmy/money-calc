@@ -16,11 +16,14 @@ const firstPart = (str) => String(str || '').split(/[;,]/)[0].trim();
 const days = (aging) => Math.max(...String(aging || '99').split('-').map(Number).filter(Number.isFinite));
 
 const titles = new Set();
+// Words are compared without a plural ending, so "pets" is caught by "pet" and "earbuds" by "earbud".
+const stem = (x) => (x.length > 3 ? x.replace(/(es|s)$/, '') : x);
 const words = (name) => String(name || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().split(' ');
 // A product must actually be the thing the keyword names: CJ search returns loose matches.
 function relevant(name, n) {
-  const w = new Set(words(name));
-  return (n.all || []).every((x) => w.has(x)) && (!n.any || n.any.some((x) => w.has(x))) && !(n.none || []).some((x) => w.has(x));
+  const w = new Set(words(name).map(stem));
+  const has = (x) => w.has(stem(x));
+  return (n.all || []).every(has) && (!n.any || n.any.some(has)) && !(n.none || []).some(has);
 }
 
 for (const n of cfg.niche) {
@@ -92,5 +95,9 @@ function blocked(name) {
   return (cfg.sourcing.blockWords || []).some((w) => t.includes(` ${w} `));
 }
 function slugify(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60); }
-function cleanTitle(s) { return String(s).replace(/\s+/g, ' ').trim().slice(0, 90); }
+// Supplier titles carry filler ("Best-selling") and holes where a brand name was removed ("Compatible With ,").
+function cleanTitle(s) {
+  return String(s).replace(/best[- ]selling/gi, ' ').replace(/(compatible with|suitable for)\s*(?=[,.]|$)/gi, ' ')
+    .replace(/\s+([,.])/g, '$1').replace(/^[\s,.-]+/, '').replace(/\s+/g, ' ').trim().slice(0, 90);
+}
 function stripHtml(s) { return s.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim(); }
