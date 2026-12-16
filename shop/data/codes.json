@@ -1502,5 +1502,637 @@
     "variant": "White-No Rotate",
     "price": 20.99,
     "logisticName": "Yunexpress CN to US"
+  },
+  "1YkBh1": {
+    "vid": "1959882763194646529",
+    "pid": "1959882763077206018",
+    "title": "Laptop Stand Heat Dissipation Height Adjustable Suspended Foldable Portable Support Stand ",
+    "variant": "Black",
+    "price": 30.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "P31Lue": {
+    "vid": "2508270727211626200",
+    "pid": "2508270727211626000",
+    "title": "Laptop Stand Desktop Aluminum Alloy Heat Dissipation",
+    "variant": "Silver",
+    "price": 42.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "4Eg4y-": {
+    "vid": "1768540960029413376",
+    "pid": "1768540959958110208",
+    "title": "Smart Home Socket Remote European And British Standard Power Plug Adapter",
+    "variant": "White EU",
+    "price": 26.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "alfztM": {
+    "vid": "1768540960079745024",
+    "pid": "1768540959958110208",
+    "title": "Smart Home Socket Remote European And British Standard Power Plug Adapter",
+    "variant": "White UK",
+    "price": 26.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "H5kHLR": {
+    "vid": "2504291132561623500",
+    "pid": "1768540959958110208",
+    "title": "Smart Home Socket Remote European And British Standard Power Plug Adapter",
+    "variant": "White US",
+    "price": 27.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "z8Rqss": {
+    "vid": "2510090635081612600",
+    "pid": "2510090635081612400",
+    "title": "Halloween Lava Stone Skull Lamp Skull Desk Lamp With Spooky Led Light For Halloween Party ",
+    "variant": "A1",
+    "price": 37.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "U_RNYT": {
+    "vid": "2510090635081612800",
+    "pid": "2510090635081612400",
+    "title": "Halloween Lava Stone Skull Lamp Skull Desk Lamp With Spooky Led Light For Halloween Party ",
+    "variant": "B1",
+    "price": 37.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "dMy16z": {
+    "vid": "2410200318111610900",
+    "pid": "2410200318111610100",
+    "title": "Nightstand Lamp Cat Paw Desk Lamp 3 Brightness Dimmable Rechargeable Tap Lamp Atmosphere L",
+    "variant": "Lamp",
+    "price": 31.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "vy_RlP": {
+    "vid": "2410200318111611100",
+    "pid": "2410200318111610100",
+    "title": "Nightstand Lamp Cat Paw Desk Lamp 3 Brightness Dimmable Rechargeable Tap Lamp Atmosphere L",
+    "variant": "Suit 1",
+    "price": 31.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "gLvVGb": {
+    "vid": "2410200318111611300",
+    "pid": "2410200318111610100",
+    "title": "Nightstand Lamp Cat Paw Desk Lamp 3 Brightness Dimmable Rechargeable Tap Lamp Atmosphere L",
+    "variant": "Suit 2",
+    "price": 31.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "NGWKEk": {
+    "vid": "2410200318111611400",
+    "pid": "2410200318111610100",
+    "title": "Nightstand Lamp Cat Paw Desk Lamp 3 Brightness Dimmable Rechargeable Tap Lamp Atmosphere L",
+    "variant": "Suit 3",
+    "price": 31.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "JcDJeK": {
+    "vid": "2410200318111611600",
+    "pid": "2410200318111610100",
+    "title": "Nightstand Lamp Cat Paw Desk Lamp 3 Brightness Dimmable Rechargeable Tap Lamp Atmosphere L",
+    "variant": "Suit 4",
+    "price": 31.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "t2z2qu": {
+    "vid": "1588953401738670080",
+    "pid": "1588953401667366912",
+    "title": "Plastic 3 In 1 Wireless Charger Stand Fast",
+    "variant": "Black-Without wireless charging",
+    "price": 24.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "0yb9D4": {
+    "vid": "1588953401742864384",
+    "pid": "1588953401667366912",
+    "title": "Plastic 3 In 1 Wireless Charger Stand Fast",
+    "variant": "Black-With wireless fast charging",
+    "price": 30.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "G6zhAl": {
+    "vid": "1588953401742864385",
+    "pid": "1588953401667366912",
+    "title": "Plastic 3 In 1 Wireless Charger Stand Fast",
+    "variant": "White-Without wireless charging",
+    "price": 24.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "k-BQkz": {
+    "vid": "1588953401747058688",
+    "pid": "1588953401667366912",
+    "title": "Plastic 3 In 1 Wireless Charger Stand Fast",
+    "variant": "White-With wireless fast charging",
+    "price": 30.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "_7_HOM": {
+    "vid": "1795624342437502976",
+    "pid": "981CED52-CDFF-404B-9A39-61E8FF5F4EC3",
+    "title": "Three in one wireless charger",
+    "variant": "Rose Gold",
+    "price": 34.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "UYS-ek": {
+    "vid": "1795624342504611840",
+    "pid": "981CED52-CDFF-404B-9A39-61E8FF5F4EC3",
+    "title": "Three in one wireless charger",
+    "variant": "Silver",
+    "price": 34.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "wKTc4v": {
+    "vid": "91E01649-75B7-4356-9F3B-4EF63E5B69D4",
+    "pid": "981CED52-CDFF-404B-9A39-61E8FF5F4EC3",
+    "title": "Three in one wireless charger",
+    "variant": "White",
+    "price": 33.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "AYi3Wx": {
+    "vid": "FBB585EA-3BCD-4DCE-AD46-2CC3A9FD6073",
+    "pid": "981CED52-CDFF-404B-9A39-61E8FF5F4EC3",
+    "title": "Three in one wireless charger",
+    "variant": "Black",
+    "price": 33.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "kpF2bt": {
+    "vid": "1586990909827330048",
+    "pid": "1586990909747638272",
+    "title": "Three-in-one Wireless Charger Electrical Foldable Double Wire Ambience Light Mobile Phone ",
+    "variant": "X455 Black",
+    "price": 25.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "xdkNma": {
+    "vid": "1586990909827330049",
+    "pid": "1586990909747638272",
+    "title": "Three-in-one Wireless Charger Electrical Foldable Double Wire Ambience Light Mobile Phone ",
+    "variant": "X455 White",
+    "price": 25.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "vu42Vj": {
+    "vid": "E01CA747-646F-4442-B6C2-80427A1F0C8D",
+    "pid": "C3797917-8400-459D-9C4C-6572E3DCAA4C",
+    "title": "ONE Handle Keyboard 2.4G Keyboard Wireless Keyboard Xboxone Chat Keyboard",
+    "variant": "black",
+    "price": 28.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "RBxjHw": {
+    "vid": "2B072C96-2419-4AE2-AD0D-AAFAE71753AD",
+    "pid": "C3D7768B-5393-4BA4-B502-5A9E59E8301C",
+    "title": "Docooler Mini 2.4GHz Wireless QWERTY Keyboard Air Mouse Handheld Remote Control 6 Gxes Gyr",
+    "variant": "1 style",
+    "price": 33.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "aa-XbN": {
+    "vid": "44E339D5-2DE2-4687-9D02-C7054C4A5144",
+    "pid": "0C5FFC3C-886A-445E-836C-403563643F1B",
+    "title": "MX3 MX3-L Backlit Air Mouse T3 Smart Voice Remote Control 2.4G RF Wireless Keyboard For X9",
+    "variant": "Backlit",
+    "price": 25.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "Pk-ADf": {
+    "vid": "65509B5C-7577-4569-A1B0-55E1833A5322",
+    "pid": "0C5FFC3C-886A-445E-836C-403563643F1B",
+    "title": "MX3 MX3-L Backlit Air Mouse T3 Smart Voice Remote Control 2.4G RF Wireless Keyboard For X9",
+    "variant": "Voice",
+    "price": 27.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "XEV86I": {
+    "vid": "6D3F4525-C1A7-4693-AE5A-A6D44B0F17AD",
+    "pid": "0C5FFC3C-886A-445E-836C-403563643F1B",
+    "title": "MX3 MX3-L Backlit Air Mouse T3 Smart Voice Remote Control 2.4G RF Wireless Keyboard For X9",
+    "variant": "Voice and Backlit",
+    "price": 29.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "lTSS7b": {
+    "vid": "86D9E5F3-BD69-4671-8B2B-BB38C67E6C37",
+    "pid": "0C5FFC3C-886A-445E-836C-403563643F1B",
+    "title": "MX3 MX3-L Backlit Air Mouse T3 Smart Voice Remote Control 2.4G RF Wireless Keyboard For X9",
+    "variant": "Standard",
+    "price": 24.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "Pxgfou": {
+    "vid": "2097937230455955457",
+    "pid": "2097937230317543426",
+    "title": "KP-220 Best-selling Wireless Bluetooth Earbuds In-Ear High-Quality Audio Low Latency For G",
+    "variant": "White",
+    "price": 25.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "YjksNV": {
+    "vid": "2097937230455955458",
+    "pid": "2097937230317543426",
+    "title": "KP-220 Best-selling Wireless Bluetooth Earbuds In-Ear High-Quality Audio Low Latency For G",
+    "variant": "Black",
+    "price": 25.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "SaaaYv": {
+    "vid": "2097563761577140226",
+    "pid": "2097563761447116801",
+    "title": "KP-230 Best-selling Wireless Bluetooth Earbuds Semi-in-ear Design Low Latency High Sound Q",
+    "variant": "Black",
+    "price": 23.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "2akkwV": {
+    "vid": "2097554481602805761",
+    "pid": "2097554481468588033",
+    "title": "KP-221 Best-selling Wireless Bluetooth Earbuds Semi-in-ear Long Battery Life High-quality ",
+    "variant": "Blue",
+    "price": 29.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "GD-IHV": {
+    "vid": "2097554481602805762",
+    "pid": "2097554481468588033",
+    "title": "KP-221 Best-selling Wireless Bluetooth Earbuds Semi-in-ear Long Battery Life High-quality ",
+    "variant": "Beige",
+    "price": 29.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "cBHjEO": {
+    "vid": "2087074101986586626",
+    "pid": "2087074101906894850",
+    "title": "KP-227 Best-selling In-Ear Bluetooth Earbuds Digital Battery Display Mini Size Ultra-Long ",
+    "variant": "White",
+    "price": 25.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "TEjIXK": {
+    "vid": "2087074101986586627",
+    "pid": "2087074101906894850",
+    "title": "KP-227 Best-selling In-Ear Bluetooth Earbuds Digital Battery Display Mini Size Ultra-Long ",
+    "variant": "Black",
+    "price": 25.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "7B0Ur4": {
+    "vid": "2087074101986586628",
+    "pid": "2087074101906894850",
+    "title": "KP-227 Best-selling In-Ear Bluetooth Earbuds Digital Battery Display Mini Size Ultra-Long ",
+    "variant": "Purple",
+    "price": 25.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "ilot5z": {
+    "vid": "0682E983-4F17-4F94-B093-79F3EFB08F1C",
+    "pid": "BC34FB77-53C8-4A28-AB2A-009FDD302144",
+    "title": "Premium Breathable Pets Travel Backpack Carrier",
+    "variant": "Green",
+    "price": 36.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "7AdzOU": {
+    "vid": "0830A6EA-2940-4295-848B-7B12161A7AA4",
+    "pid": "BC34FB77-53C8-4A28-AB2A-009FDD302144",
+    "title": "Premium Breathable Pets Travel Backpack Carrier",
+    "variant": "Light green",
+    "price": 36.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "5_kANt": {
+    "vid": "120E6DF1-FCC6-4069-8ED4-5F09DB029A9A",
+    "pid": "BC34FB77-53C8-4A28-AB2A-009FDD302144",
+    "title": "Premium Breathable Pets Travel Backpack Carrier",
+    "variant": "Blue",
+    "price": 35.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "kprBTs": {
+    "vid": "42A3D505-F0D2-4BBB-9D2D-0810FCF3AA21",
+    "pid": "BC34FB77-53C8-4A28-AB2A-009FDD302144",
+    "title": "Premium Breathable Pets Travel Backpack Carrier",
+    "variant": "Coffee",
+    "price": 35.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "WuiXuh": {
+    "vid": "8BBAE1C8-7AE9-4AD6-97C5-F7A1315E44C1",
+    "pid": "BC34FB77-53C8-4A28-AB2A-009FDD302144",
+    "title": "Premium Breathable Pets Travel Backpack Carrier",
+    "variant": "Rose red",
+    "price": 36.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "kocCpV": {
+    "vid": "B9832C88-63C9-4B7B-AE1C-3FAF3DDFDBF7",
+    "pid": "BC34FB77-53C8-4A28-AB2A-009FDD302144",
+    "title": "Premium Breathable Pets Travel Backpack Carrier",
+    "variant": "Black",
+    "price": 35.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "d5S2ap": {
+    "vid": "E2E16C27-7B1D-4079-B3F6-D6B47F9390DF",
+    "pid": "BC34FB77-53C8-4A28-AB2A-009FDD302144",
+    "title": "Premium Breathable Pets Travel Backpack Carrier",
+    "variant": "Red",
+    "price": 34.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "2Y1oeo": {
+    "vid": "2504250920581629200",
+    "pid": "2504250920581627600",
+    "title": "Oxford Cloth Stitching Women'S Backpack Anti-Theft Back Zipper Girls Schoolbag Casual Trav",
+    "variant": "Black With Pink",
+    "price": 31.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "Ue3t-Z": {
+    "vid": "2504250920591623500",
+    "pid": "2504250920581627600",
+    "title": "Oxford Cloth Stitching Women'S Backpack Anti-Theft Back Zipper Girls Schoolbag Casual Trav",
+    "variant": "White With Pink",
+    "price": 31.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "9VZXyP": {
+    "vid": "2504250920591623900",
+    "pid": "2504250920581627600",
+    "title": "Oxford Cloth Stitching Women'S Backpack Anti-Theft Back Zipper Girls Schoolbag Casual Trav",
+    "variant": "White With Blue",
+    "price": 31.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "hKthL3": {
+    "vid": "2504250920591624400",
+    "pid": "2504250920581627600",
+    "title": "Oxford Cloth Stitching Women'S Backpack Anti-Theft Back Zipper Girls Schoolbag Casual Trav",
+    "variant": "Black With White",
+    "price": 31.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "-YGocl": {
+    "vid": "2409261155521617200",
+    "pid": "2409261155521616500",
+    "title": "Unisex Vintage Large Capacity Messenger Bag Storage Bag With 10 Card Inserts Casual Backpa",
+    "variant": "PG5120 Brown",
+    "price": 39.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "gf_uPI": {
+    "vid": "2409261155521617400",
+    "pid": "2409261155521616500",
+    "title": "Unisex Vintage Large Capacity Messenger Bag Storage Bag With 10 Card Inserts Casual Backpa",
+    "variant": "PG51201 Black 10 Cards",
+    "price": 40.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "V942rf": {
+    "vid": "2409261155521617600",
+    "pid": "2409261155521616500",
+    "title": "Unisex Vintage Large Capacity Messenger Bag Storage Bag With 10 Card Inserts Casual Backpa",
+    "variant": "PG51201 Brown 10 Cards",
+    "price": 40.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "NVd-9K": {
+    "vid": "2409261155521617900",
+    "pid": "2409261155521616500",
+    "title": "Unisex Vintage Large Capacity Messenger Bag Storage Bag With 10 Card Inserts Casual Backpa",
+    "variant": "PG51201 Green 10 Cards",
+    "price": 40.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "fvIEok": {
+    "vid": "2409261155521618200",
+    "pid": "2409261155521616500",
+    "title": "Unisex Vintage Large Capacity Messenger Bag Storage Bag With 10 Card Inserts Casual Backpa",
+    "variant": "PG51201 Red 10 Cards",
+    "price": 40.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "WhCmrO": {
+    "vid": "3EDA5EBE-9EE7-404F-9518-610BAF6AB7A0",
+    "pid": "2FABDCCF-7C72-47E1-91DF-DF341677FAAE",
+    "title": "Leisure bag travel bag riding backpack shoulder bag",
+    "variant": "ACU",
+    "price": 34.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "FCRod2": {
+    "vid": "4BAD4C4D-E751-4CEE-A599-EFB474760986",
+    "pid": "2FABDCCF-7C72-47E1-91DF-DF341677FAAE",
+    "title": "Leisure bag travel bag riding backpack shoulder bag",
+    "variant": "Jungle",
+    "price": 34.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "-99PJC": {
+    "vid": "70FFD724-A7F6-493A-A877-E5D5C107DB23",
+    "pid": "2FABDCCF-7C72-47E1-91DF-DF341677FAAE",
+    "title": "Leisure bag travel bag riding backpack shoulder bag",
+    "variant": "Brown",
+    "price": 34.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "Jcibk4": {
+    "vid": "72CADC76-C082-47AF-9CA0-01523A7D7D4F",
+    "pid": "2FABDCCF-7C72-47E1-91DF-DF341677FAAE",
+    "title": "Leisure bag travel bag riding backpack shoulder bag",
+    "variant": "Black",
+    "price": 34.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "O0m5IO": {
+    "vid": "8F3AFC68-87A3-4AB2-8899-A594FBAF2409",
+    "pid": "2FABDCCF-7C72-47E1-91DF-DF341677FAAE",
+    "title": "Leisure bag travel bag riding backpack shoulder bag",
+    "variant": "Camouflage",
+    "price": 34.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "Cg6fP9": {
+    "vid": "9A2A55AD-3282-4230-893E-E964D6D26BEA",
+    "pid": "2FABDCCF-7C72-47E1-91DF-DF341677FAAE",
+    "title": "Leisure bag travel bag riding backpack shoulder bag",
+    "variant": "CP",
+    "price": 34.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "KFeePh": {
+    "vid": "AD91F408-DB4B-497C-BBD1-372982E4AF7B",
+    "pid": "2FABDCCF-7C72-47E1-91DF-DF341677FAAE",
+    "title": "Leisure bag travel bag riding backpack shoulder bag",
+    "variant": "Black scorpion",
+    "price": 34.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "p-LOjX": {
+    "vid": "FB6676B7-1FF8-4E1F-8403-7640F69CD7D5",
+    "pid": "2FABDCCF-7C72-47E1-91DF-DF341677FAAE",
+    "title": "Leisure bag travel bag riding backpack shoulder bag",
+    "variant": "Desert",
+    "price": 34.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "qZIRD8": {
+    "vid": "1717813780937191424",
+    "pid": "1717813780857499648",
+    "title": "Silk U-shape Pillow Solid Color Neck Pillow",
+    "variant": "Navy Blue-Free Size",
+    "price": 52.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "dA--lz": {
+    "vid": "1717813780995911680",
+    "pid": "1717813780857499648",
+    "title": "Silk U-shape Pillow Solid Color Neck Pillow",
+    "variant": "Wine Red-Free Size",
+    "price": 52.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "sDFeHL": {
+    "vid": "1717813781050437632",
+    "pid": "1717813780857499648",
+    "title": "Silk U-shape Pillow Solid Color Neck Pillow",
+    "variant": "Hole Blue-Free Size",
+    "price": 52.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "F5-Lnh": {
+    "vid": "1717813781104963584",
+    "pid": "1717813780857499648",
+    "title": "Silk U-shape Pillow Solid Color Neck Pillow",
+    "variant": "Dark Green-Free Size",
+    "price": 52.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "mkeNcP": {
+    "vid": "1717813781167878144",
+    "pid": "1717813780857499648",
+    "title": "Silk U-shape Pillow Solid Color Neck Pillow",
+    "variant": "Lotus Root Pink-Free Size",
+    "price": 52.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "3zP-aa": {
+    "vid": "1717813781226598400",
+    "pid": "1717813780857499648",
+    "title": "Silk U-shape Pillow Solid Color Neck Pillow",
+    "variant": "Tian Bing Blue-Free Size",
+    "price": 52.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "A2AQ97": {
+    "vid": "1717813781285318656",
+    "pid": "1717813780857499648",
+    "title": "Silk U-shape Pillow Solid Color Neck Pillow",
+    "variant": "Champagne Gold-Free Size",
+    "price": 52.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "p82Kpf": {
+    "vid": "1717813781339844608",
+    "pid": "1717813780857499648",
+    "title": "Silk U-shape Pillow Solid Color Neck Pillow",
+    "variant": "Silver Gray-Free Size",
+    "price": 52.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "X8qux1": {
+    "vid": "1399948413142962176",
+    "pid": "1399948411737870336",
+    "title": "Multifunctional Lazy Desktop Mobile Phone Holder Foldable Retractable Live Broadcast Stand",
+    "variant": "Black",
+    "price": 23.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "o820O5": {
+    "vid": "2501170832501611700",
+    "pid": "2501170832501611500",
+    "title": "Multi-function Audio Integrated Desktop Folding Portable Induction Bluetooth Mobile Phone ",
+    "variant": "Bluetooth Sensor",
+    "price": 29.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "WGVEDn": {
+    "vid": "2501170832501612200",
+    "pid": "2501170832501611500",
+    "title": "Multi-function Audio Integrated Desktop Folding Portable Induction Bluetooth Mobile Phone ",
+    "variant": "Wireless Charger Bluetooth",
+    "price": 32.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "efneWA": {
+    "vid": "00511C65-1EBA-4C1F-A6B6-7C35FB0754D4",
+    "pid": "407601CE-EE59-4EF0-B978-B32EA6483BE6",
+    "title": "Compatible With , Suitable For Leather Phone Case With Stand",
+    "variant": "Wine Red-11proMAX",
+    "price": 21.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "mqeP7z": {
+    "vid": "031B5366-2F2A-4983-9263-65CF4558B9EF",
+    "pid": "407601CE-EE59-4EF0-B978-B32EA6483BE6",
+    "title": "Compatible With , Suitable For Leather Phone Case With Stand",
+    "variant": "Wine Red-IPhoneXR",
+    "price": 21.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "L7Xa8e": {
+    "vid": "04C8ECEC-FB2D-40FE-B2AD-D31D0308A392",
+    "pid": "407601CE-EE59-4EF0-B978-B32EA6483BE6",
+    "title": "Compatible With , Suitable For Leather Phone Case With Stand",
+    "variant": "Wine Red-6p 6splus",
+    "price": 22.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "7HSi0q": {
+    "vid": "12E1A58D-FBDA-490D-AC36-23BACCFA1C25",
+    "pid": "407601CE-EE59-4EF0-B978-B32EA6483BE6",
+    "title": "Compatible With , Suitable For Leather Phone Case With Stand",
+    "variant": "Black-IPhoneXS",
+    "price": 22.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "7HuyuY": {
+    "vid": "1554284390778417152",
+    "pid": "407601CE-EE59-4EF0-B978-B32EA6483BE6",
+    "title": "Compatible With , Suitable For Leather Phone Case With Stand",
+    "variant": "Brown-IPhone12pro max",
+    "price": 22.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "mtXKd-": {
+    "vid": "1554284390782611456",
+    "pid": "407601CE-EE59-4EF0-B978-B32EA6483BE6",
+    "title": "Compatible With , Suitable For Leather Phone Case With Stand",
+    "variant": "Black-IPhone12pro max",
+    "price": 22.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "Wl-Jvi": {
+    "vid": "1554284390782611457",
+    "pid": "407601CE-EE59-4EF0-B978-B32EA6483BE6",
+    "title": "Compatible With , Suitable For Leather Phone Case With Stand",
+    "variant": "Coffee-IPhone12pro max",
+    "price": 22.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "oRjcF_": {
+    "vid": "1554284390786805760",
+    "pid": "407601CE-EE59-4EF0-B978-B32EA6483BE6",
+    "title": "Compatible With , Suitable For Leather Phone Case With Stand",
+    "variant": "Royal Blue-IPhone12pro max",
+    "price": 22.99,
+    "logisticName": "CJPacket SP Sensitive"
   }
 }
