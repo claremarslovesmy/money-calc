@@ -23,6 +23,7 @@ assert.equal(decodeCart('abcdef*2;drop'), null);
 // Fake APIs
 const calls = []; let detailCalls = 0;
 const products = [1, 2, 3].map((n) => ({ id: `PID${n}`, nameEn: `Laptop Stand ${n}`, bigImage: `https://img/${n}.jpg`, sellPrice: `${5 * n}.00` }));
+products.push({ id: 'PIDX', nameEn: 'Stand for Apple MacBook', bigImage: 'https://img/x.jpg', sellPrice: '9.00' });
 const server = http.createServer((req, res) => {
   let body = ''; req.on('data', (c) => (body += c)); req.on('end', () => {
     const u = new URL(req.url, 'http://x'); calls.push({ path: u.pathname, body: body && JSON.parse(body.startsWith('{') ? body : '{}') });
@@ -56,7 +57,8 @@ const run = (f, args = []) => new Promise((res, rej) => {
 // Sourcing
 console.log((await run('source.mjs')).trim());
 const cat = JSON.parse(readFileSync(path.join(dir, 'data/products.json'))).products;
-assert.equal(cat.length, 3, '3 products sourced (perKeyword cap 4, 3 available)');
+assert.equal(cat.length, 3, '3 products sourced; branded one blocked');
+assert.ok(!cat.some((c) => /apple/i.test(c.title)));
 assert.equal(cat[0].shipping.logisticName, 'CJPacket Ordinary', 'slow shipping option filtered out');
 const v = cat[0].variants[0];
 assert.equal(v.code, variantCode('VID1a'));
@@ -65,7 +67,8 @@ assert.ok(v.profit >= pr.minProfitUsd);
 // Build
 console.log((await run('build.mjs', [path.join(dir, 'dist')])).trim());
 for (const f of ['index.html', 'cart.html', 'feed.xml', 'sitemap.xml', 'catalog.json', 'guides/laptop-stand.html', `p/${cat[0].slug}.html`]) assert.ok(existsSync(path.join(dir, 'dist', f)), f);
-assert.match(readFileSync(path.join(dir, 'dist', `p/${cat[0].slug}.html`), 'utf8'), /application\/ld\+json/);
+const ph = readFileSync(path.join(dir, 'dist', `p/${cat[0].slug}.html`), 'utf8');
+assert.match(ph, /application\/ld\+json/); assert.match(ph, /og:image/); assert.match(ph, /BreadcrumbList/); assert.match(ph, /Pairs well with/);
 
 // Fulfilment: one good order, one underpaid, one to an unserved country
 const addr = (cc) => ({ name: 'Test Buyer', address: { line1: '1 Main St', city: 'Austin', state: 'TX', country_code: cc, postal_code: '78701' } });
@@ -83,6 +86,7 @@ assert.equal(st.T2.status, 'needs_review'); assert.equal(st.T3.status, 'needs_re
 const order = calls.find((c) => c.path.endsWith('/createOrderV2')).body;
 assert.deepEqual(order.products, [{ vid: 'VID1a', quantity: 2 }]); assert.equal(order.payType, 2); assert.equal(order.logisticName, 'CJPacket Ordinary');
 assert.ok(!JSON.stringify(st).includes('Main St'), 'no address stored in state');
+const rep = readFileSync(path.join(dir, 'state/report.md'), 'utf8'); assert.match(rep, /\| 1 \| \$/, 'report has one order');
 const alerts = readFileSync(path.join(dir, 'state/alerts.txt'), 'utf8'); assert.match(alerts, /T2/); assert.match(alerts, /T3/); assert.match(alerts, /balance is \$12.50/);
 
 // Idempotent: second run places no new CJ orders

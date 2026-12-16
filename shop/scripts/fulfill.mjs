@@ -97,6 +97,16 @@ try {
   }
 } catch (e) { console.warn(`balance check: ${e.message}`); }
 
+// 4. Running sales summary (state/report.md), by month.
+const months = {};
+for (const [id, o] of Object.entries(state)) {
+  if (id === '_meta' || !['ordered', 'shipped'].includes(o.status)) continue;
+  const m = (months[(o.orderedAt || o.createdAt).slice(0, 7)] ||= { n: 0, sales: 0, cost: 0, fees: 0 });
+  m.n++; m.sales += o.paid; m.cost += Number(o.cjCost) || 0; m.fees += o.paid * cfg.pricing.paypalPct + cfg.pricing.paypalFixedUsd;
+}
+writeFileSync(p('state/report.md'), '# Sales report\n\n| Month | Orders | Sales | CJ cost | PayPal fees (est.) | Profit (est.) |\n|---|---|---|---|---|---|\n' +
+  Object.keys(months).sort().reverse().map((k) => { const m = months[k]; return `| ${k} | ${m.n} | $${m.sales.toFixed(2)} | $${m.cost.toFixed(2)} | $${m.fees.toFixed(2)} | $${(m.sales - m.cost - m.fees).toFixed(2)} |`; }).join('\n') + '\n');
+
 writeJson(p('state/orders.json'), state);
 writeFileSync(p('state/alerts.txt'), alerts.join('\n'));
 const counts = Object.entries(state).filter(([k]) => k !== '_meta').map(([, o]) => o).reduce((m, o) => ((m[o.status] = (m[o.status] || 0) + 1), m), {});
