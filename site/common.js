@@ -21,6 +21,13 @@
       if(!S.productUrl){el.style.display="none";return;}
       el.className="card promo";el.innerHTML='<b>📊 2027 재테크 엑셀 템플릿</b><p>가계부, 대출 상환표, 연봉 실수령액, 적금 목표를 한 파일로 관리하세요. 숫자만 넣으면 자동 계산됩니다.</p><a class="btn" target="_blank" rel="noopener" href="'+S.productUrl+'">자세히 보기</a>';
     });
+    // 토스 미니앱 안내 (검색 유입 유도)
+    var ta=(S.tossApps||[]).filter(function(a){return a.live});
+    if(ta.length){
+      var box=document.createElement("div");box.className="card toss-apps";
+      box.innerHTML='<b>📱 토스 미니앱으로도 만나 보세요</b>'+ta.map(function(a){return '<p><strong>'+a.name+'</strong> · '+a.desc+'<br><span class="note">\'토스\'에서 \''+a.name+'\''+((a.name.charCodeAt(a.name.length-1)-44032)%28?'을':'를')+' 검색해보세요.</span></p>'}).join("");
+      (document.querySelector("main")||document.body).appendChild(box);
+    }
     var f=document.createElement("footer");
     f.innerHTML='© '+new Date().getFullYear()+' '+S.name+' · <a href="about.html">소개</a> · <a href="privacy.html">개인정보처리방침</a><br>계산 결과는 참고용 추정치이며 실제 금액과 다를 수 있습니다.';
     document.body.appendChild(f);
