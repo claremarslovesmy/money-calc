@@ -35,6 +35,7 @@ const server = http.createServer((req, res) => {
     if (u.pathname.endsWith('/logistic/freightCalculate')) return ok([{ logisticName: 'CJPacket Ordinary', logisticPrice: 4.2, logisticAging: '7-12' }, { logisticName: 'Slow', logisticPrice: 1, logisticAging: '20-40' }]);
     if (u.pathname.endsWith('/createOrderV2')) return ok({ orderId: 'CJ-ORDER-1', actualPayment: 9.2 });
     if (u.pathname.endsWith('/getOrderDetail')) return ok({ trackNumber: 'TRACK123', logisticName: 'CJPacket Ordinary' });
+    if (u.pathname.endsWith('/shopping/pay/getBalance')) return ok({ amount: 12.5 });
     if (u.pathname === '/v1/oauth2/token') return res.end(JSON.stringify({ access_token: 'pp' }));
     if (u.pathname === '/v1/reporting/transactions') return res.end(JSON.stringify({ transaction_details: global.txns }));
     if (u.pathname === '/v1/shipping/trackers-batch') return res.end('{}');
@@ -63,7 +64,7 @@ assert.ok(v.profit >= pr.minProfitUsd);
 
 // Build
 console.log((await run('build.mjs', [path.join(dir, 'dist')])).trim());
-for (const f of ['index.html', 'cart.html', 'feed.xml', 'sitemap.xml', 'catalog.json', `p/${cat[0].slug}.html`]) assert.ok(existsSync(path.join(dir, 'dist', f)), f);
+for (const f of ['index.html', 'cart.html', 'feed.xml', 'sitemap.xml', 'catalog.json', 'guides/laptop-stand.html', `p/${cat[0].slug}.html`]) assert.ok(existsSync(path.join(dir, 'dist', f)), f);
 assert.match(readFileSync(path.join(dir, 'dist', `p/${cat[0].slug}.html`), 'utf8'), /application\/ld\+json/);
 
 // Fulfilment: one good order, one underpaid, one to an unserved country
@@ -82,7 +83,7 @@ assert.equal(st.T2.status, 'needs_review'); assert.equal(st.T3.status, 'needs_re
 const order = calls.find((c) => c.path.endsWith('/createOrderV2')).body;
 assert.deepEqual(order.products, [{ vid: 'VID1a', quantity: 2 }]); assert.equal(order.payType, 2); assert.equal(order.logisticName, 'CJPacket Ordinary');
 assert.ok(!JSON.stringify(st).includes('Main St'), 'no address stored in state');
-const alerts = readFileSync(path.join(dir, 'state/alerts.txt'), 'utf8'); assert.match(alerts, /T2/); assert.match(alerts, /T3/);
+const alerts = readFileSync(path.join(dir, 'state/alerts.txt'), 'utf8'); assert.match(alerts, /T2/); assert.match(alerts, /T3/); assert.match(alerts, /balance is \$12.50/);
 
 // Idempotent: second run places no new CJ orders
 const before = calls.filter((c) => c.path.endsWith('/createOrderV2')).length;
