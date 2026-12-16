@@ -95,6 +95,7 @@ test('알림 메일은 한 번만 보내고, 한 쇼핑몰 오류가 전체를 �
   store.upsertMall('testmall', await client.exchangeCode('testmall', 'c', 'r'), 'x');
   store.upsertMall('brokenmall', { access_token: 'a', refresh_token: 'r', expires_at: '2099-01-01T00:00:00.000' }, 'x');
   store.saveSettings('testmall', {}, 'owner@example.com');
+  store.setPaidUntil('testmall', '2099-01-01T00:00:00+09:00', '2026-12-17T00:00:00.000Z'); // 유료 요금제
   const sent = [];
   const notify = async (to, mail) => sent.push({ to, ...mail });
   const realProducts = client.products;
@@ -160,6 +161,7 @@ test('웹 흐름: 설치, 인증, 화면, 설정 저장, 점검 호출', async (
     const mall = store.getMall('testmall');
     assert.deepEqual([mall.settings.dropPct, mall.settings.minPrice, mall.settings.checkBelowCost, mall.alert_email], [30, 0, false, 'owner@example.com']);
 
+    store.setPaidUntil('testmall', '2099-01-01T00:00:00+09:00', new Date().toISOString()); // 유료 요금제
     state.products = [prod(1, '3900', { product_name: '<script>alert(1)</script>' })];
     assert.equal((await fetch(base + '/cron/scan', { method: 'POST', headers: { 'x-cron-secret': 'no' } })).status, 403);
     const cron = await (await fetch(base + '/cron/scan', { method: 'POST', headers: { 'x-cron-secret': 'cs' } })).json();

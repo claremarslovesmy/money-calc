@@ -52,15 +52,54 @@ export function alertEmail(mallId, alerts) {
   };
 }
 
+export const PLAN = {
+  free: { name: '무료', scanEveryMs: 24 * 3600 * 1000, email: false, historyDays: 7 },
+  paid: { name: '유료', scanEveryMs: 0, email: true, historyDays: 365 },
+};
+export const PRICE = { amount: 9900, name: '가격 실수 지킴이 유료 요금제 (1개월)' };
+
+const asDate = (v) => (v ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(v) || !v.includes('T') ? v : v + '+09:00') : null);
+
+export function planOf(mall, now = new Date()) {
+  const until = asDate(mall?.paid_until);
+  return until && until > now ? 'paid' : 'free';
+}
+
+// 카페24 결제 내역에서 이용 만료일을 읽어 저장한다. 환불된 결제는 빼고 가장 늦은 만료일을 쓴다.
+export async function syncPayments({ store, client, mallId, token, now = new Date() }) {
+  const day = (d) => kst(d).slice(0, 10);
+  const list = await client.payments(mallId, token, { start: day(new Date(now.getTime() - 400 * 86400000)), end: day(now) });
+  const ends = list.filter((p) => p.payment_status === 'paid' && p.expiration_date).map((p) => p.expiration_date).sort();
+  const paidUntil = ends.at(-1) ?? null;
+  store.setPaidUntil(mallId, paidUntil, now.toISOString());
+  return paidUntil;
+}
+
 export async function scanAll({ store, client, notify, now = new Date(), log = console }) {
   const results = {};
   for (const mallId of store.activeMalls()) {
     try {
+      let mall = store.getMall(mallId);
+      // 결제 상태는 하루에 한 번 다시 확인한다 (정기결제 갱신, 환불 반영).
+      if (!mall.payments_synced_at || now - new Date(mall.payments_synced_at) > 24 * 3600 * 1000) {
+        try {
+          const token = await client.ensureToken(mall, (t) => store.upsertMall(mallId, t, now.toISOString()), now);
+          await syncPayments({ store, client, mallId, token, now });
+          mall = store.getMall(mallId);
+        } catch (e) { log.error?.(`[payments] ${mallId}: ${e.message}`); }
+      }
+      const plan = PLAN[planOf(mall, now)];
+      // 무료 요금제는 하루에 한 번만 점검한다 (5분 여유).
+      if (mall.baseline_done && mall.last_scan_at && now - new Date(mall.last_scan_at) < plan.scanEveryMs - 5 * 60 * 1000) {
+        results[mallId] = { skipped: true };
+        continue;
+      }
       const r = await scanMall({ store, client, mallId, now });
       results[mallId] = r;
+      store.pruneChanges(mallId, new Date(now.getTime() - plan.historyDays * 86400000).toISOString());
       const pending = store.pendingAlerts(mallId);
-      const mall = store.getMall(mallId);
-      if (pending.length && notify && mall.alert_email) {
+      mall = store.getMall(mallId);
+      if (pending.length && notify && mall.alert_email && plan.email) {
         const names = Object.fromEntries((r.alerts ?? []).map((a) => [a.id, a.product_name]));
         // 발송에 실패하면 표시하지 않고 두었다가 다음 점검 때 다시 보낸다.
         try {

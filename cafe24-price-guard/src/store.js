@@ -61,6 +61,11 @@ export function openStore(path = ':memory:', { tokenSecret } = {}) {
     CREATE TABLE IF NOT EXISTS oauth_states (state TEXT PRIMARY KEY, mall_id TEXT NOT NULL, at TEXT NOT NULL);
   `);
 
+  // 이전 버전 DB에 없는 열을 추가한다.
+  const cols = db.prepare('PRAGMA table_info(malls)').all().map((c) => c.name);
+  if (!cols.includes('paid_until')) db.exec('ALTER TABLE malls ADD COLUMN paid_until TEXT');
+  if (!cols.includes('payments_synced_at')) db.exec('ALTER TABLE malls ADD COLUMN payments_synced_at TEXT');
+
   const q = (sql) => db.prepare(sql);
   return {
     db,
@@ -88,6 +93,9 @@ export function openStore(path = ':memory:', { tokenSecret } = {}) {
     saveSettings: (mallId, settings, email) =>
       q('UPDATE malls SET settings = ?, alert_email = ? WHERE mall_id = ?').run(JSON.stringify(settings), email ?? null, mallId),
     markScanned: (mallId, at) => q('UPDATE malls SET last_scan_at = ?, baseline_done = 1 WHERE mall_id = ?').run(at, mallId),
+    setPaidUntil: (mallId, paidUntil, at) =>
+      q('UPDATE malls SET paid_until = ?, payments_synced_at = ? WHERE mall_id = ?').run(paidUntil, at, mallId),
+    pruneChanges: (mallId, before) => q('DELETE FROM changes WHERE mall_id = ? AND at < ?').run(mallId, before),
     markUninstalled(mallId, at) {
       // 삭제 시 토큰과 상품 데이터를 함께 지운다.
       q('UPDATE malls SET uninstalled_at = ?, access_token = NULL, refresh_token = NULL WHERE mall_id = ?').run(at, mallId);

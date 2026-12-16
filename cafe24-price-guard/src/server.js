@@ -5,7 +5,7 @@ import { createHmac, randomBytes, timingSafeEqual } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { openStore } from './store.js';
 import { createClient, authorizeUrl, isValidMallId } from './cafe24.js';
-import { scanAll, scanMall } from './scan.js';
+import { scanAll, scanMall, planOf, syncPayments, PLAN, PRICE } from './scan.js';
 import { DEFAULT_SETTINGS } from './rules.js';
 import { createResendNotifier } from './mail.js';
 
@@ -31,12 +31,15 @@ td,th{border-bottom:1px solid #e4e7eb;padding:8px 6px;text-align:left}.high{colo
 .medium{color:#b54708}.muted{color:#7b8794}label{display:block;margin:10px 0}input[type=number],input[type=email]{padding:6px;width:160px}
 button{padding:8px 16px;background:#1f6feb;color:#fff;border:0;border-radius:6px;cursor:pointer}</style></head><body>${body}</body></html>`;
 
-function dashboard(mall, alerts, changes, saved) {
+function dashboard(mall, alerts, changes, saved, plan) {
   const s = { ...DEFAULT_SETTINGS, ...mall.settings };
   const fieldName = { price: '판매가', supply_price: '공급가', retail_price: '소비자가', selling: '판매 상태', display: '진열 상태', product_name: '상품명' };
   return page('가격 실수 지킴이', `
 <h1>가격 실수 지킴이</h1>
 <p class="muted">${esc(mall.mall_id)} 쇼핑몰 · 마지막 점검 ${esc(mall.last_scan_at ?? '아직 없음')}</p>
+<p>${plan === 'paid'
+    ? `유료 요금제 이용 중입니다 (${esc(String(mall.paid_until).slice(0, 10))}까지). 15분마다 점검하고 이메일로 알려 드립니다.`
+    : `무료 요금제는 하루 한 번 점검하고 화면으로만 알려 드립니다. <a href="/app/upgrade">월 ${PRICE.amount.toLocaleString('ko-KR')}원으로 15분마다 점검과 이메일 알림 받기</a>`}</p>
 ${saved ? '<p>설정을 저장했습니다.</p>' : ''}
 <h2>확인이 필요한 가격</h2>
 ${alerts.length ? `<table><tr><th>시각</th><th>상품번호</th><th>내용</th></tr>${alerts.map((a) =>
@@ -107,7 +110,30 @@ export function createApp({ store, client, config, notify, now = () => new Date(
       if (route === 'GET /app') {
         const mall = sessionMall(req);
         if (!mall) return send(res, 401, page('다시 열어 주세요', '<p>카페24 관리자 화면에서 앱을 다시 열어 주세요.</p>'));
-        return send(res, 200, dashboard(mall, store.listAlerts(mall.mall_id, 50), store.listChanges(mall.mall_id, 50), url.searchParams.has('saved')));
+        return send(res, 200, dashboard(mall, store.listAlerts(mall.mall_id, 50), store.listChanges(mall.mall_id, 50), url.searchParams.has('saved'), planOf(mall, now())));
+      }
+
+      // 유료 전환: 카페24에 결제 주문을 만들고 카페24 결제 화면으로 보낸다. 결제는 카페24가 처리한다.
+      if (route === 'GET /app/upgrade') {
+        const mall = sessionMall(req);
+        if (!mall) return send(res, 401, page('다시 열어 주세요', '<p>카페24 관리자 화면에서 앱을 다시 열어 주세요.</p>'));
+        if (planOf(mall, now()) === 'paid') return send(res, 302, '', { Location: '/app' });
+        const token = await client.ensureToken(mall, (t) => store.upsertMall(mall.mall_id, t, now().toISOString()), now());
+        const order = await client.createAppOrder(mall.mall_id, token, {
+          name: PRICE.name, amount: PRICE.amount, returnUrl: new URL('/app/billing/return', redirectUri).toString(), recurring: true,
+        });
+        const target = new URL(order.confirmation_url);
+        if (target.protocol !== 'https:' || !/(^|\.)cafe24(api)?\.com$/.test(target.hostname)) throw new Error('결제 주소가 카페24가 아닙니다.');
+        return send(res, 302, '', { Location: target.toString() });
+      }
+
+      // 결제 후 돌아오는 주소. 주소의 값은 믿지 않고 카페24 결제 내역을 다시 읽어 확인한다.
+      if (route === 'GET /app/billing/return') {
+        const mall = sessionMall(req);
+        if (!mall) return send(res, 401, page('다시 열어 주세요', '<p>카페24 관리자 화면에서 앱을 다시 열어 주세요.</p>'));
+        const token = await client.ensureToken(mall, (t) => store.upsertMall(mall.mall_id, t, now().toISOString()), now());
+        await syncPayments({ store, client, mallId: mall.mall_id, token, now: now() });
+        return send(res, 302, '', { Location: '/app' });
       }
 
       if (route === 'POST /app/settings') {

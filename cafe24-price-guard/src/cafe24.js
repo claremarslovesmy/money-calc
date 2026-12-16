@@ -90,6 +90,11 @@ export function createClient({ clientId, clientSecret, fetchImpl = fetch, sleepI
       }
     },
 
+    // 이 쇼핑몰이 우리 앱에 결제한 내역. payment_status: paid | refund, expiration_date: 이용 만료일
+    payments: (mallId, accessToken, { start, end }) =>
+      api(mallId, accessToken, '/admin/appstore/payments', { query: { start_date: start, end_date: end, limit: 100 } })
+        .then((j) => j.payments ?? []),
+
     // 유료 결제 주문을 만든다. 돌려받은 confirmation_url로 운영자를 보내면 카페24에서 결제한다.
     createAppOrder: (mallId, accessToken, { name, amount, returnUrl, recurring = true }) =>
       api(mallId, accessToken, '/admin/appstore/orders', {

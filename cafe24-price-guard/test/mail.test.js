@@ -24,6 +24,7 @@ test('발송 실패한 알림은 다음 점검 때 다시 보낸다', async () =
   const store = openStore();
   store.upsertMall('testmall', { access_token: 'a', refresh_token: 'r', expires_at: '2099-01-01T00:00:00.000' }, 'x');
   store.saveSettings('testmall', {}, 'o@example.com');
+  store.setPaidUntil('testmall', '2099-01-01T00:00:00+09:00', '2026-12-17T00:00:00.000Z');
   let products = [{ product_no: 1, product_name: '상품', price: '0', selling: 'T' }];
   const client = { ensureToken: async () => 'a', products: async function* () { yield* products; } };
   let fail = true; const sent = [];
