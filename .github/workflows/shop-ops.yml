@@ -1,0 +1,50 @@
+name: Shop automation
+on:
+  schedule:
+    - cron: '17 * * * *'   # hourly: paid orders -> CJ, tracking -> PayPal
+    - cron: '40 18 * * *'  # daily 03:40 KST: refresh catalog and prices
+  workflow_dispatch:
+    inputs:
+      task: { description: 'fulfill or source', default: 'fulfill' }
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency:
+  group: shop-ops
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Refresh catalog
+        if: github.event.schedule == '40 18 * * *' || inputs.task == 'source'
+        env: { CJ_API_KEY: '${{ secrets.CJ_API_KEY }}' }
+        run: node shop/scripts/source.mjs
+      - name: Fulfil orders
+        if: github.event.schedule != '40 18 * * *' && inputs.task != 'source'
+        env:
+          CJ_API_KEY: ${{ secrets.CJ_API_KEY }}
+          PAYPAL_CLIENT_ID: ${{ secrets.PAYPAL_CLIENT_ID }}
+          PAYPAL_SECRET: ${{ secrets.PAYPAL_SECRET }}
+        run: node shop/scripts/fulfill.mjs
+      - name: Raise an issue if something needs a human
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          if [ -s shop/state/alerts.txt ]; then
+            gh issue create --title "Shop needs attention ($(date -u +%F))" --body-file shop/state/alerts.txt
+          fi
+          rm -f shop/state/alerts.txt
+      - name: Save state and redeploy if the catalog changed
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git config user.name shop-bot; git config user.email shop-bot@users.noreply.github.com
+          git add shop/data shop/state
+          if git diff --cached --quiet; then exit 0; fi
+          catalog_changed=$(git diff --cached --name-only | grep -c '^shop/data/' || true)
+          git commit -m "shop: automatic update"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          if [ "$catalog_changed" != 0 ]; then gh workflow run pages.yml --ref ${{ github.ref_name }}; fi

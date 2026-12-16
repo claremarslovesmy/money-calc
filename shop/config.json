@@ -1,0 +1,30 @@
+{
+  "storeName": "Nomad Desk Supply",
+  "tagline": "Compact gear for working from anywhere",
+  "baseUrl": "https://claremarslovesmy.github.io/money-calc/shop",
+  "contactEmail": "",
+  "currency": "USD",
+  "shipTo": "US",
+  "shipFrom": "CN",
+  "niche": [
+    "laptop stand", "portable monitor", "usb c hub", "travel adapter",
+    "cable organizer", "desk lamp", "wireless charger", "bluetooth keyboard",
+    "noise cancelling earbuds", "travel backpack", "neck pillow", "phone stand"
+  ],
+  "sourcing": {
+    "perKeyword": 4,
+    "maxProducts": 48,
+    "minCostUsd": 3,
+    "maxCostUsd": 45,
+    "minInventory": 30,
+    "maxShippingDays": 15
+  },
+  "pricing": {
+    "markup": 2.0,
+    "minProfitUsd": 7,
+    "paypalPct": 0.054,
+    "paypalFixedUsd": 0.49,
+    "roundTo": 0.99
+  },
+  "paypalClientId": ""
+}

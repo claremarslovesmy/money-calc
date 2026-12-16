@@ -19,8 +19,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Build calculator site + shop
+        run: |
+          cp -r site _site
+          node shop/scripts/build.mjs _site/shop
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: _site
       - id: d
         uses: actions/deploy-pages@v4
