@@ -1,7 +1,7 @@
 // ===== 사이트 설정: 이 파일만 고치면 됩니다 =====
 window.SITE = {
   name: "돈계산기",
-  url: "https://example.pages.dev",     // 배포 후 실제 주소로 교체
+  url: "https://claremarslovesmy.github.io/money-calc",     // 배포 후 실제 주소로 교체
   adsenseClient: "",                    // 예: "ca-pub-1234567890123456" (승인 후 입력하면 광고 자동 표시)
   gaId: ""                              // 선택: Google Analytics 측정 ID (예: "G-XXXXXXX")
 };
