@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:56:28.730Z",
+  "generatedAt": "2026-12-16T17:05:28.465Z",
   "products": [
     {
       "pid": "1959882763077206018",
@@ -31,7 +31,7 @@
           "image": "https://cf.cjdropshipping.com/e8930315-0d85-4282-b8ab-936276e485b1.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:53:26.858Z"
+      "updatedAt": "2026-12-16T16:59:01.160Z"
     },
     {
       "pid": "2508270727211626000",
@@ -65,7 +65,7 @@
           "image": "https://oss-cf.cjdropshipping.com/product/2025/08/27/07/e74fc55f-0f65-4d32-8838-39533299a986.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:53:29.294Z"
+      "updatedAt": "2026-12-16T16:59:03.928Z"
     },
     {
       "pid": "2412211010521606800",
@@ -117,7 +117,7 @@
           "image": "https://oss-cf.cjdropshipping.com/product/2024/12/21/10/ff9c1671-6f4b-48f3-9169-0c96dc47f071_trans.jpeg"
         }
       ],
-      "updatedAt": "2026-12-16T16:53:36.003Z"
+      "updatedAt": "2026-12-16T16:59:16.257Z"
     },
     {
       "pid": "2502210309191629601",
@@ -214,7 +214,206 @@
           "image": "https://cf.cjdropshipping.com/quick/product/c2103f99-fe5a-448f-84ef-dcff9270350c.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:53:38.492Z"
+      "updatedAt": "2026-12-16T16:59:18.799Z"
+    },
+    {
+      "pid": "C6FF1D00-6370-4978-9711-49F54F79EA55",
+      "slug": "multi-function-hub-ea55",
+      "title": "Multi-function hub",
+      "keyword": "usb hub",
+      "category": "Consumer Electronics / Accessories & Parts / Home Electronic Accessories",
+      "image": "https://cf.cjdropshipping.com/20200306/45048422632.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/20200306/45048422632.jpg",
+        "https://cf.cjdropshipping.com/15504192/267251396596.jpg",
+        "https://cf.cjdropshipping.com/20200306/2525073108980.jpg",
+        "https://cf.cjdropshipping.com/20200306/593309777352.jpg",
+        "https://cf.cjdropshipping.com/20200306/1815880656863.jpg",
+        "https://cf.cjdropshipping.com/20200306/45048422632.jpg"
+      ],
+      "description": "Product name: Dual Type-C HUB Seven-in-One HDMI Docking Station Product model: T-808 Product Color: Classic Silver Space Gray Interface type: dual Type-C 3.1 high-speed interface Expansion port: USB3.0 * 2 + USB-C data + USB-C PD charging (compatible with Thunderbolt 3 standard) + HDMI 4K HD Transmission rate: TYPE-C to USB3.1 theoretical speed 10Gbps, backward compatible with USB3.0 / USB2.0 / USB1.1 Power output: voltage: 5V-20V current 3A-5A power: 15W-100W Product size: 12.7Cm long, 3Cm wide, 1Cm thick Product material: high-end aluminum-magnesium alloy material Product packaging: exquisite carton + blister inner support Package size 16cm * 7.5cm * 1.6cm",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 5.75,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "dtlgtK",
+          "vid": "F48CCE88-82A1-43FA-BC36-44F28212A08A",
+          "name": "Silver",
+          "cost": 17.88,
+          "price": 50.99,
+          "profit": 24.12,
+          "image": "https://cf.cjdropshipping.com/20190222/532587967104.JPG"
+        },
+        {
+          "code": "e7otQC",
+          "vid": "F7E77CEC-9142-4BDD-B8B9-3D9FB1776755",
+          "name": "Gray",
+          "cost": 17.88,
+          "price": 50.99,
+          "profit": 24.12,
+          "image": "https://cf.cjdropshipping.com/20190222/5307939201812.JPG"
+        }
+      ],
+      "updatedAt": "2026-12-16T16:59:36.965Z"
+    },
+    {
+      "pid": "1384438151581405184",
+      "slug": "notebook-computer-snap-on-usb3-0-hub-and-splitter-5184",
+      "title": "Notebook Computer Snap-On Usb3.0 Hub And Splitter",
+      "keyword": "usb hub",
+      "category": "Consumer Electronics > Home Audio & Video > Projectors & Acessories",
+      "image": "https://cf.cjdropshipping.com/1618910582719.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/1618910582719.jpg",
+        "https://cf.cjdropshipping.com/1618910582718.png",
+        "https://cf.cjdropshipping.com/1618910582726.png",
+        "https://cf.cjdropshipping.com/1618910582715.png",
+        "https://cf.cjdropshipping.com/1618910582719.jpg",
+        "https://cf.cjdropshipping.com/1618910582723.png"
+      ],
+      "description": "Product Information Model: MH4P Transmission rate: 5GBPS Whether external power supply: no external power supply Number of interfaces: snap-in 4-port USB3.0 Package Splitter*1",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 8.78,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "hUYOSQ",
+          "vid": "1384438153691140096",
+          "name": "Silver",
+          "cost": 7.2,
+          "price": 34.99,
+          "profit": 16.63,
+          "image": "https://cf.cjdropshipping.com/1618910582723.png"
+        }
+      ],
+      "updatedAt": "2026-12-16T16:59:39.529Z"
+    },
+    {
+      "pid": "1601850315123470336",
+      "slug": "travel-multifunctional-4-charging-dock-usb-converter-0336",
+      "title": "Travel Multifunctional 4 Charging Dock USB Converter",
+      "keyword": "usb hub",
+      "category": "Phones & Accessories > Mobile Phone Parts > Mobile Batteries",
+      "image": "https://cf.cjdropshipping.com/e884294b-b5eb-4718-bcad-5aef9999b27f.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/e884294b-b5eb-4718-bcad-5aef9999b27f.jpg",
+        "https://cf.cjdropshipping.com/b5ecf513-02f8-4570-949f-c829c0a4807f.jpg",
+        "https://cf.cjdropshipping.com/e884294b-b5eb-4718-bcad-5aef9999b27f.jpg",
+        "https://cf.cjdropshipping.com/b09686cc-e715-4945-af20-2cde5d6c1643.jpg",
+        "https://cf.cjdropshipping.com/232791d1-a3fd-4ceb-94a5-8be7d3255162.jpg",
+        "https://cf.cjdropshipping.com/2e0e4dc4-9e8b-464e-be17-730013846b36.jpg"
+      ],
+      "description": "Product information: Adaptation standard: multinational countries Conversion hole number: 4 digits Number of jacks: 2 5 holes Port type: 4USB port Charging standard: QC18W Input parameter: AC 100-240V Output parameters: DC 5V 2.4A Output power: 18W power cable Overall size: 50*50*65mm Packing list: 1* charging seat",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 6.84,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "mkiqTN",
+          "vid": "1601868791682707456",
+          "name": "Black-EU",
+          "cost": 8.96,
+          "price": 33.99,
+          "profit": 15.86,
+          "image": "https://cf.cjdropshipping.com/b5ecf513-02f8-4570-949f-c829c0a4807f.jpg"
+        },
+        {
+          "code": "wCLm40",
+          "vid": "1601868791682707457",
+          "name": "Blue and black-EU",
+          "cost": 8.96,
+          "price": 33.99,
+          "profit": 15.86,
+          "image": "https://cf.cjdropshipping.com/87a4fd3b-9f8f-4dfb-b68c-ac7658868366.jpg"
+        },
+        {
+          "code": "ojqhUk",
+          "vid": "1601868791686901760",
+          "name": "Green and black-EU",
+          "cost": 8.96,
+          "price": 33.99,
+          "profit": 15.86,
+          "image": "https://cf.cjdropshipping.com/5ed8333a-f1d8-483d-80ae-e0f94de253c7.jpg"
+        },
+        {
+          "code": "f4HNzN",
+          "vid": "1601868791686901761",
+          "name": "White and black-EU",
+          "cost": 8.96,
+          "price": 33.99,
+          "profit": 15.86,
+          "image": "https://cf.cjdropshipping.com/1fbe9251-15b4-4c6d-99d2-8d86234e6a6d.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-16T16:59:41.991Z"
+    },
+    {
+      "pid": "2501070833041606900",
+      "slug": "15w-wireless-chargers-stand-5-in1-led-digital-alarm-clock-fa-6900",
+      "title": "15W Wireless Chargers Stand 5 In1 LED Digital Alarm Clock Fast Charging Dock Station",
+      "keyword": "usb hub",
+      "category": "Consumer Electronics > Accessories & Parts > Charger",
+      "image": "https://oss-cf.cjdropshipping.com/product/2025/02/17/06/cb847781-7817-46e3-85a5-4324fa5ebc76.jpg",
+      "images": [
+        "https://oss-cf.cjdropshipping.com/product/2025/02/17/06/cb847781-7817-46e3-85a5-4324fa5ebc76.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2025/01/07/08/2b9b19a4-0108-4d88-a791-21c667461602_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2025/02/17/06/6d613c14-c5e4-46a0-9e7f-8d3976c7af39.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2025/02/17/06/38ef6679-a3e2-4228-a0f6-59a2f5056b62.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2025/02/17/06/279f8947-ca62-4e81-86cb-3835416ca847.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2025/01/07/08/765f0856-9188-4923-8d57-73fc16842e09_trans.jpeg"
+      ],
+      "description": "Overview: 1. Multi-Device Wireless Charging: Simultaneously support fast charging of multiple devices, including phones, watches, and headphones, while keeping track of time, temperature, and humidity with this multi-functional Wireless Charging Station. Perfect for those with busy lifefashions and numerous electronics to charge. 2. Simple Application: Enjoy an effortless charging experience with our fast wireless charging station. Simply place your phone, watch, and earphones on the dock and our 15W adapter will powers them up in just 2 hours. Modernize your powers-ups today. 3. Take It Anywhere: Whether you are on a travel or business trip, you can easily fold and carry this lightweight and portable wireless charging station that can charge multiple devices at once. It can also be used as an adjustable angle phone holder, suitable for your home and business needs. 4. Advanced Safety Features: Equipped with overcurrent and overvoltage protection, over temperature protection and foreign object detection function, our wireless charging dock provides safe and efficient charging. 5. Practical Function: This wireless charging dock not only charges your devices, but also displays the time, humidity, and temperature in real time, allowing you to know your environment at a glance and enjoy a more comfortable home. Looking for a hassle-free way to charge all your devices? Our Wireless Charging Station is the solution! Simply place your multiple devices on the stand to charge wireless",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 10.98,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "cCKusu",
+          "vid": "2501070833041607200",
+          "name": "Black-Suitable For Apple Watch",
+          "cost": 14.76,
+          "price": 54.99,
+          "profit": 25.79,
+          "image": "https://cf.cjdropshipping.com/quick/product/39824aeb-c08f-450e-86d2-7e6c397f078e.jpg"
+        },
+        {
+          "code": "ymvjd5",
+          "vid": "2501070833041607300",
+          "name": "Black-Suitable For Huawei Watch",
+          "cost": 14.76,
+          "price": 54.99,
+          "profit": 25.79,
+          "image": "https://cf.cjdropshipping.com/quick/product/39824aeb-c08f-450e-86d2-7e6c397f078e.jpg"
+        },
+        {
+          "code": "l41iND",
+          "vid": "2501070833041607500",
+          "name": "White-Suitable For Apple Watch",
+          "cost": 14.76,
+          "price": 54.99,
+          "profit": 25.79,
+          "image": "https://oss-cf.cjdropshipping.com/product/2025/01/07/08/77426a1e-0083-432f-b24c-d99ea05d2024.jpg"
+        },
+        {
+          "code": "VGiDR8",
+          "vid": "2501070833041607700",
+          "name": "White-Suitable For Huawei Watch",
+          "cost": 14.76,
+          "price": 54.99,
+          "profit": 25.79,
+          "image": "https://oss-cf.cjdropshipping.com/product/2025/01/07/08/77426a1e-0083-432f-b24c-d99ea05d2024.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-16T16:59:44.545Z"
     },
     {
       "pid": "1387205123079540736",
@@ -257,75 +456,7 @@
           "image": "https://cf.cjdropshipping.com/1619570240108.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:53:51.665Z"
-    },
-    {
-      "pid": "1381466105633181696",
-      "slug": "hdmi-to-vga-converter-computer-monitor-to-tv-hami-female-por-1696",
-      "title": "HDMI To VGA Converter Computer Monitor To TV Hami Female Port Vja Line High-Definition Ada",
-      "keyword": "travel adapter",
-      "category": "Home Improvement > Tools > Welding Equipment",
-      "image": "https://cf.cjdropshipping.com/1618202072103.jpg",
-      "images": [
-        "https://cf.cjdropshipping.com/1618202072103.jpg",
-        "https://cf.cjdropshipping.com/1618202072020.jpg",
-        "https://cf.cjdropshipping.com/1618202072103.jpg",
-        "https://cf.cjdropshipping.com/1618202071997.jpg",
-        "https://cf.cjdropshipping.com/1618202072088.jpg",
-        "https://cf.cjdropshipping.com/1618202072101.jpg"
-      ],
-      "description": "Product information: Material: ABS shell + gold-plated interface Interface: standard HDMI, VGA, 3.5mm audio port Audio: independent audio output Resolution: 1920*1080P Transmission direction: HDMI in VGA out Packing list： Adapter X1",
-      "shipping": {
-        "logisticName": "CJPacket SP Sensitive",
-        "costUsd": 5.99,
-        "days": "7-13"
-      },
-      "variants": [
-        {
-          "code": "yoAM_b",
-          "vid": "1381466107096993792",
-          "name": "Black",
-          "cost": 6.67,
-          "price": 27.99,
-          "profit": 13.33,
-          "image": "https://cf.cjdropshipping.com/1618202072103.jpg"
-        }
-      ],
-      "updatedAt": "2026-12-16T16:53:58.990Z"
-    },
-    {
-      "pid": "1418411932821622784",
-      "slug": "ac-adapter-2in1-supports-tv-conversion-host-charging-2784",
-      "title": "AC Adapter 2IN1 Supports TV Conversion Host Charging",
-      "keyword": "travel adapter",
-      "category": "Consumer Electronics > Accessories & Parts > Charger",
-      "image": "https://cf.cjdropshipping.com/cc9d9580-bcfa-46ce-acec-afc85ebffd8d.jpg",
-      "images": [
-        "https://cf.cjdropshipping.com/cc9d9580-bcfa-46ce-acec-afc85ebffd8d.jpg",
-        "https://cf.cjdropshipping.com/debb6935-8dee-4fa5-936c-a3bde985f203.jpg",
-        "https://cf.cjdropshipping.com/023ac37d-3524-479e-8fd6-8823ece6b3d1.jpg",
-        "https://cf.cjdropshipping.com/25133949-4891-440a-a384-0ec4e86f255c.jpg",
-        "https://cf.cjdropshipping.com/276fb315-d826-4e67-a311-24b562e8e105.jpg",
-        "https://cf.cjdropshipping.com/cc9d9580-bcfa-46ce-acec-afc85ebffd8d.jpg"
-      ],
-      "description": "Product information: Interface type: video/audio interface Applicable products: SWITCH Scope of application: 2IN1 supports TV conversion + host charging Connection method: direct Game version: genuine/original game software Video game rating; hardcore rating Applicable number: 1 Applicable age group; over 0 years old Suitable for gift-giving occasions; festivals, trade fairs, advertising promotions, business gifts Material; ABS Packing list: AC adapter*1",
-      "shipping": {
-        "logisticName": "CJPacket SP Sensitive",
-        "costUsd": 5.99,
-        "days": "7-13"
-      },
-      "variants": [
-        {
-          "code": "bYFmBq",
-          "vid": "1418415342790774784",
-          "name": "Black-220V US",
-          "cost": 18.17,
-          "price": 51.99,
-          "profit": 24.53,
-          "image": "https://cf.cjdropshipping.com/cc9d9580-bcfa-46ce-acec-afc85ebffd8d.jpg"
-        }
-      ],
-      "updatedAt": "2026-12-16T16:54:01.628Z"
+      "updatedAt": "2026-12-16T16:59:55.185Z"
     },
     {
       "pid": "1703055389602238464",
@@ -368,104 +499,41 @@
           "image": "https://cf.cjdropshipping.com/90a81314-7a9e-4874-a57f-ae7fb6cb13c4.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:54:08.732Z"
+      "updatedAt": "2026-12-16T17:00:32.645Z"
     },
     {
-      "pid": "1605139484134354944",
-      "slug": "ins-wooden-cute-mushroom-led-night-light-with-touch-switch-b-4944",
-      "title": "INS Wooden Cute Mushroom LED Night Light With Touch Switch Bedside Table Lamp For Bedroom ",
-      "keyword": "desk lamp",
-      "category": "Home Improvement > Indoor Lighting > Night Lights",
-      "image": "https://cf.cjdropshipping.com/869d309f-8053-4d03-a3b2-3893b00e3040.jpg",
+      "pid": "1697499491739381760",
+      "slug": "digital-storage-bag-data-cable-travel-portable-1760",
+      "title": "Digital Storage Bag Data Cable Travel Portable",
+      "keyword": "cable organizer",
+      "category": "Bags & Shoes > Men's Luggage & Bags > Men's Backpacks",
+      "image": "https://cf.cjdropshipping.com/b592906a-0964-4076-8e96-78bd398bb230.jpg",
       "images": [
-        "https://cf.cjdropshipping.com/869d309f-8053-4d03-a3b2-3893b00e3040.jpg",
-        "https://cf.cjdropshipping.com/54a6b9b7-5219-438e-bcae-db80d7327f0c.jpg",
-        "https://cf.cjdropshipping.com/ee5e84f5-a985-42c7-8974-4e0e36c8b296.jpg",
-        "https://cf.cjdropshipping.com/64c171af-4c78-488c-807d-d48443d842d7.jpg",
-        "https://cf.cjdropshipping.com/d6f5ab40-7e39-4136-9009-e94571f782e0.jpg",
-        "https://cf.cjdropshipping.com/200068c6-5ea9-4843-b09c-24687aaa7a4f.jpg"
+        "https://cf.cjdropshipping.com/b592906a-0964-4076-8e96-78bd398bb230.jpg",
+        "https://cf.cjdropshipping.com/c18505bd-4256-4778-93f5-1523ae381815_trans.jpeg",
+        "https://cf.cjdropshipping.com/78cdbc21-9da6-4796-b3e6-c238eec57d16.jpg",
+        "https://cf.cjdropshipping.com/70f2cfdc-b96d-4ce0-97a6-b50f69826c7c.jpg",
+        "https://cf.cjdropshipping.com/quick/product/4b559221-b4b6-47b3-989a-5d5054b68241.jpg",
+        "https://cf.cjdropshipping.com/b592906a-0964-4076-8e96-78bd398bb230.jpg"
       ],
-      "description": "Overview: Creative styling small night light Art slow life Personality design comfortable and warm Note: 1. The product is taken in kind, but because of lighting problems, pictures may have a slight chromatism. 2. Due to the difference between different monitors, the picture may not reflect the actual color of the item. Please consider this before the purchase. 3. Please allow slight deviation for the measurement data. Specification: Lampshade material: beech/rubber wood Dimensions :165*100 (mm) Lighting color :A - Walnut,A - Beech,B - walnut,B - beech,C - walnut,C - beech,D - walnut,D - beech Power of light source :2.4 (W) Package Content: Night Light*1pc",
+      "description": "Product information: Color: pale red and black Applicable gender: neutral/both men and women Function: waterproof, burden reduction Material: pu Popular elements: Plaid Packing list: Storage bag X1 Product Image:",
       "shipping": {
         "logisticName": "CJPacket SP Sensitive",
-        "costUsd": 11.42,
+        "costUsd": 7.98,
         "days": "7-13"
       },
       "variants": [
         {
-          "code": "Si5GH2",
-          "vid": "1605139484167909376",
-          "name": "A-Walnut color-2.4W",
-          "cost": 11.29,
-          "price": 48.99,
-          "profit": 23.14,
-          "image": "https://cf.cjdropshipping.com/239c47b0-9262-4e34-86e3-4ffa8d628767.jpg"
-        },
-        {
-          "code": "0PL2jg",
-          "vid": "1605139484172103680",
-          "name": "A-Beech-2.4W",
-          "cost": 11.29,
-          "price": 48.99,
-          "profit": 23.14,
-          "image": "https://cf.cjdropshipping.com/f0eeb465-1848-4826-989b-5744c54c51ca.jpg"
-        },
-        {
-          "code": "gYTobB",
-          "vid": "1605139484172103681",
-          "name": "B-Walnut color-2.4W",
-          "cost": 10.42,
-          "price": 46.99,
-          "profit": 22.12,
-          "image": "https://cf.cjdropshipping.com/d6f5ab40-7e39-4136-9009-e94571f782e0.jpg"
-        },
-        {
-          "code": "uwB7wj",
-          "vid": "1605139484176297984",
-          "name": "B-Beech-2.4W",
-          "cost": 11.29,
-          "price": 48.99,
-          "profit": 23.14,
-          "image": "https://cf.cjdropshipping.com/9ffc6b39-fd0a-4600-862c-afc023773858.jpg"
-        },
-        {
-          "code": "FU-mrp",
-          "vid": "1605139484176297985",
-          "name": "C-Walnut color-2.4W",
-          "cost": 9.68,
-          "price": 45.99,
-          "profit": 21.92,
-          "image": "https://cf.cjdropshipping.com/4bd52559-b239-4b18-b8ae-b060804c970a.jpg"
-        },
-        {
-          "code": "Pfd-Do",
-          "vid": "1605139484180492288",
-          "name": "C-Beech-2.4W",
-          "cost": 9.68,
-          "price": 45.99,
-          "profit": 21.92,
-          "image": "https://cf.cjdropshipping.com/9b1d91d5-37c4-4b61-ab03-b93e510b9cb0.jpg"
-        },
-        {
-          "code": "SSYFVK",
-          "vid": "1605139484180492289",
-          "name": "D-Walnut color-2.4W",
-          "cost": 9.68,
-          "price": 45.99,
-          "profit": 21.92,
-          "image": "https://cf.cjdropshipping.com/200068c6-5ea9-4843-b09c-24687aaa7a4f.jpg"
-        },
-        {
-          "code": "LYTAAb",
-          "vid": "1605139484180492290",
-          "name": "D-Beech-2.4W",
-          "cost": 9.68,
-          "price": 45.99,
-          "profit": 21.92,
-          "image": "https://cf.cjdropshipping.com/ee5e84f5-a985-42c7-8974-4e0e36c8b296.jpg"
+          "code": "neDqZT",
+          "vid": "1697499491772936192",
+          "name": "Canghong Black",
+          "cost": 9.86,
+          "price": 38.99,
+          "profit": 18.55,
+          "image": "https://cf.cjdropshipping.com/c18505bd-4256-4778-93f5-1523ae381815_trans.jpeg"
         }
       ],
-      "updatedAt": "2026-12-16T16:54:39.731Z"
+      "updatedAt": "2026-12-16T17:00:39.475Z"
     },
     {
       "pid": "1619525256841015296",
@@ -499,7 +567,7 @@
           "image": "https://oss-cf.cjdropshipping.com/product/2024/03/30/09/c5e623f7-0349-4528-8b22-e32d0339c1c1.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:54:46.584Z"
+      "updatedAt": "2026-12-16T17:01:27.508Z"
     },
     {
       "pid": "1588953401667366912",
@@ -560,7 +628,7 @@
           "image": "https://cf.cjdropshipping.com/59c73d91-31c8-4f5e-a64c-beb2e52d499d.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:54:53.975Z"
+      "updatedAt": "2026-12-16T17:01:36.809Z"
     },
     {
       "pid": "981CED52-CDFF-404B-9A39-61E8FF5F4EC3",
@@ -621,7 +689,7 @@
           "image": "https://cf.cjdropshipping.com/20200914/1108938920915.png"
         }
       ],
-      "updatedAt": "2026-12-16T16:55:01.562Z"
+      "updatedAt": "2026-12-16T17:01:45.304Z"
     },
     {
       "pid": "1586990909747638272",
@@ -664,7 +732,7 @@
           "image": "https://cf.cjdropshipping.com/quick/product/0608bc45-12fa-47a9-9bb9-f60813f65b10.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:55:04.069Z"
+      "updatedAt": "2026-12-16T17:01:47.992Z"
     },
     {
       "pid": "2097937230317543426",
@@ -707,7 +775,7 @@
           "image": "https://cf.cjdropshipping.com/4ffdfe33-ea77-4fa3-ada6-a39e985b7cb1.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:55:26.277Z"
+      "updatedAt": "2026-12-16T17:02:47.432Z"
     },
     {
       "pid": "2097563761447116801",
@@ -741,7 +809,7 @@
           "image": "https://cf.cjdropshipping.com/f8dd6400-8723-443e-b527-bd66c6da172d.png"
         }
       ],
-      "updatedAt": "2026-12-16T16:55:28.718Z"
+      "updatedAt": "2026-12-16T17:02:50.045Z"
     },
     {
       "pid": "2097554481468588033",
@@ -784,7 +852,7 @@
           "image": "https://cf.cjdropshipping.com/44d813fc-640b-4ae9-83df-5ef6ecf1c3ff.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:55:31.169Z"
+      "updatedAt": "2026-12-16T17:02:52.553Z"
     },
     {
       "pid": "2087074101906894850",
@@ -836,7 +904,7 @@
           "image": "https://cf.cjdropshipping.com/7e37fac8-1bbb-4b13-a632-73127788df92.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:55:33.635Z"
+      "updatedAt": "2026-12-16T17:02:55.564Z"
     },
     {
       "pid": "2407250317401626300",
@@ -888,7 +956,7 @@
           "image": "https://cf.cjdropshipping.com/quick/product/411e1b88-3ba0-43af-a457-e0750b6c3499.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:56:05.097Z"
+      "updatedAt": "2026-12-16T17:03:39.870Z"
     },
     {
       "pid": "1423126076338606080",
@@ -940,7 +1008,68 @@
           "image": "https://cf.cjdropshipping.com/dfe23610-a363-4c91-9e20-f87807a1ec51.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:56:07.550Z"
+      "updatedAt": "2026-12-16T17:03:42.402Z"
+    },
+    {
+      "pid": "2508270240011628600",
+      "slug": "pu-backpack-travel-large-capacity-8600",
+      "title": "PU Backpack Travel Large Capacity",
+      "keyword": "travel backpack",
+      "category": "Bags & Shoes > Men's Luggage & Bags > Men's Backpacks",
+      "image": "https://cf.cjdropshipping.com/quick/product/2eeb5dad-e822-4542-b100-dd1008fb0f23.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/quick/product/2eeb5dad-e822-4542-b100-dd1008fb0f23.jpg",
+        "https://cf.cjdropshipping.com/quick/product/1ba820bb-03c8-4322-9fc2-c25dbec7d42c.jpg",
+        "https://cf.cjdropshipping.com/quick/product/1424d260-030a-442b-8c52-a744ffe81374.jpg",
+        "https://cf.cjdropshipping.com/quick/product/2eeb5dad-e822-4542-b100-dd1008fb0f23.jpg",
+        "https://cf.cjdropshipping.com/quick/product/45716b11-24a2-486d-a0fa-79822fd02020.jpg",
+        "https://cf.cjdropshipping.com/quick/product/faccc308-c354-473b-915a-316c74bebda4.jpg"
+      ],
+      "description": "Product information: Lining texture: Polyester Color: gray, black, brown, brown Material: PU Lifting parts: telescopic handle Suitcase shape: square vertical model Size: length 24cm width 15cm height 31cm Packing list: Backpack *1 Product Image:",
+      "shipping": {
+        "logisticName": "LuWei Ordinary US",
+        "costUsd": 11.58,
+        "days": "4-8"
+      },
+      "variants": [
+        {
+          "code": "5nTl-x",
+          "vid": "2508270240011629000",
+          "name": "Gray",
+          "cost": 5.31,
+          "price": 36.99,
+          "profit": 17.61,
+          "image": "https://cf.cjdropshipping.com/quick/product/1ba820bb-03c8-4322-9fc2-c25dbec7d42c.jpg"
+        },
+        {
+          "code": "7UkLTi",
+          "vid": "2508270240011629300",
+          "name": "Black",
+          "cost": 5.31,
+          "price": 36.99,
+          "profit": 17.61,
+          "image": "https://cf.cjdropshipping.com/quick/product/c720bd47-9e32-4974-88a1-27c9d432ce52.jpg"
+        },
+        {
+          "code": "RmR_qZ",
+          "vid": "2508270240011629600",
+          "name": "Coffee",
+          "cost": 5.31,
+          "price": 36.99,
+          "profit": 17.61,
+          "image": "https://cf.cjdropshipping.com/quick/product/faccc308-c354-473b-915a-316c74bebda4.jpg"
+        },
+        {
+          "code": "Gb1dLQ",
+          "vid": "2508270240021620100",
+          "name": "Brown",
+          "cost": 5.31,
+          "price": 36.99,
+          "profit": 17.61,
+          "image": "https://cf.cjdropshipping.com/quick/product/d0b001d5-3e7a-4019-af24-565c40b6bee3.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-16T17:03:58.987Z"
     },
     {
       "pid": "1717813780857499648",
@@ -1037,7 +1166,7 @@
           "image": "https://cf.cjdropshipping.com/quick/product/de9b0136-e5e3-44cd-94e4-32ed1576888c.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:56:19.492Z"
+      "updatedAt": "2026-12-16T17:05:12.291Z"
     },
     {
       "pid": "1399948411737870336",
@@ -1071,7 +1200,7 @@
           "image": "https://cf.cjdropshipping.com/1622608441091.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:56:23.792Z"
+      "updatedAt": "2026-12-16T17:05:22.820Z"
     },
     {
       "pid": "1597165945188405248",
@@ -1141,7 +1270,7 @@
           "image": "https://cf.cjdropshipping.com/001172d2-d435-4afd-8f8d-ab109fbc88bf.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:56:26.232Z"
+      "updatedAt": "2026-12-16T17:05:25.408Z"
     },
     {
       "pid": "1709516292513861632",
@@ -1202,7 +1331,7 @@
           "image": "https://oss-cf.cjdropshipping.com/product/2023/12/18/07/1c41b11f-5549-44f0-9264-ee2a88316b91.jpg"
         }
       ],
-      "updatedAt": "2026-12-16T16:56:28.730Z"
+      "updatedAt": "2026-12-16T17:05:28.464Z"
     }
   ]
 }

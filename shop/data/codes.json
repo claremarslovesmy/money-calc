@@ -2542,5 +2542,117 @@
     "variant": "D-Beech-2.4W",
     "price": 45.99,
     "logisticName": "CJPacket SP Sensitive"
+  },
+  "hUYOSQ": {
+    "vid": "1384438153691140096",
+    "pid": "1384438151581405184",
+    "title": "Notebook Computer Snap-On Usb3.0 Hub And Splitter",
+    "variant": "Silver",
+    "price": 34.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "mkiqTN": {
+    "vid": "1601868791682707456",
+    "pid": "1601850315123470336",
+    "title": "Travel Multifunctional 4 Charging Dock USB Converter",
+    "variant": "Black-EU",
+    "price": 33.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "wCLm40": {
+    "vid": "1601868791682707457",
+    "pid": "1601850315123470336",
+    "title": "Travel Multifunctional 4 Charging Dock USB Converter",
+    "variant": "Blue and black-EU",
+    "price": 33.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "ojqhUk": {
+    "vid": "1601868791686901760",
+    "pid": "1601850315123470336",
+    "title": "Travel Multifunctional 4 Charging Dock USB Converter",
+    "variant": "Green and black-EU",
+    "price": 33.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "f4HNzN": {
+    "vid": "1601868791686901761",
+    "pid": "1601850315123470336",
+    "title": "Travel Multifunctional 4 Charging Dock USB Converter",
+    "variant": "White and black-EU",
+    "price": 33.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "cCKusu": {
+    "vid": "2501070833041607200",
+    "pid": "2501070833041606900",
+    "title": "15W Wireless Chargers Stand 5 In1 LED Digital Alarm Clock Fast Charging Dock Station",
+    "variant": "Black-Suitable For Apple Watch",
+    "price": 54.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "ymvjd5": {
+    "vid": "2501070833041607300",
+    "pid": "2501070833041606900",
+    "title": "15W Wireless Chargers Stand 5 In1 LED Digital Alarm Clock Fast Charging Dock Station",
+    "variant": "Black-Suitable For Huawei Watch",
+    "price": 54.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "l41iND": {
+    "vid": "2501070833041607500",
+    "pid": "2501070833041606900",
+    "title": "15W Wireless Chargers Stand 5 In1 LED Digital Alarm Clock Fast Charging Dock Station",
+    "variant": "White-Suitable For Apple Watch",
+    "price": 54.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "VGiDR8": {
+    "vid": "2501070833041607700",
+    "pid": "2501070833041606900",
+    "title": "15W Wireless Chargers Stand 5 In1 LED Digital Alarm Clock Fast Charging Dock Station",
+    "variant": "White-Suitable For Huawei Watch",
+    "price": 54.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "neDqZT": {
+    "vid": "1697499491772936192",
+    "pid": "1697499491739381760",
+    "title": "Digital Storage Bag Data Cable Travel Portable",
+    "variant": "Canghong Black",
+    "price": 38.99,
+    "logisticName": "CJPacket SP Sensitive"
+  },
+  "5nTl-x": {
+    "vid": "2508270240011629000",
+    "pid": "2508270240011628600",
+    "title": "PU Backpack Travel Large Capacity",
+    "variant": "Gray",
+    "price": 36.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "7UkLTi": {
+    "vid": "2508270240011629300",
+    "pid": "2508270240011628600",
+    "title": "PU Backpack Travel Large Capacity",
+    "variant": "Black",
+    "price": 36.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "RmR_qZ": {
+    "vid": "2508270240011629600",
+    "pid": "2508270240011628600",
+    "title": "PU Backpack Travel Large Capacity",
+    "variant": "Coffee",
+    "price": 36.99,
+    "logisticName": "LuWei Ordinary US"
+  },
+  "Gb1dLQ": {
+    "vid": "2508270240021620100",
+    "pid": "2508270240011628600",
+    "title": "PU Backpack Travel Large Capacity",
+    "variant": "Brown",
+    "price": 36.99,
+    "logisticName": "LuWei Ordinary US"
   }
 }
