@@ -51,6 +51,8 @@ for (const n of cfg.niche) {
     try {
       const d = await cj.detail(item.id);
       if (blocked(d.productNameEn) || !relevant(d.productNameEn, n)) continue;
+      const desc = cleanDescription(d.description);
+      if (claimsBrand(desc)) continue;
       const tkey = words(d.productNameEn).slice(0, 6).join(' ');
       if (titles.has(tkey)) continue; // same listing under another id
       const variants = (d.variants || []).filter((v) => v.variantSellPrice > 0).slice(0, 8);
@@ -77,7 +79,7 @@ for (const n of cfg.niche) {
         pid: d.pid, slug: slugify(d.productNameEn) + '-' + String(d.pid).slice(-4).toLowerCase(),
         title: cleanTitle(d.productNameEn), keyword: kw, category: d.categoryName || kw,
         image: d.bigImage || item.bigImage, images: [d.bigImage, ...images].filter(Boolean).slice(0, 6),
-        description: stripHtml(d.description || '').slice(0, 1500),
+        description: desc.slice(0, 1500),
         shipping: { logisticName: opt.logisticName, costUsd: opt.logisticPrice, days: opt.logisticAging },
         variants: vs, updatedAt: new Date().toISOString(),
       });
@@ -107,5 +109,18 @@ function slugify(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-')
 function cleanTitle(s) {
   return String(s).replace(/best[- ]selling/gi, ' ').replace(/(compatible with|suitable for)\s*(?=[,.]|$)/gi, ' ')
     .replace(/\s+([,.])/g, '$1').replace(/^[\s,.-]+/, '').replace(/\s+/g, ' ').trim().slice(0, 90);
+}
+// Supplier text is written for wholesalers: carton sizes, shipping weights and a dangling "Product Image:" label.
+function cleanDescription(html) {
+  return stripHtml(String(html || ''))
+    .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/(packaging dimensions|carton dimensions|carton size|volume|gross weight per carton|gross weight per unit|quantity per carton)\s*[:：]\s*[\d.*x× ]+(mm|cm|m³|m3|kg|g|pcs)?/gi, ' ')
+    .replace(/(product\s+)?(image|photo|picture)s?\s*[:：]?\s*$/i, ' ')
+    .replace(/\s+/g, ' ').trim();
+}
+// "Model: <brand> ..." or "Brand: <brand>" in the text means the item is sold as that brand's product.
+function claimsBrand(text) {
+  const m = String(text).toLowerCase().match(/\b(brand|model)\s*[:：]\s*([a-z0-9]+)/g) || [];
+  return m.some((x) => (cfg.sourcing.blockWords || []).includes(x.replace(/.*[:：]\s*/, '')));
 }
 function stripHtml(s) { return s.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim(); }
