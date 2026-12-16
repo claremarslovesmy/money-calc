@@ -23,6 +23,7 @@ assert.equal(decodeCart('abcdef*2;drop'), null);
 // Fake APIs
 const calls = []; let detailCalls = 0;
 const products = [1, 2, 3].map((n) => ({ id: `PID${n}`, nameEn: `Laptop Stand ${n}`, bigImage: `https://img/${n}.jpg`, sellPrice: `${5 * n}.00` }));
+products.push({ id: 'PIDY', nameEn: 'Makeup Brush Cleaner', bigImage: 'https://img/y.jpg', sellPrice: '9.00' });
 products.push({ id: 'PIDX', nameEn: 'Stand for Apple MacBook', bigImage: 'https://img/x.jpg', sellPrice: '9.00' });
 const server = http.createServer((req, res) => {
   let body = ''; req.on('data', (c) => (body += c)); req.on('end', () => {

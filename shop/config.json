@@ -7,18 +7,152 @@
   "shipTo": "US",
   "shipFrom": "CN",
   "niche": [
-    "laptop stand",
-    "portable monitor",
-    "usb c hub",
-    "travel adapter",
-    "cable organizer",
-    "desk lamp",
-    "wireless charger",
-    "bluetooth keyboard",
-    "noise cancelling earbuds",
-    "travel backpack",
-    "neck pillow",
-    "phone stand"
+    {
+      "q": "laptop stand",
+      "all": [
+        "laptop",
+        "stand"
+      ],
+      "none": [
+        "car",
+        "bed"
+      ]
+    },
+    {
+      "q": "portable monitor",
+      "all": [
+        "portable",
+        "monitor"
+      ],
+      "none": [
+        "car",
+        "camera",
+        "baby",
+        "blood",
+        "heart"
+      ]
+    },
+    {
+      "q": "usb c hub",
+      "all": [
+        "hub"
+      ],
+      "any": [
+        "usb",
+        "type"
+      ]
+    },
+    {
+      "q": "travel adapter",
+      "all": [
+        "adapter"
+      ],
+      "any": [
+        "travel",
+        "universal",
+        "plug"
+      ],
+      "none": [
+        "cable",
+        "headphone",
+        "car"
+      ]
+    },
+    {
+      "q": "cable organizer",
+      "all": [
+        "cable"
+      ],
+      "any": [
+        "organizer",
+        "storage"
+      ],
+      "none": [
+        "car"
+      ]
+    },
+    {
+      "q": "desk lamp",
+      "all": [
+        "desk",
+        "lamp"
+      ]
+    },
+    {
+      "q": "wireless charger",
+      "all": [
+        "wireless",
+        "charger"
+      ],
+      "none": [
+        "car"
+      ]
+    },
+    {
+      "q": "bluetooth keyboard",
+      "all": [
+        "keyboard"
+      ],
+      "any": [
+        "bluetooth",
+        "wireless"
+      ]
+    },
+    {
+      "q": "wireless earbuds",
+      "any": [
+        "earbuds",
+        "earphone",
+        "earphones",
+        "headset",
+        "headphone",
+        "headphones"
+      ],
+      "none": [
+        "adapter",
+        "case",
+        "cable"
+      ]
+    },
+    {
+      "q": "travel backpack",
+      "all": [
+        "backpack"
+      ],
+      "none": [
+        "pet",
+        "dog",
+        "cat",
+        "kids",
+        "school"
+      ]
+    },
+    {
+      "q": "neck pillow",
+      "all": [
+        "neck",
+        "pillow"
+      ],
+      "none": [
+        "car"
+      ]
+    },
+    {
+      "q": "phone stand",
+      "all": [
+        "phone"
+      ],
+      "any": [
+        "stand",
+        "holder"
+      ],
+      "none": [
+        "car",
+        "bike",
+        "bicycle",
+        "motorcycle"
+      ]
+    }
   ],
   "sourcing": {
     "perKeyword": 4,
@@ -74,7 +208,10 @@
       "powerbank",
       "lithium",
       "battery pack"
-    ]
+    ],
+    "searchSize": 50,
+    "maxShipUsd": 12,
+    "maxPriceUsd": 79.99
   },
   "pricing": {
     "markup": 2.0,
