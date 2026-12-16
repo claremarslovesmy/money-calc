@@ -3,6 +3,7 @@
 - 웹 화면: `site/` (정적, 빌드 없음) → GitHub Pages 자동 배포 (`.github/workflows/pages.yml`)
 - 서버: Supabase 프로젝트 `jasofit` (cissoibkkwcixtiftobw, 서울), Edge Function `generate` (배포 완료)
 - DB: `private.usage`(이용 횟수), `private.license`(이용권 확인 캐시). 자소서 본문은 저장하지 않음
+- 검색 유입: counter.html(글자수 세기), guide/(문항별 가이드 6종, `python3 tools/make_guides.py`로 생성)
 - 결제: Creem(판매 대리인, 한국 개인 가입·정산 가능) 월 구독 + 라이선스 키
 
 ## 수익 구조

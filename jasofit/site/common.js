@@ -1,9 +1,9 @@
 (function(){
-  var C = window.JF || {};
+  var C = window.JF || {}, B = window.JF_BASE || "./";
   var h = document.getElementById("hdr");
-  if (h) h.innerHTML = '<header class="top"><div class="wrap"><a class="logo" href="./">자소서<b>핏</b></a><nav><a href="./">AI 작성·첨삭</a><a href="./counter.html">글자수 세기</a><a href="./#pricing">요금</a></nav></div></header>';
+  if (h) h.innerHTML = '<header class="top"><div class="wrap"><a class="logo" href="' + B + '">자소서<b>핏</b></a><nav><a href="' + B + '">AI 작성·첨삭</a><a href="' + B + 'counter.html">글자수 세기</a><a href="' + B + 'guide/">작성 가이드</a><a href="' + B + '#pricing">요금</a></nav></div></header>';
   var f = document.getElementById("ftr");
-  if (f) f.innerHTML = '<footer><div class="wrap"><a href="./terms.html">이용약관</a><a href="./privacy.html">개인정보처리방침</a><a href="./refund.html">환불정책</a>' +
+  if (f) f.innerHTML = '<footer><div class="wrap"><a href="' + B + 'terms.html">이용약관</a><a href="' + B + 'privacy.html">개인정보처리방침</a><a href="' + B + 'refund.html">환불정책</a>' +
     (C.contactEmail ? '<a href="mailto:' + C.contactEmail + '">문의</a>' : '') +
     '<p>© ' + new Date().getFullYear() + ' 자소서핏. AI가 생성한 문장은 반드시 본인이 검토·수정한 뒤 제출하세요.</p></div></footer>';
   if (C.gaId) {
