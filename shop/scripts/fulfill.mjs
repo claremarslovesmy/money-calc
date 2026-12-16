@@ -1,0 +1,93 @@
+// Every 30 min: paid PayPal orders -> CJ orders (paid from CJ balance) -> tracking back to PayPal.
+// State keeps only ids, codes, amounts and statuses: no customer names or addresses are stored.
+import { writeFileSync } from 'node:fs';
+import { CJ, PayPal, config, p, readJson, writeJson, decodeCart } from './lib.mjs';
+
+const cfg = config();
+const { CJ_API_KEY, PAYPAL_CLIENT_ID, PAYPAL_SECRET } = process.env;
+if (!CJ_API_KEY || !PAYPAL_CLIENT_ID || !PAYPAL_SECRET) {
+  console.log('CJ_API_KEY / PAYPAL_CLIENT_ID / PAYPAL_SECRET not all set: skipping fulfillment.');
+  process.exit(0);
+}
+const cj = new CJ(CJ_API_KEY);
+const pp = new PayPal(PAYPAL_CLIENT_ID, PAYPAL_SECRET);
+const codes = readJson(p('data/codes.json'), {});
+const state = readJson(p('state/orders.json'), {});
+const alerts = [];
+const allowed = [].concat(cfg.shipTo);
+const now = new Date();
+const iso = (d) => d.toISOString().replace(/\.\d+Z$/, '-0000');
+
+// 1. New paid orders.
+const tx = await pp.transactions(iso(new Date(now - 7 * 864e5)), iso(now));
+for (const t of tx.transaction_details || []) {
+  const info = t.transaction_info || {};
+  const id = info.transaction_id;
+  const cart = decodeCart(info.custom_field);
+  const paid = parseFloat(info.transaction_amount?.value);
+  if (!id || !cart || !(paid > 0)) continue;
+  const prev = state[id];
+  if (prev && !(prev.status === 'failed' && prev.attempts < 3)) continue;
+
+  const rec = prev || { cart: info.custom_field, paid, currency: info.transaction_amount.currency_code, attempts: 0, createdAt: now.toISOString() };
+  const items = cart.map((c) => ({ ...c, ...codes[c.code] }));
+  const expected = +items.reduce((s, i) => s + (i.price || 0) * i.qty, 0).toFixed(2);
+  const addr = t.shipping_info?.address || {};
+  const problem =
+    items.some((i) => !i.vid) ? 'unknown product code in cart' :
+    rec.currency !== cfg.currency ? `currency ${rec.currency}` :
+    paid + 0.01 < expected ? `paid ${paid} < expected ${expected}` :
+    !allowed.includes(addr.country_code) ? `ship-to country ${addr.country_code || 'missing'} not served` : null;
+  if (problem) {
+    state[id] = { ...rec, status: 'needs_review', reason: problem };
+    alerts.push(`PayPal ${id}: ${problem}. Refund it in PayPal or fulfil by hand.`);
+    continue;
+  }
+
+  const phone = t.payer_info?.phone_number?.national_number || '';
+  try {
+    rec.attempts++;
+    const r = await cj.createOrder({
+      orderNumber: `PP-${id}`,
+      shippingCountryCode: addr.country_code, shippingCountry: addr.country_code,
+      shippingProvince: addr.state || addr.city, shippingCity: addr.city,
+      shippingAddress: addr.line1, shippingAddress2: addr.line2 || '',
+      shippingZip: addr.postal_code || '', shippingPhone: phone,
+      shippingCustomerName: t.shipping_info?.name || [t.payer_info?.payer_name?.given_name, t.payer_info?.payer_name?.surname].join(' '),
+      email: t.payer_info?.email_address || '',
+      logisticName: items[0].logisticName, fromCountryCode: cfg.shipFrom,
+      products: items.map((i) => ({ vid: i.vid, quantity: i.qty })),
+      payType: 2, remark: 'auto',
+    });
+    state[id] = { ...rec, status: 'ordered', cjOrderId: r.orderId, cjCost: r.actualPayment ?? null, orderedAt: now.toISOString() };
+    console.log(`Ordered ${id} -> CJ ${r.orderId}`);
+  } catch (e) {
+    const low = /balance|insufficient|余额/i.test(e.message);
+    if (low) rec.attempts--; // keep retrying until the wallet is topped up
+    if (low && !rec.lowAlert) { rec.lowAlert = true; alerts.push(`CJ balance too low to pay order for PayPal ${id}. Top up the CJ wallet; it retries automatically every hour.`); }
+    state[id] = { ...rec, status: 'failed', error: e.message.slice(0, 300) };
+    if (!low && rec.attempts >= 3) alerts.push(`PayPal ${id}: CJ order failed 3 times: ${e.message.slice(0, 200)}`);
+  }
+}
+
+// 2. Tracking numbers back to PayPal (buyer sees them in PayPal; also protects seller from INR disputes).
+for (const [id, o] of Object.entries(state)) {
+  if (o.status !== 'ordered' || !o.cjOrderId) continue;
+  try {
+    const d = await cj.orderDetail(o.cjOrderId);
+    const track = d?.trackNumber;
+    if (track) {
+      await pp.addTracking(id, track, d.logisticName || 'CJPacket');
+      Object.assign(o, { status: 'shipped', tracking: track, shippedAt: now.toISOString() });
+      console.log(`Shipped ${id}: ${track}`);
+    } else if (now - new Date(o.orderedAt) > 10 * 864e5) {
+      if (!o.lateAlert) alerts.push(`CJ order ${o.cjOrderId} (PayPal ${id}) has no tracking after 10 days.`);
+      o.lateAlert = true;
+    }
+  } catch (e) { console.warn(`tracking ${id}: ${e.message}`); }
+}
+
+writeJson(p('state/orders.json'), state);
+writeFileSync(p('state/alerts.txt'), alerts.join('\n'));
+const counts = Object.values(state).reduce((m, o) => ((m[o.status] = (m[o.status] || 0) + 1), m), {});
+console.log('Order states:', JSON.stringify(counts), alerts.length ? `| ${alerts.length} alert(s)` : '');
