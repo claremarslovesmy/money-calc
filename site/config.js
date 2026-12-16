@@ -13,7 +13,7 @@ window.SITE = {
     invest:    [{ title: "주식·ETF 투자 베스트셀러 보기", url: "" }]
   },
   // 수익원 3: 자매 서비스(디지털 상품 판매 사이트) 링크. 비어 있으면 숨김
-  productUrl: "shop/",
+  productUrl: "",
   // 수익원 4: 후원 링크 (토스 익명 송금 링크, Buy Me a Coffee 등). 비어 있으면 숨김
   donateUrl: ""
 };
