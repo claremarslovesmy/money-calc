@@ -15,28 +15,39 @@ const out = [];
 const firstPart = (str) => String(str || '').split(/[;,]/)[0].trim();
 const days = (aging) => Math.max(...String(aging || '99').split('-').map(Number).filter(Number.isFinite));
 
-for (const kw of cfg.niche) {
+const titles = new Set();
+const words = (name) => String(name || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().split(' ');
+// A product must actually be the thing the keyword names: CJ search returns loose matches.
+function relevant(name, n) {
+  const w = new Set(words(name));
+  return (n.all || []).every((x) => w.has(x)) && (!n.any || n.any.some((x) => w.has(x))) && !(n.none || []).some((x) => w.has(x));
+}
+
+for (const n of cfg.niche) {
+  const kw = n.q;
   let list = [];
   try {
-    const d = await cj.search(kw, 20);
+    const d = await cj.search(kw, s.searchSize || 50);
     list = (d.content || []).flatMap((c) => c.productList || []);
   } catch (e) { console.warn(`search "${kw}" failed: ${e.message}`); continue; }
 
   let taken = 0;
   for (const item of list) {
     if (taken >= s.perKeyword || out.length >= s.maxProducts) break;
-    if (seen.has(item.id) || blocked(item.nameEn)) continue;
+    if (seen.has(item.id) || blocked(item.nameEn) || !relevant(item.nameEn, n)) continue;
     const cost0 = parseFloat(firstPart(item.sellPrice));
     if (!(cost0 >= s.minCostUsd && cost0 <= s.maxCostUsd)) continue;
     try {
       const d = await cj.detail(item.id);
-      if (blocked(d.productNameEn)) continue;
+      if (blocked(d.productNameEn) || !relevant(d.productNameEn, n)) continue;
+      const tkey = words(d.productNameEn).slice(0, 6).join(' ');
+      if (titles.has(tkey)) continue; // same listing under another id
       const variants = (d.variants || []).filter((v) => v.variantSellPrice > 0).slice(0, 8);
       if (!variants.length) continue;
       const fr = (await cj.freight(cfg.shipFrom, cfg.shipTo, variants[0].vid)) || [];
       const opt = fr.filter((f) => days(f.logisticAging) <= s.maxShippingDays)
         .sort((a, b) => a.logisticPrice - b.logisticPrice)[0];
-      if (!opt) continue;
+      if (!opt || opt.logisticPrice > (s.maxShipUsd ?? Infinity)) continue;
       const vs = variants.map((v) => {
         const price = priceFor(v.variantSellPrice, opt.logisticPrice, cfg.pricing);
         return {
@@ -45,6 +56,10 @@ for (const kw of cfg.niche) {
           image: v.variantImage || null,
         };
       });
+      const sellable = vs.filter((v) => v.price <= (s.maxPriceUsd ?? Infinity));
+      if (!sellable.length) continue;
+      vs.length = 0; vs.push(...sellable);
+      titles.add(tkey);
       let images = d.productImageSet || [];
       if (typeof images === 'string') { try { images = JSON.parse(images); } catch { images = [images]; } }
       out.push({
