@@ -91,6 +91,12 @@ for (const [id, o] of Object.entries(state)) {
 try {
   const bal = Number((await cj.balance())?.amount);
   const meta = (state._meta ||= {});
+  if (Number.isFinite(bal)) {
+    // Flipping this file redeploys the site with checkout on or off.
+    const canSell = bal >= (cfg.minBalanceToSellUsd ?? 20);
+    if (readJson(p('data/status.json'), {}).canSell !== canSell) writeJson(p('data/status.json'), { canSell });
+    console.log(`CJ balance $${bal.toFixed(2)}: checkout ${canSell ? 'on' : 'off'}`);
+  }
   if (Number.isFinite(bal) && bal < (cfg.lowBalanceUsd ?? 30) && (!meta.lowBalanceAt || now - new Date(meta.lowBalanceAt) > 864e5)) {
     alerts.push(`CJ wallet balance is $${bal.toFixed(2)}. Top it up so new orders keep shipping automatically.`);
     meta.lowBalanceAt = now.toISOString();

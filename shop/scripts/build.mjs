@@ -8,7 +8,11 @@ const outDir = path.resolve(process.argv[2] || p('dist'));
 const demo = process.argv.includes('--demo');
 const cfg = config();
 const products = readJson(demo ? p('test/fixtures/products.json') : p('data/products.json'), { products: [] }).products;
-const live = !!cfg.paypalClientId && !demo && products.length > 0;
+// Client ID is public (it ships in the page); it comes from the PAYPAL_CLIENT_ID secret at deploy time.
+const clientId = process.env.PAYPAL_CLIENT_ID || cfg.paypalClientId || '';
+// Checkout stays off until the CJ wallet can actually pay for orders (see fulfill.mjs).
+const canSell = readJson(p('data/status.json'), { canSell: false }).canSell;
+const live = !!clientId && !demo && products.length > 0 && canSell;
 const base = demo ? '' : cfg.baseUrl;
 
 rmSync(outDir, { recursive: true, force: true });
@@ -115,7 +119,7 @@ ${g.items.map((x) => `<tr><td><a href="../p/${x.slug}.html">${esc(x.title)}</a><
 put('cart.html', page({
   title: `Cart | ${cfg.storeName}`, desc: 'Your cart',
   body: `<h1>Your cart</h1><div id="cart"></div><p class="total">Total: <b id="total">$0.00</b> · shipping included</p>
-${live ? `<div id="paypal"></div><script src="https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(cfg.paypalClientId)}&currency=${cfg.currency}&components=buttons"></script>`
+${live ? `<div id="paypal"></div><script src="https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(clientId)}&currency=${cfg.currency}&components=buttons"></script>`
        : `<p class="note">Checkout is opening soon.</p>`}
 <div id="done" hidden><h2>Thank you!</h2><p>Your order is confirmed. You will get a PayPal receipt, and the tracking number will appear in your PayPal activity once the parcel ships.</p></div>`,
 }));
@@ -142,4 +146,4 @@ put('feed.xml', `<?xml version="1.0"?>\n<rss xmlns:g="http://base.google.com/ns/
 ${products.flatMap((x) => x.variants.map((v) => `<item><g:id>${v.code}</g:id><g:item_group_id>${esc(x.pid)}</g:item_group_id><g:title>${esc(`${x.title}${x.variants.length > 1 ? ' - ' + v.name : ''}`.slice(0, 150))}</g:title><g:description>${esc(x.description.slice(0, 4000) || x.title)}</g:description><g:link>${esc(`${base}/p/${x.slug}.html`)}</g:link><g:image_link>${esc(v.image || x.image)}</g:image_link><g:availability>in_stock</g:availability><g:price>${v.price.toFixed(2)} ${cfg.currency}</g:price><g:condition>new</g:condition><g:identifier_exists>no</g:identifier_exists><g:shipping><g:country>${cfg.shipTo}</g:country><g:price>0.00 ${cfg.currency}</g:price></g:shipping></item>`)).join('\n')}
 </channel></rss>\n`);
 
-console.log(`Built ${products.length} product pages into ${outDir} (${live ? 'checkout live' : demo ? 'demo' : 'checkout off'}).`);
+console.log(`Built ${products.length} product pages into ${outDir} (${live ? 'checkout live' : demo ? 'demo' : `checkout off: clientId=${!!clientId} canSell=${canSell}`}).`);

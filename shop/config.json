@@ -221,5 +221,6 @@
     "roundTo": 0.99
   },
   "paypalClientId": "",
-  "lowBalanceUsd": 30
+  "lowBalanceUsd": 30,
+  "minBalanceToSellUsd": 20
 }
