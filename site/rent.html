@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>전월세 전환 계산기 | 전세↔월세 전환율 계산</title><meta name="description" content="전세 보증금을 월세로, 월세를 전세로 바꾸면 얼마인지 전환율로 계산합니다.">
+<meta property="og:title" content="전월세 전환 계산기 | 전세↔월세 전환율 계산"><meta property="og:description" content="전세 보증금을 월세로, 월세를 전세로 바꾸면 얼마인지 전환율로 계산합니다."><meta property="og:type" content="website">
+<link rel="canonical" href="https://claremarslovesmy.github.io/money-calc/rent.html"><link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="calc.js"></script>
+</head><body><script src="common.js"></script>
+<main>
+<h1>전월세 전환 계산기</h1><p class="lead">전세를 월세로 바꾸면 월 얼마인지, 반대로 월세는 전세 몇 원인지 계산합니다.</p>
+<div class="card"><label>전세 보증금 (원)</label><input id="j" data-money inputmode="numeric" value="300,000,000">
+<div class="row"><div><label>월세 보증금 (원)</label><input id="d" data-money inputmode="numeric" value="50,000,000"></div><div><label>월세 (원)</label><input id="m" data-money inputmode="numeric" value="1,000,000"></div></div>
+<label>전환율 (%)</label><input id="r" inputmode="decimal" value="4.5"><div class="note">법정 상한은 한국은행 기준금리 + 2%입니다. 시장 전환율은 지역마다 다릅니다.</div>
+<button onclick="run()">계산하기</button></div><div class="card" id="out" style="display:none"></div><div class="ad"></div><div data-aff="loan"></div><div data-promo></div>
+<article class="card"><h2>전월세 전환율 공식</h2><p>월세 = (전세 보증금 − 월세 보증금) × 전환율 ÷ 12<br>전세 환산액 = 월세 보증금 + 월세 × 12 ÷ 전환율</p><p>전세대출 금리가 전환율보다 낮다면 대출을 받아 전세로 사는 편이, 높다면 월세가 유리할 수 있습니다.</p></article></main>
+<script>function run(){var r=CALC.rent({jeonse:num("j"),deposit:num("d"),monthlyRent:num("m"),ratePct:parseFloat(document.getElementById("r").value)||4.5});var o=document.getElementById("out");o.style.display="block";
+o.innerHTML='<table><tr><td>전세 → 월세 전환 시 월세</td><td><b>'+won(r.toMonthly)+'</b></td></tr><tr><td>현재 월세의 전세 환산액</td><td><b>'+won(r.toJeonse)+'</b></td></tr></table>'}run();</script></body></html>

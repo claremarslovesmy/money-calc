@@ -11,3 +11,4 @@ button{margin-top:16px;width:100%;padding:13px;font-size:17px;font-weight:700;bo
 .grid a b{display:block;font-size:18px;margin-bottom:4px}.grid a span{color:#5b6475;font-size:14px}.note{font-size:13px;color:#7a8291}
 .ad{min-height:100px;margin:18px 0}.scroll{max-height:420px;overflow:auto}footer{text-align:center;font-size:13px;color:#7a8291;padding:30px 18px}
 article h2{font-size:20px;margin-top:28px}
+.aff a{display:block;margin:8px 0;font-weight:600}.promo{background:#eef3ff;border-color:#c9d8ff}.btn{display:inline-block;padding:10px 16px;background:#2457d6;color:#fff;border-radius:8px;text-decoration:none;font-weight:700}

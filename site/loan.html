@@ -2,7 +2,7 @@
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>대출 이자 계산기 | 원리금균등·원금균등·만기일시 상환표</title><meta name="description" content="주택담보대출, 신용대출 월 상환액과 총 이자를 상환 방식별로 비교하고 월별 상환 스케줄을 확인하세요.">
 <meta property="og:title" content="대출 이자 계산기 | 원리금균등·원금균등·만기일시 상환표"><meta property="og:description" content="주택담보대출, 신용대출 월 상환액과 총 이자를 상환 방식별로 비교하고 월별 상환 스케줄을 확인하세요."><meta property="og:type" content="website">
-<link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="calc.js"></script>
+<link rel="canonical" href="https://claremarslovesmy.github.io/money-calc/loan.html"><link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="calc.js"></script>
 </head><body><script src="common.js"></script>
 <main>
 <h1>대출 이자 계산기</h1><p class="lead">상환 방식별 월 납입액과 총 이자를 비교하세요.</p>
@@ -10,7 +10,7 @@
 <div class="row"><div><label>연 이자율 (%)</label><input id="r" inputmode="decimal" value="4.5"></div><div><label>기간 (개월)</label><input id="m" type="number" value="360"></div></div>
 <label>상환 방식</label><select id="t"><option value="equal">원리금균등</option><option value="principal">원금균등</option><option value="bullet">만기일시</option></select>
 <button onclick="run()">계산하기</button></div>
-<div class="card" id="out" style="display:none"></div><div class="ad"></div>
+<div class="card" id="out" style="display:none"></div><div class="ad"></div><div data-aff="loan"></div><div data-promo></div>
 <article class="card"><h2>상환 방식 차이</h2><p><b>원리금균등</b>은 매달 같은 금액을 냅니다. <b>원금균등</b>은 처음 부담이 크지만 총 이자가 가장 적습니다. <b>만기일시</b>는 매달 이자만 내고 만기에 원금을 한 번에 갚아 총 이자가 가장 많습니다.</p></article></main>
 <script>function run(){var P=num("p"),r=parseFloat(document.getElementById("r").value)||0,m=num("m"),t=document.getElementById("t").value;
 var cmp=["equal","principal","bullet"].map(function(k){return[k,CALC.loan(P,r,m,k)]});var L=CALC.loan(P,r,m,t);var nm={equal:"원리금균등",principal:"원금균등",bullet:"만기일시"};

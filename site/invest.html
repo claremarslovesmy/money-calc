@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>복리 계산기 | 적립식 투자 수익 계산 (ETF·주식)</title><meta name="description" content="매달 적립식으로 투자하면 몇 년 뒤 얼마가 되는지 복리로 계산합니다.">
+<meta property="og:title" content="복리 계산기 | 적립식 투자 수익 계산 (ETF·주식)"><meta property="og:description" content="매달 적립식으로 투자하면 몇 년 뒤 얼마가 되는지 복리로 계산합니다."><meta property="og:type" content="website">
+<link rel="canonical" href="https://claremarslovesmy.github.io/money-calc/invest.html"><link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="calc.js"></script>
+</head><body><script src="common.js"></script>
+<main>
+<h1>복리 투자 계산기</h1><p class="lead">매달 꾸준히 투자하면 복리로 얼마나 불어나는지 확인하세요.</p>
+<div class="card"><div class="row"><div><label>초기 투자금 (원)</label><input id="i" data-money inputmode="numeric" value="10,000,000"></div><div><label>월 적립액 (원)</label><input id="m" data-money inputmode="numeric" value="500,000"></div></div>
+<div class="row"><div><label>연 기대수익률 (%)</label><input id="r" inputmode="decimal" value="7"></div><div><label>기간 (년)</label><input id="y" type="number" value="20"></div></div>
+<button onclick="run()">계산하기</button></div><div class="card" id="out" style="display:none"></div><div class="ad"></div><div data-aff="invest"></div><div data-promo></div>
+<article class="card"><h2>복리의 힘</h2><p>월 50만 원을 연 7%로 20년 적립하면 원금 1억 2천만 원이 약 2억 6천만 원이 됩니다. 기간이 길수록 이자가 이자를 낳아 증가 폭이 커집니다. 실제 투자 수익률은 보장되지 않으며 세금과 수수료는 반영하지 않았습니다.</p></article></main>
+<script>function run(){var r=CALC.invest({initial:num("i"),monthly:num("m"),ratePct:parseFloat(document.getElementById("r").value)||0,years:num("y")});var o=document.getElementById("out");o.style.display="block";
+o.innerHTML='<div>최종 평가액</div><div class="big">'+won(r.balance)+'</div><div class="note">원금 '+won(r.paid)+' · 수익 '+won(r.gain)+'</div><div class="scroll"><table><tr><th>연차</th><th>누적 원금</th><th>평가액</th></tr>'+r.rows.map(function(x){return"<tr><td>"+x.year+"년</td><td>"+won(x.paid)+"</td><td>"+won(x.balance)+"</td></tr>"}).join("")+'</table></div>'}run();</script></body></html>

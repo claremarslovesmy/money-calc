@@ -2,7 +2,7 @@
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>적금 이자 계산기 | 예금·적금 세후 만기 수령액</title><meta name="description" content="월 납입액과 금리를 넣으면 적금·예금의 세후 이자와 만기 수령액을 계산합니다. 단리·복리, 비과세 지원.">
 <meta property="og:title" content="적금 이자 계산기 | 예금·적금 세후 만기 수령액"><meta property="og:description" content="월 납입액과 금리를 넣으면 적금·예금의 세후 이자와 만기 수령액을 계산합니다. 단리·복리, 비과세 지원."><meta property="og:type" content="website">
-<link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="calc.js"></script>
+<link rel="canonical" href="https://claremarslovesmy.github.io/money-calc/savings.html"><link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="calc.js"></script>
 </head><body><script src="common.js"></script>
 <main>
 <h1>적금·예금 이자 계산기</h1><p class="lead">세금(15.4%)을 뗀 실제 만기 수령액을 확인하세요.</p>
@@ -11,7 +11,7 @@
 <div class="row"><div><label>연 이자율 (%)</label><input id="r" inputmode="decimal" value="3.5"></div><div><label>기간 (개월)</label><input id="m" type="number" value="12"></div></div>
 <div class="row"><div><label>이자 방식</label><select id="c"><option value="0">단리</option><option value="1">월복리</option></select></div><div><label>과세</label><select id="x"><option value="0">일반과세 15.4%</option><option value="1">비과세</option></select></div></div>
 <button onclick="run()">계산하기</button></div>
-<div class="card" id="out" style="display:none"></div><div class="ad"></div>
+<div class="card" id="out" style="display:none"></div><div class="ad"></div><div data-aff="savings"></div><div data-promo></div>
 <article class="card"><h2>적금 이자가 생각보다 적은 이유</h2><p>적금은 매달 넣은 돈마다 예치 기간이 다릅니다. 첫 달에 넣은 돈은 12개월, 마지막 달에 넣은 돈은 1개월 동안만 이자가 붙기 때문에, 연 3.5% 적금의 실제 이자는 원금 대비 약 1.9% 수준입니다.</p></article></main>
 <script>document.getElementById("t").onchange=function(){document.getElementById("al").textContent=this.value==="deposit"?"예치 금액 (원)":"월 납입액 (원)"};
 function run(){var s=CALC.savings({type:document.getElementById("t").value,amount:num("a"),ratePct:parseFloat(document.getElementById("r").value)||0,months:num("m"),compound:document.getElementById("c").value==="1",taxFree:document.getElementById("x").value==="1"},RATES);

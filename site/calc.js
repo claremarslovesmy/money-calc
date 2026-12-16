@@ -51,5 +51,11 @@
     var tax=o.taxFree?0:Math.floor(interest*R.interestTax/10)*10;
     return {principal:principal,interest:interest,tax:tax,total:principal+interest-tax};
   };
+  // 시급·주휴수당
+  C.hourly=function(o){var h=Math.min(o.weeklyHours,40);var holiday=o.weeklyHours>=15?h/40*8*o.wage:0;var weekly=o.wage*o.weeklyHours+holiday;var holH=o.weeklyHours>=15?h/40*8:0;var mh=Math.round((o.weeklyHours+holH)*365/7/12);return {holidayPay:holiday,weekly:weekly,monthlyHours:mh,monthly:mh*o.wage,annual:mh*o.wage*12};};
+  // 전월세 전환
+  C.rent=function(o){var r=o.ratePct/100;return {toMonthly:Math.max(0,o.jeonse-o.deposit)*r/12,toJeonse:o.deposit+o.monthlyRent*12/r};};
+  // 복리 투자
+  C.invest=function(o){var r=o.ratePct/100/12,n=o.years*12,bal=o.initial,rows=[];for(var k=1;k<=n;k++){bal=bal*(1+r)+o.monthly;if(k%12===0)rows.push({year:k/12,paid:o.initial+o.monthly*k,balance:bal})}var paid=o.initial+o.monthly*n;return {balance:bal,paid:paid,gain:bal-paid,rows:rows};};
   if(typeof module!=="undefined")module.exports=C;else root.CALC=C;
 })(this);
