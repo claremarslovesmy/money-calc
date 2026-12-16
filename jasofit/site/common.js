@@ -1,7 +1,7 @@
 (function(){
   var C = window.JF || {}, B = window.JF_BASE || "./";
   var h = document.getElementById("hdr");
-  if (h) h.innerHTML = '<header class="top"><div class="wrap"><a class="logo" href="' + B + '">자소서<b>핏</b></a><nav><a href="' + B + '">AI 작성·첨삭</a><a href="' + B + 'counter.html">글자수 세기</a><a href="' + B + 'guide/">작성 가이드</a><a href="' + B + '#pricing">요금</a></nav></div></header>';
+  if (h) h.innerHTML = '<header class="top"><div class="wrap"><a class="logo" href="' + B + '">자소서<b>핏</b></a><nav><a href="' + B + '">AI 작성·첨삭</a><a href="' + B + 'counter.html">글자수 세기</a><a href="' + B + 'check.html">문장 점검</a><a href="' + B + 'guide/">작성 가이드</a><a href="' + B + '#pricing">요금</a></nav></div></header>';
   var f = document.getElementById("ftr");
   if (f) f.innerHTML = '<footer><div class="wrap"><a href="' + B + 'terms.html">이용약관</a><a href="' + B + 'privacy.html">개인정보처리방침</a><a href="' + B + 'refund.html">환불정책</a>' +
     (C.contactEmail ? '<a href="mailto:' + C.contactEmail + '">문의</a>' : '') +

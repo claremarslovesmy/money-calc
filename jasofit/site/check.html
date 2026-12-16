@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>자소서 문장 점검기 - 상투어·반복 단어·맞춤법 실수 찾기 | 자소서핏</title>
+<meta name="description" content="자기소개서를 붙여 넣으면 상투적 표현, 반복되는 단어, 너무 긴 문장, 같은 어미 반복, 자주 틀리는 맞춤법, 숫자 근거 유무를 바로 찾아 줍니다. 무료, 저장 안 함.">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<style>
+mark{border-radius:4px;padding:0 2px}
+mark.c{background:#ffe1b3}mark.s{background:#ffc9c9}mark.l{background:#e3e9ff}
+.issue{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.issue b{display:inline-block;min-width:92px}
+.score{font-size:44px;font-weight:800}
+.legend span{font-size:13px;margin-right:10px}
+</style>
+</head>
+<body>
+<div id="hdr"></div>
+<main class="wrap">
+  <section class="hero">
+    <h1>자소서 문장 점검기</h1>
+    <p>상투적 표현, 반복 단어, 긴 문장, 같은 어미 반복, 자주 틀리는 맞춤법을 바로 표시합니다. 글은 내 브라우저에서만 검사되고 저장되지 않습니다.</p>
+  </section>
+  <section class="card">
+    <label for="t">자기소개서</label>
+    <textarea id="t" style="min-height:260px" placeholder="검사할 자기소개서를 붙여 넣으세요."></textarea>
+    <button class="btn block" id="go" type="button">점검하기</button>
+  </section>
+  <section class="card hide" id="res">
+    <div class="inline" style="justify-content:space-between">
+      <div><div class="meta">문장 점수</div><div class="score" id="score"></div></div>
+      <div class="legend"><span><mark class="c">상투어</mark></span><span><mark class="s">맞춤법</mark></span><span><mark class="l">긴 문장</mark></span></div>
+    </div>
+    <div id="list"></div>
+    <h3 style="font-size:16px">표시된 원문</h3>
+    <div class="out" id="marked" style="background:#fafbfd;border-radius:10px;padding:14px"></div>
+  </section>
+  <section class="card">
+    <h2 style="margin-top:0;font-size:18px">고칠 곳이 많다면</h2>
+    <p class="meta" style="font-size:15px">AI 첨삭은 문항 적합성·직무 연관성·구체성·구성·문장력 5개 항목 점수와 수정본을 글자수에 맞춰 드립니다. 하루 2회 무료.</p>
+    <a class="btn" href="./">AI 첨삭 받기 →</a>
+  </section>
+  <section class="card faq">
+    <h2 style="margin-top:0">무엇을 검사하나요?</h2>
+    <h3>상투적 표현</h3><p>"어릴 적부터", "최선을 다하는", "열정" 처럼 많은 지원자가 쓰는 말은 인상이 남지 않습니다. 대신 내가 한 행동과 결과를 쓰세요.</p>
+    <h3>반복 단어와 같은 어미</h3><p>같은 단어가 여러 번 나오거나 "~했습니다."가 연달아 이어지면 글이 단조로워 보입니다.</p>
+    <h3>긴 문장</h3><p>공백 포함 80자가 넘는 문장은 읽기 어렵습니다. 두 문장으로 나누세요.</p>
+    <h3>구체성</h3><p>숫자(기간, 인원, 비율, 금액)가 하나도 없으면 경험의 크기가 전해지지 않습니다.</p>
+  </section>
+</main>
+<div id="ftr"></div>
+<script src="common.js"></script>
+<script>
+{
+const CLICHE = [
+  ["어릴 적부터","구체적인 계기가 된 사건으로 시작"],["어렸을 때부터","구체적인 계기가 된 사건으로 시작"],["화목한 가정","지금의 일하는 방식을 만든 경험으로 대체"],
+  ["최선을 다하","무엇을 어떻게 했는지 행동으로"],["열정","열정을 보여 주는 행동·결과로"],["성실","성실함이 드러난 기간·횟수로"],
+  ["책임감","책임을 진 구체적 상황으로"],["소통","어떤 방식으로 소통했는지로"],["누구보다","비교 대신 사실로"],
+  ["뼈저리게","담백한 표현으로"],["깨달았습니다","깨달은 뒤 달라진 행동으로"],["배울 수 있었습니다","배운 것을 어디에 썼는지로"],
+  ["많은 것을 배웠","배운 것 하나를 구체적으로"],["인재가 되겠습니다","입사 후 할 일을 구체적으로"],["보탬이 되겠습니다","어떤 업무로 기여할지로"],
+  ["이바지하","어떤 업무로 기여할지로"],["밑거름","구체적 결과로"],["귀사","회사 이름으로"],["다양한 경험","경험 하나를 구체적으로"],
+  ["글로벌 인재","구체적 역량(언어, 해외 경험)으로"],["도전 정신","도전한 일과 결과로"],["항상","사실 여부 확인, 빼도 되는지"],["정말","대부분 빼도 됨"],["매우","대부분 빼도 됨"]
+];
+const SPELL = [
+  [/몇일/g,"며칠"],[/어떻해/g,"어떻게 해 / 어떡해"],[/할께/g,"할게"],[/금새/g,"금세"],[/역활/g,"역할"],[/일일히/g,"일일이"],
+  [/바램/g,"바람"],[/내노라/g,"내로라"],[/왠만/g,"웬만"],[/웬지/g,"왠지"],[/설레임/g,"설렘"],[/되요/g,"돼요"],[/됬/g,"됐"],
+  [/안되/g,"안 되 (띄어 쓰기)"],[/않되/g,"안 되"],[/안했/g,"안 했 (띄어 쓰기)"],[/희안/g,"희한"],[/오랫만/g,"오랜만"],[/구지/g,"굳이"],
+  [/어의없/g,"어이없"],[/문안하/g,"무난하"],[/역량을 키웠/g,"역량을 길렀 / 키웠 (둘 다 가능, 반복 주의)"],[/할수/g,"할 수 (띄어 쓰기)"],[/될수/g,"될 수 (띄어 쓰기)"],[/수있/g,"수 있 (띄어 쓰기)"]
+].filter(x => !String(x[1]).includes("둘 다"));
+const STOP = new Set(["저는","제가","그리고","하지만","그래서","또한","통해","위해","대한","있는","하는","했습니다","있습니다","것을","것이","수","있었습니다","되었습니다","이를","이러한","그","이","저","할","한","및"]);
+const esc = s => s.replace(/[&<>]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;" })[c]);
+const $ = id => document.getElementById(id);
+$("t").value = localStorage.getItem("jf_chk") || "";
+$("t").oninput = () => localStorage.setItem("jf_chk", $("t").value);
+$("go").onclick = () => {
+  const text = $("t").value.trim(); if (!text) return;
+  const issues = []; const marks = []; let pen = 0;
+  for (const [w, tip] of CLICHE) { let i = -1, n = 0; while ((i = text.indexOf(w, i + 1)) > -1) { marks.push([i, i + w.length, "c"]); n++; } if (n) { issues.push(["상투어", `"${w}" ${n}회 → ${tip}`]); pen += 3 * n; } }
+  for (const [re, fix] of SPELL) { let m; re.lastIndex = 0; let n = 0, first = ""; while ((m = re.exec(text))) { marks.push([m.index, m.index + m[0].length, "s"]); n++; first = m[0]; } if (n) { issues.push(["맞춤법", `"${first}" ${n}회 → ${fix}`]); pen += 4 * n; } }
+  const sents = []; const re2 = /[^.!?。\n]+[.!?。]?/g; let m;
+  while ((m = re2.exec(text))) { const s = m[0].trim(); if (s.length > 1) sents.push([m.index + m[0].indexOf(s), s]); }
+  const long = sents.filter(([, s]) => s.length > 80);
+  long.forEach(([i, s]) => marks.push([i, i + s.length, "l"]));
+  if (long.length) { issues.push(["긴 문장", `80자 넘는 문장 ${long.length}개 → 두 문장으로 나누기`]); pen += 3 * long.length; }
+  const ends = sents.map(([, s]) => (s.replace(/[.!?。]$/, "").match(/(\S{1,4})$/) || [""])[0]);
+  let run = 1, worst = 1, word = ""; for (let i = 1; i < ends.length; i++) { if (ends[i] && ends[i] === ends[i - 1]) { run++; if (run > worst) { worst = run; word = ends[i]; } } else run = 1; }
+  if (worst >= 3) { issues.push(["같은 어미", `"~${word}"로 끝나는 문장이 ${worst}번 연속 → 어미 바꾸기`]); pen += 4; }
+  const words = (text.match(/[가-힣A-Za-z]{2,}/g) || []).map(w => w.replace(/(은|는|이|가|을|를|에|의|도|로|으로|에서|과|와|하고)$/, "")).filter(w => w.length >= 2 && !STOP.has(w));
+  const freq = {}; words.forEach(w => freq[w] = (freq[w] || 0) + 1);
+  const rep = Object.entries(freq).filter(([, n]) => n >= 4).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  if (rep.length) { issues.push(["반복 단어", rep.map(([w, n]) => `${w} ${n}회`).join(", ") + " → 일부를 다른 말로"]); pen += 2 * rep.length; }
+  const me = (text.match(/저는|제가/g) || []).length;
+  if (me >= 5) { issues.push(["주어 반복", `"저는/제가" ${me}회 → 문맥상 알 수 있으면 빼기`]); pen += 3; }
+  if (!/\d/.test(text)) { issues.push(["구체성", "숫자가 하나도 없습니다 → 기간·인원·비율·금액 등 근거 추가"]); pen += 8; }
+  if (sents[0] && sents[0][1].length > 70) { issues.push(["두괄식", "첫 문장이 깁니다 → 결론을 짧게 먼저"]); pen += 3; }
+  const score = Math.max(0, 100 - pen);
+  $("score").textContent = score + "점";
+  $("list").innerHTML = issues.length ? issues.map(([k, v]) => `<div class="issue"><b>${esc(k)}</b>${esc(v)}</div>`).join("") : '<div class="issue">눈에 띄는 문제가 없습니다. 문항 의도에 맞는지는 AI 첨삭으로 확인해 보세요.</div>';
+  marks.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+  let out = "", pos = 0;
+  for (const [s, e, c] of marks) { if (s < pos) continue; out += esc(text.slice(pos, s)) + `<mark class="${c}">` + esc(text.slice(s, e)) + "</mark>"; pos = e; }
+  $("marked").innerHTML = out + esc(text.slice(pos));
+  $("res").classList.remove("hide"); $("res").scrollIntoView({ behavior: "smooth" });
+  if (window.gtag) gtag("event", "check", { score });
+};
+}
+</script>
+</body>
+</html>

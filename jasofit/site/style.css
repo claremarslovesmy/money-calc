@@ -57,3 +57,7 @@ footer a{color:var(--sub);margin-right:12px}
 .stat b{font-size:22px}
 @media(max-width:640px){.row,.plans{grid-template-columns:1fr}.hero h1{font-size:24px}.statgrid{grid-template-columns:1fr 1fr}nav a{margin-left:10px}}
 a.badge{text-decoration:none}
+.logo{white-space:nowrap;margin-right:12px}
+nav{display:flex;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+@media(max-width:640px){nav a{margin-left:12px;font-size:13px}}
