@@ -1,0 +1,12 @@
+{
+  "name": "cafe24-price-guard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "카페24 쇼핑몰 가격 실수 감지와 변경 이력 앱",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
