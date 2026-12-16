@@ -88,6 +88,7 @@ const order = calls.find((c) => c.path.endsWith('/createOrderV2')).body;
 assert.deepEqual(order.products, [{ vid: 'VID1a', quantity: 2 }]); assert.equal(order.payType, 2); assert.equal(order.logisticName, 'CJPacket Ordinary');
 assert.ok(!JSON.stringify(st).includes('Main St'), 'no address stored in state');
 const rep = readFileSync(path.join(dir, 'state/report.md'), 'utf8'); assert.match(rep, /\| 1 \| \$/, 'report has one order');
+assert.equal(JSON.parse(readFileSync(path.join(dir, 'data/status.json'))).canSell, false, 'low balance keeps checkout off');
 const alerts = readFileSync(path.join(dir, 'state/alerts.txt'), 'utf8'); assert.match(alerts, /T2/); assert.match(alerts, /T3/); assert.match(alerts, /balance is \$12.50/);
 
 // Idempotent: second run places no new CJ orders
