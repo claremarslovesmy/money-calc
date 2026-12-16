@@ -220,7 +220,7 @@
     "paypalFixedUsd": 0.49,
     "roundTo": 0.99
   },
-  "paypalClientId": "",
+  "paypalClientId": "BAA-n3Hn0hWJIv-e7eCXt-h7RaDUT_c15jYXUTtpBBNZBqxJBbeOQmFNbm1ROwbrK2Xdz9Gh9CabqsHyYU",
   "lowBalanceUsd": 30,
   "minBalanceToSellUsd": 20
 }

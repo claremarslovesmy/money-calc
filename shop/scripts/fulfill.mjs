@@ -4,7 +4,9 @@ import { writeFileSync } from 'node:fs';
 import { CJ, PayPal, config, p, readJson, writeJson, decodeCart } from './lib.mjs';
 
 const cfg = config();
-const { CJ_API_KEY, PAYPAL_CLIENT_ID, PAYPAL_SECRET } = process.env;
+const { CJ_API_KEY, PAYPAL_SECRET } = process.env;
+// The client ID is public and lives in config.json; only the secret has to come from the environment.
+const PAYPAL_CLIENT_ID = cfg.paypalClientId || process.env.PAYPAL_CLIENT_ID;
 if (!CJ_API_KEY || !PAYPAL_CLIENT_ID || !PAYPAL_SECRET) {
   console.log('CJ_API_KEY / PAYPAL_CLIENT_ID / PAYPAL_SECRET not all set: skipping fulfillment.');
   process.exit(0);

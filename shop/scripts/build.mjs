@@ -9,7 +9,7 @@ const demo = process.argv.includes('--demo');
 const cfg = config();
 const products = readJson(demo ? p('test/fixtures/products.json') : p('data/products.json'), { products: [] }).products;
 // Client ID is public (it ships in the page); it comes from the PAYPAL_CLIENT_ID secret at deploy time.
-const clientId = process.env.PAYPAL_CLIENT_ID || cfg.paypalClientId || '';
+const clientId = cfg.paypalClientId || process.env.PAYPAL_CLIENT_ID || '';
 // Checkout stays off until the CJ wallet can actually pay for orders (see fulfill.mjs).
 const canSell = readJson(p('data/status.json'), { canSell: false }).canSell;
 const live = !!clientId && !demo && products.length > 0 && canSell;
