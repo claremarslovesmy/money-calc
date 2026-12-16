@@ -36,13 +36,17 @@ ${demo ? '<div class="banner">Preview with sample data. Nothing here can be boug
 
 // Home
 const cats = [...new Set(products.map((x) => x.keyword))];
+const nice = (k) => k.replace(/\busb c\b/i, 'USB-C').replace(/\b[a-z]/g, (c) => c.toUpperCase());
+const guideCats = cats.filter((c) => products.filter((x) => x.keyword === c).length >= 2);
+const guideLinks = guideCats.length ? `<section class="guides"><h2>Buying guides</h2><p>${guideCats.map((c) => `<a href="guides/${c.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.html">Best ${esc(nice(c))}</a>`).join(' · ')}</p></section>` : '';
 const card = (x) => `<a class="card" href="p/${x.slug}.html" data-cat="${esc(x.keyword)}"><img loading="lazy" src="${esc(x.image)}" alt="${esc(x.title)}"><span class="t">${esc(x.title)}</span><span class="pr">${money(minPrice(x))}</span></a>`;
 put('index.html', page({
   title: `${cfg.storeName}: ${cfg.tagline}`, desc: `${cfg.tagline}. Free tracked shipping, 30-day returns.`, canonical: `${base}/`,
   body: products.length
     ? `<section class="hero"><h1>${esc(cfg.tagline)}</h1><p>Free tracked shipping to the US · 30-day returns · Secure checkout with PayPal or card</p></section>
 <div class="chips"><button data-f="">All</button>${cats.map((c) => `<button data-f="${esc(c)}">${esc(c)}</button>`).join('')}</div>
-<div class="grid">${products.map(card).join('')}</div>`
+<div class="grid">${products.map(card).join('')}</div>
+${guideLinks}`
     : `<section class="hero"><h1>${esc(cfg.tagline)}</h1><p>We are stocking the shelves. Opening soon.</p></section>`,
 }));
 
@@ -64,6 +68,34 @@ ${x.variants.length > 1 ? `<label>Option <select id="variant">${x.variants.map((
 <button class="buy" id="add">Add to cart</button>
 <ul class="perks"><li>Free tracked shipping: arrives in about ${esc(x.shipping.days)} business days after dispatch</li><li>30-day returns on damaged or not-as-described items</li><li>Pay with PayPal or any card</li></ul>
 <h2>Details</h2><p class="desc">${esc(x.description) || 'See photos for details.'}</p></div></div>`,
+  }));
+}
+
+// Buying guides: one search-friendly page per niche keyword, built from the live catalog.
+mkdirSync(path.join(outDir, 'guides'), { recursive: true });
+const year = new Date().getFullYear();
+const gslug = (k) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+const guides = cats.map((k) => ({ k, slug: gslug(k), items: products.filter((x) => x.keyword === k).sort((a, b) => minPrice(a) - minPrice(b)) })).filter((g) => g.items.length >= 2); // a one-product 'guide' is thin content
+for (const g of guides) {
+  const title = `Best ${nice(g.k)} for remote work and travel (${year})`;
+  const lo = minPrice(g.items[0]), hi = Math.max(...g.items.map(minPrice));
+  const fastest = [...g.items].sort((a, b) => parseInt(a.shipping.days) - parseInt(b.shipping.days))[0];
+  const ld = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: title,
+    itemListElement: g.items.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: `${base}/p/${x.slug}.html`, name: x.title })) }).replace(/</g, '\\u003c')}</script>`;
+  put(`guides/${g.slug}.html`, page({
+    title: `${title} | ${cfg.storeName}`, rel: '../', canonical: `${base}/guides/${g.slug}.html`, jsonld: ld,
+    desc: `${g.items.length} ${g.k} options from ${money(lo)} to ${money(hi)}, compared by price, options and delivery time. Free tracked US shipping.`,
+    body: `<article class="pol guide"><h1>${esc(title)}</h1>
+<p>Working from cafés, co-working spaces and short-term rentals means your ${esc(g.k)} has to be light, packable and cheap enough not to worry about. We compared the ${g.items.length} options we currently stock by price, choice of options and delivery time.</p>
+<h2>Quick picks</h2><ul>
+<li><b>Lowest price:</b> <a href="../p/${g.items[0].slug}.html">${esc(g.items[0].title)}</a>, ${money(lo)}</li>
+<li><b>Fastest delivery:</b> <a href="../p/${fastest.slug}.html">${esc(fastest.title)}</a>, about ${esc(fastest.shipping.days)} business days</li>
+${g.items.length > 1 ? `<li><b>Most options:</b> <a href="../p/${[...g.items].sort((a, b) => b.variants.length - a.variants.length)[0].slug}.html">${esc([...g.items].sort((a, b) => b.variants.length - a.variants.length)[0].title)}</a></li>` : ''}
+</ul>
+<h2>Compared</h2><table><tr><th>Product</th><th>Price</th><th>Options</th><th>Delivery</th></tr>
+${g.items.map((x) => `<tr><td><a href="../p/${x.slug}.html">${esc(x.title)}</a></td><td>${money(minPrice(x))}</td><td>${x.variants.length}</td><td>${esc(x.shipping.days)} days</td></tr>`).join('')}</table>
+<h2>What to look for</h2><ul><li>Weight and folded size: if it does not fit your daypack, it stays at home.</li><li>Materials: aluminium and silicone survive travel better than thin plastic.</li><li>Options: check the colour or size selector on each product page before you add it to the cart.</li></ul>
+<p>Every order ships free with tracking, and anything that arrives damaged or not as described is refunded within 30 days.</p></article>`,
   }));
 }
 
@@ -91,7 +123,7 @@ put('shop.js', readFileSync(p('scripts/client.js'), 'utf8'));
 put('style.css', readFileSync(p('scripts/style.css'), 'utf8'));
 
 // SEO + Google Merchant Center free-listing feed
-const urls = ['', ...products.map((x) => `p/${x.slug}.html`), 'shipping.html', 'returns.html'];
+const urls = ['', ...guides.map((g) => `guides/${g.slug}.html`), ...products.map((x) => `p/${x.slug}.html`), 'shipping.html', 'returns.html'];
 put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${esc(`${base}/${u}`)}</loc></url>`).join('')}</urlset>\n`);
 put('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${base}/sitemap.xml\n`);
 put('feed.xml', `<?xml version="1.0"?>\n<rss xmlns:g="http://base.google.com/ns/1.0" version="2.0"><channel><title>${esc(cfg.storeName)}</title><link>${esc(base)}/</link><description>${esc(cfg.tagline)}</description>

@@ -72,10 +72,10 @@ for (const t of tx.transaction_details || []) {
 
 // 2. Tracking numbers back to PayPal (buyer sees them in PayPal; also protects seller from INR disputes).
 for (const [id, o] of Object.entries(state)) {
-  if (o.status !== 'ordered' || !o.cjOrderId) continue;
+  if (id === '_meta' || o.status !== 'ordered' || !o.cjOrderId) continue;
   try {
     const d = await cj.orderDetail(o.cjOrderId);
-    const track = d?.trackNumber;
+    const track = d?.trackNumber || d?.trackingNumber;
     if (track) {
       await pp.addTracking(id, track, d.logisticName || 'CJPacket');
       Object.assign(o, { status: 'shipped', tracking: track, shippedAt: now.toISOString() });
@@ -87,7 +87,17 @@ for (const [id, o] of Object.entries(state)) {
   } catch (e) { console.warn(`tracking ${id}: ${e.message}`); }
 }
 
+// 3. Warn before the CJ wallet runs dry (at most once a day).
+try {
+  const bal = Number((await cj.balance())?.amount);
+  const meta = (state._meta ||= {});
+  if (Number.isFinite(bal) && bal < (cfg.lowBalanceUsd ?? 30) && (!meta.lowBalanceAt || now - new Date(meta.lowBalanceAt) > 864e5)) {
+    alerts.push(`CJ wallet balance is $${bal.toFixed(2)}. Top it up so new orders keep shipping automatically.`);
+    meta.lowBalanceAt = now.toISOString();
+  }
+} catch (e) { console.warn(`balance check: ${e.message}`); }
+
 writeJson(p('state/orders.json'), state);
 writeFileSync(p('state/alerts.txt'), alerts.join('\n'));
-const counts = Object.values(state).reduce((m, o) => ((m[o.status] = (m[o.status] || 0) + 1), m), {});
+const counts = Object.entries(state).filter(([k]) => k !== '_meta').map(([, o]) => o).reduce((m, o) => ((m[o.status] = (m[o.status] || 0) + 1), m), {});
 console.log('Order states:', JSON.stringify(counts), alerts.length ? `| ${alerts.length} alert(s)` : '');
