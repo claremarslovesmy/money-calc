@@ -18,12 +18,13 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const money = (n) => `$${Number(n).toFixed(2)}`;
 const minPrice = (pr) => Math.min(...pr.variants.map((v) => v.price));
 
-function page({ title, desc, body, rel = '', canonical = '', jsonld = '' }) {
+function page({ title, desc, body, rel = '', canonical = '', jsonld = '', image = '' }) {
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 ${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ''}
-<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:site_name" content="${esc(cfg.storeName)}">
+${canonical ? `<meta property="og:url" content="${esc(canonical)}">` : ''}${image ? `<meta property="og:image" content="${esc(image)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(image)}">` : ''}
 <link rel="stylesheet" href="${rel}style.css">${jsonld}</head><body>
 <header class="top"><a class="brand" href="${rel}index.html">${esc(cfg.storeName)}</a>
 <a class="cartlink" href="${rel}cart.html">Cart <span id="cartCount">0</span></a></header>
@@ -41,7 +42,7 @@ const guideCats = cats.filter((c) => products.filter((x) => x.keyword === c).len
 const guideLinks = guideCats.length ? `<section class="guides"><h2>Buying guides</h2><p>${guideCats.map((c) => `<a href="guides/${c.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.html">Best ${esc(nice(c))}</a>`).join(' · ')}</p></section>` : '';
 const card = (x) => `<a class="card" href="p/${x.slug}.html" data-cat="${esc(x.keyword)}"><img loading="lazy" src="${esc(x.image)}" alt="${esc(x.title)}"><span class="t">${esc(x.title)}</span><span class="pr">${money(minPrice(x))}</span></a>`;
 put('index.html', page({
-  title: `${cfg.storeName}: ${cfg.tagline}`, desc: `${cfg.tagline}. Free tracked shipping, 30-day returns.`, canonical: `${base}/`,
+  title: `${cfg.storeName}: ${cfg.tagline}`, desc: `${cfg.tagline}. Free tracked shipping, 30-day returns.`, canonical: `${base}/`, image: products[0]?.image || '',
   body: products.length
     ? `<section class="hero"><h1>${esc(cfg.tagline)}</h1><p>Free tracked shipping to the US · 30-day returns · Secure checkout with PayPal or card</p></section>
 <div class="chips"><button data-f="">All</button>${cats.map((c) => `<button data-f="${esc(c)}">${esc(c)}</button>`).join('')}</div>
@@ -58,16 +59,27 @@ for (const x of products) {
     description: x.description.slice(0, 500),
     offers: { '@type': 'Offer', priceCurrency: cfg.currency, price: minPrice(x).toFixed(2), availability: 'https://schema.org/InStock', url: `${base}/p/${x.slug}.html` },
   }).replace(/</g, '\\u003c')}</script>`;
+  const hasGuide = guideCats.includes(x.keyword);
+  const guideHref = `guides/${x.keyword.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.html`;
+  const crumbs = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: cfg.storeName, item: `${base}/` },
+    { '@type': 'ListItem', position: 2, name: nice(x.keyword), item: hasGuide ? `${base}/${guideHref}` : `${base}/` },
+    { '@type': 'ListItem', position: 3, name: x.title } ] }).replace(/</g, '\\u003c')}</script>`;
+  const related = [...products.filter((y) => y !== x && y.keyword === x.keyword), ...products.filter((y) => y.keyword !== x.keyword)].slice(0, 4);
+  const relCard = (y) => `<a class="card" href="${y.slug}.html"><img loading="lazy" src="${esc(y.image)}" alt="${esc(y.title)}"><span class="t">${esc(y.title)}</span><span class="pr">${money(minPrice(y))}</span></a>`;
   put(`p/${x.slug}.html`, page({
+    image: x.image,
     title: `${x.title} | ${cfg.storeName}`, desc: `${x.title}. ${money(minPrice(x))}, free tracked shipping in ${x.shipping.days} business days.`,
-    rel: '../', canonical: `${base}/p/${x.slug}.html`, jsonld: ld,
+    rel: '../', canonical: `${base}/p/${x.slug}.html`, jsonld: ld + crumbs,
     body: `<div class="pd"><div class="gal">${x.images.map((i, n) => `<img ${n ? 'loading="lazy"' : ''} src="${esc(i)}" alt="${esc(x.title)}">`).join('')}</div>
 <div class="info"><h1>${esc(x.title)}</h1><p class="pr" id="price">${money(v0.price)}</p>
 ${x.variants.length > 1 ? `<label>Option <select id="variant">${x.variants.map((v) => `<option value="${v.code}" data-price="${v.price}">${esc(v.name)}</option>`).join('')}</select></label>` : `<input type="hidden" id="variant" value="${v0.code}">`}
 <label>Qty <input id="qty" type="number" min="1" max="9" value="1"></label>
 <button class="buy" id="add">Add to cart</button>
 <ul class="perks"><li>Free tracked shipping: arrives in about ${esc(x.shipping.days)} business days after dispatch</li><li>30-day returns on damaged or not-as-described items</li><li>Pay with PayPal or any card</li></ul>
-<h2>Details</h2><p class="desc">${esc(x.description) || 'See photos for details.'}</p></div></div>`,
+<h2>Details</h2><p class="desc">${esc(x.description) || 'See photos for details.'}</p></div></div>
+<nav class="crumb"><a href="../index.html">Home</a> › ${hasGuide ? `<a href="../${guideHref}">Best ${esc(nice(x.keyword))}</a>` : esc(nice(x.keyword))}</nav>
+${related.length ? `<section class="related"><h2>Pairs well with</h2><div class="grid">${related.map(relCard).join('')}</div></section>` : ''}`,
   }));
 }
 
@@ -83,7 +95,7 @@ for (const g of guides) {
   const ld = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: title,
     itemListElement: g.items.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: `${base}/p/${x.slug}.html`, name: x.title })) }).replace(/</g, '\\u003c')}</script>`;
   put(`guides/${g.slug}.html`, page({
-    title: `${title} | ${cfg.storeName}`, rel: '../', canonical: `${base}/guides/${g.slug}.html`, jsonld: ld,
+    title: `${title} | ${cfg.storeName}`, rel: '../', canonical: `${base}/guides/${g.slug}.html`, jsonld: ld, image: g.items[0].image,
     desc: `${g.items.length} ${g.k} options from ${money(lo)} to ${money(hi)}, compared by price, options and delivery time. Free tracked US shipping.`,
     body: `<article class="pol guide"><h1>${esc(title)}</h1>
 <p>Working from cafés, co-working spaces and short-term rentals means your ${esc(g.k)} has to be light, packable and cheap enough not to worry about. We compared the ${g.items.length} options we currently stock by price, choice of options and delivery time.</p>

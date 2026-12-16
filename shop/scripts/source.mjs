@@ -25,11 +25,12 @@ for (const kw of cfg.niche) {
   let taken = 0;
   for (const item of list) {
     if (taken >= s.perKeyword || out.length >= s.maxProducts) break;
-    if (seen.has(item.id)) continue;
+    if (seen.has(item.id) || blocked(item.nameEn)) continue;
     const cost0 = parseFloat(firstPart(item.sellPrice));
     if (!(cost0 >= s.minCostUsd && cost0 <= s.maxCostUsd)) continue;
     try {
       const d = await cj.detail(item.id);
+      if (blocked(d.productNameEn)) continue;
       const variants = (d.variants || []).filter((v) => v.variantSellPrice > 0).slice(0, 8);
       if (!variants.length) continue;
       const fr = (await cj.freight(cfg.shipFrom, cfg.shipTo, variants[0].vid)) || [];
@@ -70,6 +71,11 @@ writeJson(p('data/codes.json'), codes);
 const removed = old.filter((o) => !seen.has(o.pid)).length;
 console.log(`Catalog: ${out.length} products (${removed} delisted since last run).`);
 
+// Skips trademarked brands (takedowns, PayPal disputes) and items with safety or shipping restrictions.
+function blocked(name) {
+  const t = ` ${String(name || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ')} `;
+  return (cfg.sourcing.blockWords || []).some((w) => t.includes(` ${w} `));
+}
 function slugify(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60); }
 function cleanTitle(s) { return String(s).replace(/\s+/g, ' ').trim().slice(0, 90); }
 function stripHtml(s) { return s.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim(); }

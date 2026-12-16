@@ -22,3 +22,4 @@ label{display:block;margin:12px 0}select,input{font:inherit;padding:8px;border:1
 footer nav a{margin:0 10px}
 @media(max-width:720px){.pd{grid-template-columns:1fr}.line{grid-template-columns:48px 1fr 56px 70px}.line img{width:48px;height:48px}}
 table{width:100%;border-collapse:collapse;margin:8px 0 16px}th,td{text-align:left;padding:8px;border-bottom:1px solid #e6e6e0;font-size:15px}.guides{margin-top:32px}.guides a{margin-right:4px}
+.crumb{margin:28px 0 0;color:#666;font-size:14px}.related{margin-top:24px}
