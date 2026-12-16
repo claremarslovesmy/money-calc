@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>자소서핏 - AI 자기소개서 작성·첨삭, 글자수 정확히 맞춤</title>
+<meta name="description" content="회사·직무·문항과 내 경험만 넣으면 AI가 글자수 제한에 딱 맞춘 자기소개서를 써 줍니다. 자소서 첨삭 점수표, 면접 예상질문까지. 하루 2회 무료.">
+<meta property="og:title" content="자소서핏 - AI 자기소개서 작성·첨삭">
+<meta property="og:description" content="글자수 제한에 딱 맞춘 자소서 작성, 항목별 점수 첨삭, 면접 예상질문 10개. 하루 2회 무료.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+<div id="hdr"></div>
+<main class="wrap">
+  <section class="hero">
+    <h1>내 경험만 넣으면,<br>글자수에 딱 맞는 자소서가 나옵니다</h1>
+    <p>회사·직무·문항에 맞춰 쓰고, 항목별 점수로 첨삭하고, 면접 예상질문까지 뽑아 드립니다.</p>
+    <div class="badges"><span class="badge">글자수 자동 맞춤 (공백 포함/제외)</span><span class="badge">경험을 지어내지 않음</span><span class="badge">회원가입 없이 하루 2회 무료</span></div>
+  </section>
+
+  <section class="card">
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-mode="write">✍️ 자소서 작성</button>
+      <button class="tab" data-mode="revise">🔍 첨삭·점수</button>
+      <button class="tab" data-mode="interview">🎤 면접 예상질문</button>
+    </div>
+    <form id="f">
+      <div class="row">
+        <div><label for="company">지원 회사</label><input type="text" id="company" maxlength="60" placeholder="예: 삼성전자, 한국전력공사"></div>
+        <div><label for="role">지원 직무</label><input type="text" id="role" maxlength="60" placeholder="예: 마케팅, 생산관리, 백엔드 개발"></div>
+      </div>
+      <label for="question">자소서 문항</label>
+      <input type="text" id="question" maxlength="400" placeholder="예: 본인이 이룬 가장 도전적인 성과와 그 과정에서 배운 점을 기술하시오.">
+      <div class="m-write m-revise">
+        <label>글자수 제한 <small>(비우면 제한 없음)</small></label>
+        <div class="inline">
+          <input type="number" id="limit" min="0" max="3000" step="50" placeholder="예: 700" style="max-width:140px">
+          <label><input type="radio" name="sp" value="1" checked> 공백 포함</label>
+          <label><input type="radio" name="sp" value="0"> 공백 제외</label>
+        </div>
+      </div>
+      <div class="m-write">
+        <label for="experiences">내 경험·소재 <small>(구체적인 숫자가 있을수록 좋아요)</small></label>
+        <textarea id="experiences" maxlength="3000" placeholder="예: 대학 3학년 때 카페 아르바이트를 하며 재고 관리가 수기로 되어 있어 폐기가 많았음. 엑셀로 발주 시트를 만들어 요일별 판매량 기준으로 발주량을 정함. 3개월 만에 폐기율 30% 감소, 점장님 추천으로 다른 매장에도 적용됨."></textarea>
+      </div>
+      <div class="m-revise m-interview hide">
+        <label for="draft">내 자소서 원문</label>
+        <textarea id="draft" maxlength="5000" style="min-height:220px" placeholder="작성한 자기소개서를 붙여 넣으세요."></textarea>
+        <div class="meta" id="draftCount"></div>
+      </div>
+      <button class="btn block" id="go" type="submit">AI로 작성하기</button>
+      <div class="meta" id="quota"></div>
+      <div class="err hide" id="err"></div>
+    </form>
+  </section>
+
+  <section class="card hide" id="result">
+    <div class="inline" style="justify-content:space-between">
+      <h2 style="margin:0;font-size:18px">결과</h2>
+      <button class="btn ghost" id="copy" type="button" style="padding:8px 14px;font-size:14px">복사</button>
+    </div>
+    <div class="counts" id="counts"></div>
+    <div class="out" id="out"></div>
+    <p class="meta">AI 결과는 초안입니다. [ ] 표시는 직접 채워 넣고, 사실과 다른 부분이 없는지 꼭 확인하세요.</p>
+  </section>
+
+  <section class="card" id="pricing">
+    <h2 style="margin-top:0">요금</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>무료</h3><div class="price">0원</div>
+        <ul><li>하루 <span class="fl">2</span>회 (작성·첨삭·면접질문 합산)</li><li>회원가입 없음</li><li>글자수 세기 무제한</li></ul>
+      </div>
+      <div class="plan pro">
+        <h3>프로</h3><div class="price" id="price">월 9,900원</div>
+        <ul><li>한 달 <span class="pl">60</span>회</li><li>여러 회사·문항 동시 준비</li><li>언제든 해지, 다음 결제부터 청구 안 됨</li></ul>
+        <a class="btn block" id="buy" href="#" target="_blank" rel="noopener">프로 시작하기</a>
+        <p class="meta">결제 후 메일로 받은 <b>이용권 키</b>를 아래에 입력하면 바로 적용됩니다.</p>
+      </div>
+    </div>
+    <label for="lic">이용권 키</label>
+    <div class="inline"><input type="text" id="lic" placeholder="결제 후 받은 키를 붙여 넣으세요" style="flex:1;min-width:220px"><button class="btn ghost" id="licSave" type="button">적용</button></div>
+    <div class="meta" id="licMsg"></div>
+  </section>
+
+  <section class="card faq">
+    <h2 style="margin-top:0">자주 묻는 질문</h2>
+    <h3>ChatGPT로 쓰는 것과 뭐가 다른가요?</h3>
+    <p>일반 AI는 한글 글자수를 잘 못 맞춥니다. 자소서핏은 결과의 글자수를 직접 세어 제한을 넘거나 너무 짧으면 다시 맞춘 뒤 보여 드립니다. 문항 의도, 두괄식, STAR 구조, 직무 연결을 기준으로 쓰고, 첨삭은 5개 항목 점수와 고칠 점을 함께 드립니다.</p>
+    <h3>없는 경험을 지어내나요?</h3>
+    <p>아니요. 입력한 사실만 사용하고, 부족한 숫자나 정보는 [ ]로 비워 두어 직접 채우게 합니다.</p>
+    <h3>입력한 자소서가 저장되나요?</h3>
+    <p>자소서 내용은 서버에 저장하지 않습니다. 이용 횟수 계산을 위한 최소 정보만 암호화(해시)해 보관합니다.</p>
+    <h3>해지는 어떻게 하나요?</h3>
+    <p>결제 확인 메일의 링크(고객 포털)에서 언제든 해지할 수 있고, 남은 기간까지는 계속 이용할 수 있습니다.</p>
+  </section>
+</main>
+<div id="ftr"></div>
+<script src="common.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

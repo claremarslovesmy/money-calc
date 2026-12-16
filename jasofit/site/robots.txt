@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://claremarslovesmy.github.io/jasofit/sitemap.xml
