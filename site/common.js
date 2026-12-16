@@ -1,6 +1,6 @@
 (function(){
   var S=window.SITE;
-  var nav=[["salary.html","연봉 실수령액"],["loan.html","대출 이자"],["severance.html","퇴직금"],["savings.html","적금 이자"],["hourly.html","시급·주휴"],["rent.html","전월세"],["invest.html","복리 투자"]];
+  var nav=[["salary.html","연봉 실수령액"],["loan.html","대출 이자"],["severance.html","퇴직금"],["savings.html","적금 이자"],["hourly.html","시급·주휴"],["rent.html","전월세"],["invest.html","복리 투자"],["shop/","📒 가계부 템플릿"]];
   document.write('<header><div class="in"><a class="logo" href="index.html">💰 '+S.name+'</a><nav>'+nav.map(function(n){return '<a href="'+n[0]+'">'+n[1]+'</a>'}).join("")+'</nav></div></header>');
   if(S.adsenseClient){var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+S.adsenseClient;document.head.appendChild(s);}
   if(S.gaId){var g=document.createElement("script");g.async=true;g.src="https://www.googletagmanager.com/gtag/js?id="+S.gaId;document.head.appendChild(g);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",S.gaId);}
@@ -19,7 +19,7 @@
     // 상품 홍보 박스
     document.querySelectorAll("[data-promo]").forEach(function(el){
       if(!S.productUrl){el.style.display="none";return;}
-      el.className="card promo";el.innerHTML='<b>📊 2027 재테크 엑셀 템플릿</b><p>가계부, 대출 상환표, 연봉 실수령액, 적금 목표를 한 파일로 관리하세요. 숫자만 넣으면 자동 계산됩니다.</p><a class="btn" target="_blank" rel="noopener" href="'+S.productUrl+'">자세히 보기</a>';
+      el.className="card promo";el.innerHTML='<b>📒 2027 자동 가계부 엑셀 · 머니 플래너</b><p>입력만 하면 월별 지출, 예산 사용률, 저축률이 자동 계산되는 가계부와 인쇄용 재테크 플래너. 무료 샘플도 받아 보세요.</p><a class="btn" href="'+S.productUrl+'">상점 보기</a>';
     });
     var f=document.createElement("footer");
     f.innerHTML='© '+new Date().getFullYear()+' '+S.name+' · <a href="about.html">소개</a> · <a href="privacy.html">개인정보처리방침</a><br>계산 결과는 참고용 추정치이며 실제 금액과 다를 수 있습니다.';
