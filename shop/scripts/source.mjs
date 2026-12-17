@@ -95,6 +95,14 @@ for (const n of cfg.niche) {
 // If CJ was unreachable this run, keep yesterday's catalog instead of wiping the store.
 if (!out.length && old.length) { console.log('No products fetched; keeping previous catalog.'); process.exit(0); }
 writeJson(p('data/products.json'), { generatedAt: new Date().toISOString(), products: out });
+
+// Products dropped from the catalog keep a 'no longer available' page for 30 days, so links
+// that Google or shoppers still hold do not hit a 404 while the feed catches up.
+const keep = Date.now() - 30 * 864e5, live = new Set(out.map((x) => x.slug));
+const retired = readJson(p('data/retired.json'), { products: [] }).products.filter((x) => Date.parse(x.retiredAt) > keep && !live.has(x.slug));
+const known = new Set(retired.map((x) => x.slug));
+for (const x of old) if (!live.has(x.slug) && !known.has(x.slug)) retired.push({ slug: x.slug, title: x.title, keyword: x.keyword, image: x.image, retiredAt: new Date().toISOString() });
+writeJson(p('data/retired.json'), { products: retired });
 // Every variant ever listed, so orders placed before a catalog refresh can still be fulfilled.
 const codes = readJson(p('data/codes.json'), {});
 for (const pr of out) for (const v of pr.variants)
