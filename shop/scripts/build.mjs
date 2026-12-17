@@ -46,9 +46,9 @@ const guideCats = cats.filter((c) => products.filter((x) => x.keyword === c).len
 const guideLinks = guideCats.length ? `<section class="guides"><h2>Buying guides</h2><p>${guideCats.map((c) => `<a href="guides/${c.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.html">Best ${esc(nice(c))}</a>`).join(' · ')}</p></section>` : '';
 const card = (x) => `<a class="card" href="p/${x.slug}.html" data-cat="${esc(x.keyword)}"><img loading="lazy" src="${esc(x.image)}" alt="${esc(x.title)}"><span class="t">${esc(x.title)}</span><span class="pr">${money(minPrice(x))}</span></a>`;
 put('index.html', page({
-  title: `${cfg.storeName}: ${cfg.tagline}`, desc: `${cfg.tagline}. Free tracked shipping, 30-day returns.`, canonical: `${base}/`, image: products[0]?.image || '',
+  title: `${cfg.storeName}: ${cfg.tagline}`, desc: `${cfg.tagline}. Free tracked shipping, 30-day refund if damaged or not as described.`, canonical: `${base}/`, image: products[0]?.image || '',
   body: products.length
-    ? `<section class="hero"><h1>${esc(cfg.tagline)}</h1><p>Free tracked shipping to the US · 30-day returns · Secure checkout with PayPal or card</p></section>
+    ? `<section class="hero"><h1>${esc(cfg.tagline)}</h1><p>Free tracked shipping to the US · 30-day refund if damaged or not as described · Secure checkout with PayPal or card</p></section>
 <div class="chips"><button data-f="">All</button>${cats.map((c) => `<button data-f="${esc(c)}">${esc(c)}</button>`).join('')}</div>
 <div class="grid">${products.map(card).join('')}</div>
 ${guideLinks}`
