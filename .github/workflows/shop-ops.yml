@@ -23,7 +23,7 @@ jobs:
       - name: Refresh catalog
         if: github.event.schedule == '40 18 * * *' || inputs.task == 'source'
         env: { CJ_API_KEY: '${{ secrets.CJ_API_KEY }}' }
-        run: node shop/scripts/source.mjs
+        run: node shop/scripts/source.mjs && node shop/scripts/ebay-prices.mjs
       - name: Fulfil orders
         if: github.event.schedule != '40 18 * * *' && inputs.task != 'source'
         env:
