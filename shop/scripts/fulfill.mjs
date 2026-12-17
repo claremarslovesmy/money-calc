@@ -4,6 +4,8 @@ import { writeFileSync } from 'node:fs';
 import { CJ, PayPal, config, p, readJson, writeJson, decodeCart } from './lib.mjs';
 
 const cfg = config();
+// "manual": no prepaid CJ wallet; each order is created unpaid and the owner pays it on CJ.
+const manualPay = cfg.payMode === 'manual';
 const { CJ_API_KEY, PAYPAL_SECRET } = process.env;
 // The client ID is public and lives in config.json; only the secret has to come from the environment.
 const PAYPAL_CLIENT_ID = cfg.paypalClientId || process.env.PAYPAL_CLIENT_ID;
@@ -59,10 +61,12 @@ for (const t of tx.transaction_details || []) {
       email: t.payer_info?.email_address || '',
       logisticName: items[0].logisticName, fromCountryCode: cfg.shipFrom,
       products: items.map((i) => ({ vid: i.vid, quantity: i.qty })),
-      payType: 2, remark: 'auto',
+      // wallet: CJ deducts the balance now. manual: the order is only created and the owner pays it on CJ by card.
+      payType: manualPay ? 3 : 2, remark: 'auto',
     });
-    state[id] = { ...rec, status: 'ordered', cjOrderId: r.orderId, cjCost: r.actualPayment ?? null, orderedAt: now.toISOString() };
-    console.log(`Ordered ${id} -> CJ ${r.orderId}`);
+    state[id] = { ...rec, status: manualPay ? 'awaiting_payment' : 'ordered', cjOrderId: r.orderId, cjCost: r.actualPayment ?? null, orderedAt: now.toISOString() };
+    if (manualPay) alerts.push(`New order: CJ order ${r.orderId} (PayPal ${id}) is waiting for payment. Pay it at https://cjdropshipping.com/myCJ.html#/orders so it ships.`);
+    console.log(`${manualPay ? 'Created (unpaid)' : 'Ordered'} ${id} -> CJ ${r.orderId}`);
   } catch (e) {
     const low = /balance|insufficient|余额/i.test(e.message);
     if (low) rec.attempts--; // keep retrying until the wallet is topped up
@@ -74,10 +78,15 @@ for (const t of tx.transaction_details || []) {
 
 // 2. Tracking numbers back to PayPal (buyer sees them in PayPal; also protects seller from INR disputes).
 for (const [id, o] of Object.entries(state)) {
-  if (id === '_meta' || o.status !== 'ordered' || !o.cjOrderId) continue;
+  if (id === '_meta' || !['ordered', 'awaiting_payment'].includes(o.status) || !o.cjOrderId) continue;
   try {
     const d = await cj.orderDetail(o.cjOrderId);
     const track = d?.trackNumber || d?.trackingNumber;
+    // An unpaid order ships nothing, so remind once a day until it is paid.
+    if (o.status === 'awaiting_payment' && !track && (!o.remindedAt || now - new Date(o.remindedAt) > 864e5) && now - new Date(o.orderedAt) > 864e5) {
+      alerts.push(`CJ order ${o.cjOrderId} (PayPal ${id}) is still unpaid. Pay it on CJ or refund the buyer in PayPal.`);
+      o.remindedAt = now.toISOString();
+    }
     if (track) {
       await pp.addTracking(id, track, d.logisticName || 'CJPacket');
       Object.assign(o, { status: 'shipped', tracking: track, shippedAt: now.toISOString() });
@@ -95,11 +104,11 @@ try {
   const meta = (state._meta ||= {});
   if (Number.isFinite(bal)) {
     // Flipping this file redeploys the site with checkout on or off.
-    const canSell = bal >= (cfg.minBalanceToSellUsd ?? 20);
+    const canSell = manualPay || bal >= (cfg.minBalanceToSellUsd ?? 20);
     if (readJson(p('data/status.json'), {}).canSell !== canSell) writeJson(p('data/status.json'), { canSell });
     console.log(`CJ balance $${bal.toFixed(2)}: checkout ${canSell ? 'on' : 'off'}`);
   }
-  if (Number.isFinite(bal) && bal < (cfg.lowBalanceUsd ?? 30) && (!meta.lowBalanceAt || now - new Date(meta.lowBalanceAt) > 864e5)) {
+  if (!manualPay && Number.isFinite(bal) && bal < (cfg.lowBalanceUsd ?? 30) && (!meta.lowBalanceAt || now - new Date(meta.lowBalanceAt) > 864e5)) {
     alerts.push(`CJ wallet balance is $${bal.toFixed(2)}. Top it up so new orders keep shipping automatically.`);
     meta.lowBalanceAt = now.toISOString();
   }
@@ -108,7 +117,7 @@ try {
 // 4. Running sales summary (state/report.md), by month.
 const months = {};
 for (const [id, o] of Object.entries(state)) {
-  if (id === '_meta' || !['ordered', 'shipped'].includes(o.status)) continue;
+  if (id === '_meta' || !['ordered', 'awaiting_payment', 'shipped'].includes(o.status)) continue;
   const m = (months[(o.orderedAt || o.createdAt).slice(0, 7)] ||= { n: 0, sales: 0, cost: 0, fees: 0 });
   m.n++; m.sales += o.paid; m.cost += Number(o.cjCost) || 0; m.fees += o.paid * cfg.pricing.paypalPct + cfg.pricing.paypalFixedUsd;
 }
