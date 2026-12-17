@@ -119,7 +119,7 @@ ${g.items.map((x) => `<tr><td><a href="../p/${x.slug}.html">${esc(x.title)}</a><
 put('cart.html', page({
   title: `Cart | ${cfg.storeName}`, desc: 'Your cart',
   body: `<h1>Your cart</h1><div id="cart"></div><p class="total">Total: <b id="total">$0.00</b> · shipping included</p>
-${live ? `<div id="paypal"></div><script src="https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(clientId)}&currency=${cfg.currency}&components=buttons"></script>`
+${live ? `<div id="pay-buttons"></div><script src="https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(clientId)}&currency=${cfg.currency}&components=buttons"></script>`
        : `<p class="note">Checkout is opening soon.</p>`}
 <div id="done" hidden><h2>Thank you!</h2><p>Your order is confirmed. You will get a PayPal receipt, and the tracking number will appear in your PayPal activity once the parcel ships.</p></div>`,
 }));
