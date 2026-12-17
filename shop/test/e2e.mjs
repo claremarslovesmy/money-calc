@@ -10,7 +10,9 @@ import { fileURLToPath } from 'node:url';
 import { priceFor, profitFor, decodeCart, variantCode } from '../scripts/lib.mjs';
 
 const SHOP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const pr = JSON.parse(readFileSync(path.join(SHOP, 'config.json'))).pricing;
+const shopCfg = JSON.parse(readFileSync(path.join(SHOP, 'config.json')));
+const pr = shopCfg.pricing;
+const manual = shopCfg.payMode === 'manual'; // owner pays each CJ order by card instead of a prepaid wallet
 
 // Unit checks
 assert.ok(profitFor(priceFor(10, 4, pr), 10, 4, pr) >= pr.minProfitUsd, 'profit floor holds');
@@ -85,11 +87,11 @@ assert.equal(st.T1.status, 'shipped', 'good order ordered and tracked in one pas
 assert.equal(st.T1.tracking, 'TRACK123');
 assert.equal(st.T2.status, 'needs_review'); assert.equal(st.T3.status, 'needs_review'); assert.ok(!st.T4, 'non-shop payment ignored');
 const order = calls.find((c) => c.path.endsWith('/createOrderV2')).body;
-assert.deepEqual(order.products, [{ vid: 'VID1a', quantity: 2 }]); assert.equal(order.payType, 2); assert.equal(order.logisticName, 'CJPacket Ordinary');
+assert.deepEqual(order.products, [{ vid: 'VID1a', quantity: 2 }]); assert.equal(order.payType, manual ? 3 : 2); assert.equal(order.logisticName, 'CJPacket Ordinary');
 assert.ok(!JSON.stringify(st).includes('Main St'), 'no address stored in state');
 const rep = readFileSync(path.join(dir, 'state/report.md'), 'utf8'); assert.match(rep, /\| 1 \| \$/, 'report has one order');
-assert.equal(JSON.parse(readFileSync(path.join(dir, 'data/status.json'))).canSell, false, 'low balance keeps checkout off');
-const alerts = readFileSync(path.join(dir, 'state/alerts.txt'), 'utf8'); assert.match(alerts, /T2/); assert.match(alerts, /T3/); assert.match(alerts, /balance is \$12.50/);
+assert.equal(JSON.parse(readFileSync(path.join(dir, 'data/status.json'))).canSell, manual, 'checkout is on only in manual mode when the wallet is low');
+const alerts = readFileSync(path.join(dir, 'state/alerts.txt'), 'utf8'); assert.match(alerts, /T2/); assert.match(alerts, /T3/); if (manual) assert.match(alerts, /waiting for payment/); else assert.match(alerts, /balance is \$12.50/);
 
 // Idempotent: second run places no new CJ orders
 const before = calls.filter((c) => c.path.endsWith('/createOrderV2')).length;
