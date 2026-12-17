@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:11:55.872Z",
+  "updatedAt": "2026-12-17T06:18:48.070Z",
   "fee": 0.136,
   "perOrder": 0.4,
   "items": [
@@ -652,54 +652,6 @@
       "shipDays": "7-13"
     },
     {
-      "pid": "E150EF9F-DBB9-44BB-BD43-E8B0C34EF400",
-      "vid": "2A0FD04C-2CF5-45F2-A771-48B2C564F56F",
-      "sku": "KVtnyx",
-      "title": "LEING FST Virtual Laser Keyboard Bluetooth Wireless Projector Phone Keyboard For Computer",
-      "variant": "Small keyboard",
-      "keyword": "mouse pad",
-      "landedUsd": 9.37,
-      "ebayPriceUsd": 15.99,
-      "profitUsd": 4.05,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "E150EF9F-DBB9-44BB-BD43-E8B0C34EF400",
-      "vid": "3917C410-A562-42AC-A68F-79130E382BAF",
-      "sku": "LjUm6U",
-      "title": "LEING FST Virtual Laser Keyboard Bluetooth Wireless Projector Phone Keyboard For Computer",
-      "variant": "Black mouse",
-      "keyword": "mouse pad",
-      "landedUsd": 11.16,
-      "ebayPriceUsd": 18.99,
-      "profitUsd": 4.85,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "E150EF9F-DBB9-44BB-BD43-E8B0C34EF400",
-      "vid": "A41E5D8C-FC96-480F-9647-4E29F472E0B8",
-      "sku": "yz2N7Z",
-      "title": "LEING FST Virtual Laser Keyboard Bluetooth Wireless Projector Phone Keyboard For Computer",
-      "variant": "Two fold keyboard",
-      "keyword": "mouse pad",
-      "landedUsd": 12.21,
-      "ebayPriceUsd": 19.99,
-      "profitUsd": 4.66,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "E150EF9F-DBB9-44BB-BD43-E8B0C34EF400",
-      "vid": "B328523B-EF1B-4602-8A1F-2BCEF80F022F",
-      "sku": "jaXx9O",
-      "title": "LEING FST Virtual Laser Keyboard Bluetooth Wireless Projector Phone Keyboard For Computer",
-      "variant": "Three fold keyboard",
-      "keyword": "mouse pad",
-      "landedUsd": 20.3,
-      "ebayPriceUsd": 30.99,
-      "profitUsd": 6.08,
-      "shipDays": "7-13"
-    },
-    {
       "pid": "1513764920784072704",
       "vid": "1513764921086062592",
       "sku": "oGX4rB",
@@ -793,18 +745,6 @@
       "landedUsd": 16.65,
       "ebayPriceUsd": 24.99,
       "profitUsd": 4.54,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "1925836332113891330",
-      "vid": "1925836332172611585",
-      "sku": "eMZ0q1",
-      "title": "Minimalistic Non-Slip Protector Felt Desk Pad Extended Mouse Keyboard Laptop Gaming PC Acc",
-      "variant": "Black gray-Length 80cm Width 40cm",
-      "keyword": "mouse pad",
-      "landedUsd": 10.52,
-      "ebayPriceUsd": 17.99,
-      "profitUsd": 4.62,
       "shipDays": "7-13"
     },
     {
@@ -937,6 +877,66 @@
       "landedUsd": 16.07,
       "ebayPriceUsd": 24.99,
       "profitUsd": 5.12,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "5718F320-804A-4606-9949-F8AD0A2D1E9A",
+      "vid": "BBA5EB35-7410-4069-8699-607A75589090",
+      "sku": "PiW7nH",
+      "title": "Gaming mouse pad",
+      "variant": "Black",
+      "keyword": "mouse pad",
+      "landedUsd": 15.61,
+      "ebayPriceUsd": 23.99,
+      "profitUsd": 4.72,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "1642830638166315008",
+      "vid": "1642830638246006784",
+      "sku": "AAgOGA",
+      "title": "Luminous Mouse RGB Mouse LED Gaming Large Office Desk Pad",
+      "variant": "Black-250x350x4mm",
+      "keyword": "mouse pad",
+      "landedUsd": 12.93,
+      "ebayPriceUsd": 20.99,
+      "profitUsd": 4.81,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "1642830638166315008",
+      "vid": "1642830638266978304",
+      "sku": "VY6Ov0",
+      "title": "Luminous Mouse RGB Mouse LED Gaming Large Office Desk Pad",
+      "variant": "Black-800x300x4mm",
+      "keyword": "mouse pad",
+      "landedUsd": 14.63,
+      "ebayPriceUsd": 22.99,
+      "profitUsd": 4.83,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "1642830638166315008",
+      "vid": "1642830638283755520",
+      "sku": "YDFfRx",
+      "title": "Luminous Mouse RGB Mouse LED Gaming Large Office Desk Pad",
+      "variant": "Black-800x400x4mm",
+      "keyword": "mouse pad",
+      "landedUsd": 15.28,
+      "ebayPriceUsd": 22.99,
+      "profitUsd": 4.18,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "1642830638166315008",
+      "vid": "1642830638300532736",
+      "sku": "9YgpWZ",
+      "title": "Luminous Mouse RGB Mouse LED Gaming Large Office Desk Pad",
+      "variant": "Black-900x400x4mm",
+      "keyword": "mouse pad",
+      "landedUsd": 15.72,
+      "ebayPriceUsd": 23.99,
+      "profitUsd": 4.61,
       "shipDays": "7-13"
     },
     {
@@ -1324,102 +1324,6 @@
       "shipDays": "7-13"
     },
     {
-      "pid": "7E1ED6A8-C7E4-4B50-BAC6-8E4C65C3EF3B",
-      "vid": "1B1E56AB-6B30-4891-B261-15BC5F91775F",
-      "sku": "cXCm5w",
-      "title": "Motorcycle led desk lamp",
-      "variant": "3style",
-      "keyword": "desk lamp",
-      "landedUsd": 13.18,
-      "ebayPriceUsd": 20.99,
-      "profitUsd": 4.56,
-      "shipDays": "4-8"
-    },
-    {
-      "pid": "7E1ED6A8-C7E4-4B50-BAC6-8E4C65C3EF3B",
-      "vid": "440B4BD9-FCA4-43B5-BA15-3DF915434DC1",
-      "sku": "zq6TkI",
-      "title": "Motorcycle led desk lamp",
-      "variant": "6style",
-      "keyword": "desk lamp",
-      "landedUsd": 13.18,
-      "ebayPriceUsd": 20.99,
-      "profitUsd": 4.56,
-      "shipDays": "4-8"
-    },
-    {
-      "pid": "7E1ED6A8-C7E4-4B50-BAC6-8E4C65C3EF3B",
-      "vid": "6037B659-B134-4735-AB75-E8742164A004",
-      "sku": "IMggYJ",
-      "title": "Motorcycle led desk lamp",
-      "variant": "8style",
-      "keyword": "desk lamp",
-      "landedUsd": 13.18,
-      "ebayPriceUsd": 20.99,
-      "profitUsd": 4.56,
-      "shipDays": "4-8"
-    },
-    {
-      "pid": "7E1ED6A8-C7E4-4B50-BAC6-8E4C65C3EF3B",
-      "vid": "6D792FFA-2F53-4027-9A14-54712091F031",
-      "sku": "fM_XFo",
-      "title": "Motorcycle led desk lamp",
-      "variant": "1style",
-      "keyword": "desk lamp",
-      "landedUsd": 13.74,
-      "ebayPriceUsd": 20.99,
-      "profitUsd": 4,
-      "shipDays": "4-8"
-    },
-    {
-      "pid": "7E1ED6A8-C7E4-4B50-BAC6-8E4C65C3EF3B",
-      "vid": "9F3E265F-0288-4814-B9AD-875694074D8F",
-      "sku": "HPj-UH",
-      "title": "Motorcycle led desk lamp",
-      "variant": "4style",
-      "keyword": "desk lamp",
-      "landedUsd": 13.74,
-      "ebayPriceUsd": 20.99,
-      "profitUsd": 4,
-      "shipDays": "4-8"
-    },
-    {
-      "pid": "7E1ED6A8-C7E4-4B50-BAC6-8E4C65C3EF3B",
-      "vid": "A7B73886-A7FE-4D63-9BA4-DA7E42452B5C",
-      "sku": "hexAHf",
-      "title": "Motorcycle led desk lamp",
-      "variant": "9style",
-      "keyword": "desk lamp",
-      "landedUsd": 13.18,
-      "ebayPriceUsd": 20.99,
-      "profitUsd": 4.56,
-      "shipDays": "4-8"
-    },
-    {
-      "pid": "7E1ED6A8-C7E4-4B50-BAC6-8E4C65C3EF3B",
-      "vid": "B4BDE67B-15F9-4074-A41B-E6EF7793BA33",
-      "sku": "ifVCIs",
-      "title": "Motorcycle led desk lamp",
-      "variant": "7style",
-      "keyword": "desk lamp",
-      "landedUsd": 13.74,
-      "ebayPriceUsd": 20.99,
-      "profitUsd": 4,
-      "shipDays": "4-8"
-    },
-    {
-      "pid": "7E1ED6A8-C7E4-4B50-BAC6-8E4C65C3EF3B",
-      "vid": "DF3C5223-E44B-43C5-B52F-E663AF98F229",
-      "sku": "fgmuue",
-      "title": "Motorcycle led desk lamp",
-      "variant": "2style",
-      "keyword": "desk lamp",
-      "landedUsd": 13.18,
-      "ebayPriceUsd": 20.99,
-      "profitUsd": 4.56,
-      "shipDays": "4-8"
-    },
-    {
       "pid": "1464888620589649920",
       "vid": "1464888620673536000",
       "sku": "77i7vo",
@@ -1516,6 +1420,30 @@
       "shipDays": "7-13"
     },
     {
+      "pid": "1648955339779354624",
+      "vid": "1648955339854852096",
+      "sku": "iewYxz",
+      "title": "Study Desk Lamp Bedroom Concise",
+      "variant": "Black Warm Light-USB",
+      "keyword": "desk lamp",
+      "landedUsd": 16.92,
+      "ebayPriceUsd": 25.99,
+      "profitUsd": 5.14,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "1648955339779354624",
+      "vid": "1648955339921960960",
+      "sku": "XP0fnD",
+      "title": "Study Desk Lamp Bedroom Concise",
+      "variant": "White Warm Light-USB",
+      "keyword": "desk lamp",
+      "landedUsd": 16.92,
+      "ebayPriceUsd": 25.99,
+      "profitUsd": 5.14,
+      "shipDays": "7-13"
+    },
+    {
       "pid": "B069784B-C339-49E5-9FB6-80CBD85CC0AB",
       "vid": "2BE22308-ED22-4936-B7F0-EFDECCFC1615",
       "sku": "7JxoCS",
@@ -1585,6 +1513,54 @@
       "landedUsd": 17.29,
       "ebayPriceUsd": 25.99,
       "profitUsd": 4.77,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "E150EF9F-DBB9-44BB-BD43-E8B0C34EF400",
+      "vid": "2A0FD04C-2CF5-45F2-A771-48B2C564F56F",
+      "sku": "KVtnyx",
+      "title": "LEING FST Virtual Laser Keyboard Bluetooth Wireless Projector Phone Keyboard For Computer",
+      "variant": "Small keyboard",
+      "keyword": "bluetooth keyboard",
+      "landedUsd": 9.37,
+      "ebayPriceUsd": 15.99,
+      "profitUsd": 4.05,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "E150EF9F-DBB9-44BB-BD43-E8B0C34EF400",
+      "vid": "3917C410-A562-42AC-A68F-79130E382BAF",
+      "sku": "LjUm6U",
+      "title": "LEING FST Virtual Laser Keyboard Bluetooth Wireless Projector Phone Keyboard For Computer",
+      "variant": "Black mouse",
+      "keyword": "bluetooth keyboard",
+      "landedUsd": 11.16,
+      "ebayPriceUsd": 18.99,
+      "profitUsd": 4.85,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "E150EF9F-DBB9-44BB-BD43-E8B0C34EF400",
+      "vid": "A41E5D8C-FC96-480F-9647-4E29F472E0B8",
+      "sku": "yz2N7Z",
+      "title": "LEING FST Virtual Laser Keyboard Bluetooth Wireless Projector Phone Keyboard For Computer",
+      "variant": "Two fold keyboard",
+      "keyword": "bluetooth keyboard",
+      "landedUsd": 12.21,
+      "ebayPriceUsd": 19.99,
+      "profitUsd": 4.66,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "E150EF9F-DBB9-44BB-BD43-E8B0C34EF400",
+      "vid": "B328523B-EF1B-4602-8A1F-2BCEF80F022F",
+      "sku": "jaXx9O",
+      "title": "LEING FST Virtual Laser Keyboard Bluetooth Wireless Projector Phone Keyboard For Computer",
+      "variant": "Three fold keyboard",
+      "keyword": "bluetooth keyboard",
+      "landedUsd": 20.3,
+      "ebayPriceUsd": 30.99,
+      "profitUsd": 6.08,
       "shipDays": "7-13"
     },
     {
@@ -1681,42 +1657,6 @@
       "landedUsd": 26.59,
       "ebayPriceUsd": 39.99,
       "profitUsd": 7.56,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "1632659258208694272",
-      "vid": "1632659258271608832",
-      "sku": "flrw1N",
-      "title": "11 In 1 Portable Bluetooth Headset Cleaning Pen Phone Keyboard Cleaner Kit",
-      "variant": "Transparent",
-      "keyword": "bluetooth keyboard",
-      "landedUsd": 12.36,
-      "ebayPriceUsd": 19.99,
-      "profitUsd": 4.51,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "1632659258208694272",
-      "vid": "1632659258321940480",
-      "sku": "FBXzNk",
-      "title": "11 In 1 Portable Bluetooth Headset Cleaning Pen Phone Keyboard Cleaner Kit",
-      "variant": "Transparent orange",
-      "keyword": "bluetooth keyboard",
-      "landedUsd": 12.36,
-      "ebayPriceUsd": 19.99,
-      "profitUsd": 4.51,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "1632659258208694272",
-      "vid": "1632659258372272128",
-      "sku": "fW22Xp",
-      "title": "11 In 1 Portable Bluetooth Headset Cleaning Pen Phone Keyboard Cleaner Kit",
-      "variant": "Transparent grey",
-      "keyword": "bluetooth keyboard",
-      "landedUsd": 12.36,
-      "ebayPriceUsd": 19.99,
-      "profitUsd": 4.51,
       "shipDays": "7-13"
     },
     {
@@ -1924,42 +1864,6 @@
       "shipDays": "7-13"
     },
     {
-      "pid": "1419860295404359680",
-      "vid": "1419860298021605376",
-      "sku": "n1dWdR",
-      "title": "Outdoor Folding Solar Panel Charger Portable 5V 2.1A USB Output Devices Camp Hiking Backpa",
-      "variant": "4solar panels",
-      "keyword": "travel backpack",
-      "landedUsd": 18.19,
-      "ebayPriceUsd": 27.99,
-      "profitUsd": 5.59,
-      "shipDays": "5-11"
-    },
-    {
-      "pid": "1419860295404359680",
-      "vid": "1419860298029993984",
-      "sku": "U3Z7re",
-      "title": "Outdoor Folding Solar Panel Charger Portable 5V 2.1A USB Output Devices Camp Hiking Backpa",
-      "variant": "5solar panels",
-      "keyword": "travel backpack",
-      "landedUsd": 20.62,
-      "ebayPriceUsd": 30.99,
-      "profitUsd": 5.76,
-      "shipDays": "5-11"
-    },
-    {
-      "pid": "1419860295404359680",
-      "vid": "1780831695726452736",
-      "sku": "A-ShXp",
-      "title": "Outdoor Folding Solar Panel Charger Portable 5V 2.1A USB Output Devices Camp Hiking Backpa",
-      "variant": "6solar panels",
-      "keyword": "travel backpack",
-      "landedUsd": 21.66,
-      "ebayPriceUsd": 32.99,
-      "profitUsd": 6.44,
-      "shipDays": "5-11"
-    },
-    {
       "pid": "B8F9B6D2-8B1D-44BA-B005-BC8D5C0C5364",
       "vid": "642FB963-89DE-4E1E-BC98-1B38DAFE81D1",
       "sku": "mE49yi",
@@ -2128,102 +2032,6 @@
       "shipDays": "4-8"
     },
     {
-      "pid": "1505070858753691648",
-      "vid": "1505070858770468864",
-      "sku": "1OgXrL",
-      "title": "Cervical Spine Massage Pillow Gravity Acupressure Neck Massager Cervical Spine Pillow Neck",
-      "variant": "Massager",
-      "keyword": "neck pillow",
-      "landedUsd": 17.14,
-      "ebayPriceUsd": 25.99,
-      "profitUsd": 4.92,
-      "shipDays": "4-8"
-    },
-    {
-      "pid": "1418094005476003840",
-      "vid": "1418094008646897664",
-      "sku": "1rN2Cx",
-      "title": "Cervical Spine Massager Neck Massager Home Neck Vertebra Massage Pillow",
-      "variant": "White-Battery models",
-      "keyword": "neck pillow",
-      "landedUsd": 15.22,
-      "ebayPriceUsd": 22.99,
-      "profitUsd": 4.24,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "1418094005476003840",
-      "vid": "1418094008659480576",
-      "sku": "NxiHPV",
-      "title": "Cervical Spine Massager Neck Massager Home Neck Vertebra Massage Pillow",
-      "variant": "White-Rechargeable models",
-      "keyword": "neck pillow",
-      "landedUsd": 17.67,
-      "ebayPriceUsd": 26.99,
-      "profitUsd": 5.25,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "1418094005476003840",
-      "vid": "2607180721111623900",
-      "sku": "OhPuEV",
-      "title": "Cervical Spine Massager Neck Massager Home Neck Vertebra Massage Pillow",
-      "variant": "White-Rechargeable models set",
-      "keyword": "neck pillow",
-      "landedUsd": 18.42,
-      "ebayPriceUsd": 27.99,
-      "profitUsd": 5.36,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "E60BDBF6-26DA-4987-80F6-83206374112F",
-      "vid": "3DC5C85E-8491-4FAE-9F49-830D06710F84",
-      "sku": "wf3uYL",
-      "title": "Support Collar U-shaped Pillow Custom Neck Scarf Travel Pillow",
-      "variant": "Navy",
-      "keyword": "neck pillow",
-      "landedUsd": 11.09,
-      "ebayPriceUsd": 17.99,
-      "profitUsd": 4.05,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "E60BDBF6-26DA-4987-80F6-83206374112F",
-      "vid": "475C942D-B7CA-472D-B03B-D79CAC1F79E3",
-      "sku": "EUCjSQ",
-      "title": "Support Collar U-shaped Pillow Custom Neck Scarf Travel Pillow",
-      "variant": "Red",
-      "keyword": "neck pillow",
-      "landedUsd": 11.21,
-      "ebayPriceUsd": 18.99,
-      "profitUsd": 4.8,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "E60BDBF6-26DA-4987-80F6-83206374112F",
-      "vid": "53C932CD-4469-44DF-B336-56B8A7EE77FB",
-      "sku": "6QZnnC",
-      "title": "Support Collar U-shaped Pillow Custom Neck Scarf Travel Pillow",
-      "variant": "Black",
-      "keyword": "neck pillow",
-      "landedUsd": 11.09,
-      "ebayPriceUsd": 17.99,
-      "profitUsd": 4.05,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "E60BDBF6-26DA-4987-80F6-83206374112F",
-      "vid": "7B574B51-71F2-426F-94E5-1C88F6A57C69",
-      "sku": "xGEyGG",
-      "title": "Support Collar U-shaped Pillow Custom Neck Scarf Travel Pillow",
-      "variant": "Gray",
-      "keyword": "neck pillow",
-      "landedUsd": 11.09,
-      "ebayPriceUsd": 17.99,
-      "profitUsd": 4.05,
-      "shipDays": "7-13"
-    },
-    {
       "pid": "479E2C57-73CA-4F63-B77E-6ABC5B2F32D5",
       "vid": "7CB8AE1B-962B-48A6-B05E-379AFB597CAF",
       "sku": "nqUQQm",
@@ -2281,6 +2089,150 @@
       "landedUsd": 12.28,
       "ebayPriceUsd": 19.99,
       "profitUsd": 4.59,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "38D67B82-B9F0-4BB4-92C4-36C97340AA18",
+      "vid": "2A299E9A-B3B2-44A1-AAEA-D8E28D92F07B",
+      "sku": "vqqP4z",
+      "title": "U-Shaped Desk Nap Pillow Neck Supporter Seat Cushion Headrest Travel Neck Pillow With Arm",
+      "variant": "Royal blue",
+      "keyword": "neck pillow",
+      "landedUsd": 17.44,
+      "ebayPriceUsd": 26.99,
+      "profitUsd": 5.48,
+      "shipDays": "4-8"
+    },
+    {
+      "pid": "38D67B82-B9F0-4BB4-92C4-36C97340AA18",
+      "vid": "3186298B-DE71-44A8-8CC3-D7993C0189B8",
+      "sku": "Zp1VnU",
+      "title": "U-Shaped Desk Nap Pillow Neck Supporter Seat Cushion Headrest Travel Neck Pillow With Arm",
+      "variant": "Orange",
+      "keyword": "neck pillow",
+      "landedUsd": 17.44,
+      "ebayPriceUsd": 26.99,
+      "profitUsd": 5.48,
+      "shipDays": "4-8"
+    },
+    {
+      "pid": "38D67B82-B9F0-4BB4-92C4-36C97340AA18",
+      "vid": "50E0291A-A1B3-4A51-855A-F62A96C74F54",
+      "sku": "defbZr",
+      "title": "U-Shaped Desk Nap Pillow Neck Supporter Seat Cushion Headrest Travel Neck Pillow With Arm",
+      "variant": "Light pink",
+      "keyword": "neck pillow",
+      "landedUsd": 17.44,
+      "ebayPriceUsd": 26.99,
+      "profitUsd": 5.48,
+      "shipDays": "4-8"
+    },
+    {
+      "pid": "38D67B82-B9F0-4BB4-92C4-36C97340AA18",
+      "vid": "714FC4BB-FDA8-45FD-B630-BC06871ED642",
+      "sku": "M90py7",
+      "title": "U-Shaped Desk Nap Pillow Neck Supporter Seat Cushion Headrest Travel Neck Pillow With Arm",
+      "variant": "Silver grey",
+      "keyword": "neck pillow",
+      "landedUsd": 17.44,
+      "ebayPriceUsd": 26.99,
+      "profitUsd": 5.48,
+      "shipDays": "4-8"
+    },
+    {
+      "pid": "38D67B82-B9F0-4BB4-92C4-36C97340AA18",
+      "vid": "80513465-5BFB-4AE8-9A2B-72FD7713366B",
+      "sku": "Nvrt94",
+      "title": "U-Shaped Desk Nap Pillow Neck Supporter Seat Cushion Headrest Travel Neck Pillow With Arm",
+      "variant": "Olive green",
+      "keyword": "neck pillow",
+      "landedUsd": 17.44,
+      "ebayPriceUsd": 26.99,
+      "profitUsd": 5.48,
+      "shipDays": "4-8"
+    },
+    {
+      "pid": "38D67B82-B9F0-4BB4-92C4-36C97340AA18",
+      "vid": "8AF00042-F93F-4BF9-86B3-8B651194A1D6",
+      "sku": "l2bjDd",
+      "title": "U-Shaped Desk Nap Pillow Neck Supporter Seat Cushion Headrest Travel Neck Pillow With Arm",
+      "variant": "Peach",
+      "keyword": "neck pillow",
+      "landedUsd": 17.44,
+      "ebayPriceUsd": 26.99,
+      "profitUsd": 5.48,
+      "shipDays": "4-8"
+    },
+    {
+      "pid": "38D67B82-B9F0-4BB4-92C4-36C97340AA18",
+      "vid": "98A95856-D7D1-4F3D-99B1-29779ED63267",
+      "sku": "eK8Wtf",
+      "title": "U-Shaped Desk Nap Pillow Neck Supporter Seat Cushion Headrest Travel Neck Pillow With Arm",
+      "variant": "Sapphire color",
+      "keyword": "neck pillow",
+      "landedUsd": 17.44,
+      "ebayPriceUsd": 26.99,
+      "profitUsd": 5.48,
+      "shipDays": "4-8"
+    },
+    {
+      "pid": "38D67B82-B9F0-4BB4-92C4-36C97340AA18",
+      "vid": "AEECB4AF-FF38-4DB2-89B3-460BEBE88FAF",
+      "sku": "ae0xJd",
+      "title": "U-Shaped Desk Nap Pillow Neck Supporter Seat Cushion Headrest Travel Neck Pillow With Arm",
+      "variant": "Roland violet",
+      "keyword": "neck pillow",
+      "landedUsd": 17.44,
+      "ebayPriceUsd": 26.99,
+      "profitUsd": 5.48,
+      "shipDays": "4-8"
+    },
+    {
+      "pid": "1645725464138358784",
+      "vid": "1645725464511651840",
+      "sku": "xFVjns",
+      "title": "U Shaped Pillow Travel Neck Pillow Memory Foam",
+      "variant": "Black",
+      "keyword": "neck pillow",
+      "landedUsd": 11.86,
+      "ebayPriceUsd": 18.99,
+      "profitUsd": 4.15,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "1645725464138358784",
+      "vid": "1645725464566177792",
+      "sku": "VmRcdV",
+      "title": "U Shaped Pillow Travel Neck Pillow Memory Foam",
+      "variant": "Dark Grey",
+      "keyword": "neck pillow",
+      "landedUsd": 11.86,
+      "ebayPriceUsd": 18.99,
+      "profitUsd": 4.15,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "1645725464138358784",
+      "vid": "1645725464624898048",
+      "sku": "FHknkq",
+      "title": "U Shaped Pillow Travel Neck Pillow Memory Foam",
+      "variant": "Navy Blue",
+      "keyword": "neck pillow",
+      "landedUsd": 11.86,
+      "ebayPriceUsd": 18.99,
+      "profitUsd": 4.15,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "1645725464138358784",
+      "vid": "1645725464683618304",
+      "sku": "fupqxw",
+      "title": "U Shaped Pillow Travel Neck Pillow Memory Foam",
+      "variant": "Pink",
+      "keyword": "neck pillow",
+      "landedUsd": 11.86,
+      "ebayPriceUsd": 18.99,
+      "profitUsd": 4.15,
       "shipDays": "7-13"
     },
     {
@@ -3685,6 +3637,18 @@
       "landedUsd": 17.64,
       "ebayPriceUsd": 26.99,
       "profitUsd": 5.28,
+      "shipDays": "4-8"
+    },
+    {
+      "pid": "2607030836261613200",
+      "vid": "2607030836261613800",
+      "sku": "r2gxo-",
+      "title": "12cm Cooling Fan Laptop Cooler",
+      "variant": "Black dual fan-Three speed control line",
+      "keyword": "laptop cooling pad",
+      "landedUsd": 14.75,
+      "ebayPriceUsd": 22.99,
+      "profitUsd": 4.71,
       "shipDays": "4-8"
     }
   ]
