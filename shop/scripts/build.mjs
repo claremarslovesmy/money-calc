@@ -34,7 +34,7 @@ ${canonical ? `<meta property="og:url" content="${esc(canonical)}">` : ''}${imag
 <a class="cartlink" href="${rel}cart.html">Cart <span id="cartCount">0</span></a></header>
 ${demo ? '<div class="banner">Preview with sample data. Nothing here can be bought.</div>' : ''}
 <main>${body}</main>
-<footer><nav><a href="${rel}shipping.html">Shipping</a><a href="${rel}returns.html">Returns</a><a href="${rel}privacy.html">Privacy</a><a href="${rel}terms.html">Terms</a></nav>
+<footer><nav><a href="${rel}shipping.html">Shipping</a><a href="${rel}returns.html">Returns</a><a href="${rel}privacy.html">Privacy</a><a href="${rel}terms.html">Terms</a><a href="${rel}contact.html">Contact</a></nav>
 <p>© ${new Date().getFullYear()} ${esc(cfg.storeName)}. Prices in ${cfg.currency}. Free tracked shipping to the United States.</p></footer>
 <script>window.SHOP_REL=${JSON.stringify(rel)};</script><script src="${rel}shop.js"></script></body></html>`;
 }
@@ -130,6 +130,7 @@ const contact = cfg.contactEmail ? `email <a href="mailto:${esc(cfg.contactEmail
 pol('shipping.html', 'Shipping', `<p>We ship to the United States. Shipping is free and tracked on every order.</p><p>Orders are processed within 1–3 business days, then take the delivery time shown on each product page. The tracking number is added to your PayPal transaction as soon as the parcel leaves the warehouse.</p><p>Items may ship separately from different warehouses.</p>`);
 pol('returns.html', 'Returns & refunds', `<p>If an item arrives damaged, defective, or not as described, contact us within 30 days of delivery with a photo and we will refund or replace it. You do not need to send it back.</p><p>If your order has not arrived within 30 days of dispatch, contact us for a full refund.</p><p>To reach us, ${contact}.</p>`);
 pol('privacy.html', 'Privacy policy', `<p>We do not run accounts or store payment details. Payments are processed by PayPal. To ship your order we pass your name, shipping address, phone and email to our fulfilment partner, and only for that purpose.</p><p>The cart is kept in your browser's local storage. We do not use advertising cookies.</p><p>To ask about your data, ${contact}.</p>`);
+pol('contact.html', 'Contact us', `<p>Questions about a product, an order or a delivery? To reach us, ${contact}. We answer within one business day.</p><p>Please include your PayPal transaction ID if you are asking about an order.</p><p>Shipping: free tracked delivery to the United States. See <a href="shipping.html">Shipping</a>, <a href="returns.html">Returns &amp; refunds</a> and <a href="terms.html">Terms of sale</a>.</p>`);
 pol('terms.html', 'Terms of sale', `<p>Prices are in ${cfg.currency} and include shipping. Your order is confirmed when PayPal confirms payment. If an item becomes unavailable after you order, we refund it in full.</p><p>Product photos are supplied by manufacturers; small differences in colour or packaging can occur.</p><p>Questions: ${contact}.</p>`);
 
 // Client catalog, script, style
@@ -139,7 +140,7 @@ put('shop.js', readFileSync(p('scripts/client.js'), 'utf8'));
 put('style.css', readFileSync(p('scripts/style.css'), 'utf8'));
 
 // SEO + Google Merchant Center free-listing feed
-const urls = ['', ...guides.map((g) => `guides/${g.slug}.html`), ...products.map((x) => `p/${x.slug}.html`), 'shipping.html', 'returns.html'];
+const urls = ['', ...guides.map((g) => `guides/${g.slug}.html`), ...products.map((x) => `p/${x.slug}.html`), 'shipping.html', 'returns.html', 'contact.html'];
 put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${esc(`${base}/${u}`)}</loc></url>`).join('')}</urlset>\n`);
 put('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${base}/sitemap.xml\n`);
 put('feed.xml', `<?xml version="1.0"?>\n<rss xmlns:g="http://base.google.com/ns/1.0" version="2.0"><channel><title>${esc(cfg.storeName)}</title><link>${esc(base)}/</link><description>${esc(cfg.tagline)}</description>
