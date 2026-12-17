@@ -287,7 +287,15 @@
         "children",
         "baby",
         "toy",
-        "shoe rack"
+        "shoe rack",
+        "cup",
+        "ice",
+        "coffee",
+        "tray",
+        "bottle"
+      ],
+      "all": [
+        "packing"
       ]
     },
     {
@@ -357,7 +365,16 @@
         "trap",
         "toy",
         "cat",
-        "gaming chair"
+        "gaming chair",
+        "air",
+        "remote",
+        "voice",
+        "pen",
+        "handwriting",
+        "keyboard",
+        "flying",
+        "typadnd",
+        "bygoad"
       ]
     },
     {
@@ -452,7 +469,9 @@
         "pill",
         "medicine",
         "car",
-        "bike"
+        "bike",
+        "keyboard",
+        "keypad"
       ]
     }
   ],
