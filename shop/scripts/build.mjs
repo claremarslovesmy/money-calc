@@ -22,10 +22,10 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const money = (n) => `$${Number(n).toFixed(2)}`;
 const minPrice = (pr) => Math.min(...pr.variants.map((v) => v.price));
 
-function page({ title, desc, body, rel = '', canonical = '', jsonld = '', image = '' }) {
+function page({ title, desc, body, rel = '', canonical = '', jsonld = '', image = '', noindex = false }) {
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
+${noindex ? '<meta name="robots" content="noindex">' : ''}<title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 ${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ''}
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:site_name" content="${esc(cfg.storeName)}">
 ${canonical ? `<meta property="og:url" content="${esc(canonical)}">` : ''}${image ? `<meta property="og:image" content="${esc(image)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(image)}">` : ''}
@@ -84,6 +84,17 @@ ${x.variants.length > 1 ? `<label>Option <select id="variant">${x.variants.map((
 <h2>Details</h2><p class="desc">${esc(x.description) || 'See photos for details.'}</p></div></div>
 <nav class="crumb"><a href="../index.html">Home</a> › ${hasGuide ? `<a href="../${guideHref}">Best ${esc(nice(x.keyword))}</a>` : esc(nice(x.keyword))}</nav>
 ${related.length ? `<section class="related"><h2>Pairs well with</h2><div class="grid">${related.map(relCard).join('')}</div></section>` : ''}`,
+  }));
+}
+
+// Retired products: a plain 'no longer available' page with similar items, never in the feed or sitemap.
+const retired = demo ? [] : readJson(p('data/retired.json'), { products: [] }).products.filter((r) => !products.some((x) => x.slug === r.slug));
+for (const r of retired) {
+  const alt = [...products.filter((y) => y.keyword === r.keyword), ...products.filter((y) => y.keyword !== r.keyword)].slice(0, 4);
+  put(`p/${r.slug}.html`, page({
+    title: `${r.title} | ${cfg.storeName}`, desc: `${r.title} is no longer available.`, rel: '../', canonical: `${base}/p/${r.slug}.html`, noindex: true,
+    body: `<article class="pol"><h1>${esc(r.title)}</h1><p>This item is no longer available. Here are similar items that ship free to the United States.</p></article>
+${alt.length ? `<section class="related"><div class="grid">${alt.map((y) => `<a class="card" href="${y.slug}.html"><img loading="lazy" src="${esc(y.image)}" alt="${esc(y.title)}"><span class="t">${esc(y.title)}</span><span class="pr">${money(minPrice(y))}</span></a>`).join('')}</div></section>` : ''}`,
   }));
 }
 
