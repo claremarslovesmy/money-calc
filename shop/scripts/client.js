@@ -43,10 +43,10 @@
         $('cart').querySelectorAll('input').forEach(function (inp) {
           inp.onchange = function () { var n = +inp.dataset.n, q = Math.min(9, parseInt(inp.value, 10) || 0); if (q) c[n].qty = q; else c.splice(n, 1); save(c); render(); };
         });
-        var pp = $('paypal'); if (pp) pp.hidden = !c.length;
+        var pp = $('pay-buttons'); if (pp) pp.hidden = !c.length;
       };
       render();
-      if (window.paypal && $('paypal')) {
+      if (window.paypal && window.paypal.Buttons && $('pay-buttons')) {
         paypal.Buttons({
           createOrder: function (d, actions) {
             var items = c.map(function (i) { var x = cat[i.code]; return { name: (x.t + ' - ' + x.v).slice(0, 127), sku: i.code, quantity: String(i.qty), unit_amount: { currency_code: 'USD', value: x.pr.toFixed(2) } }; });
@@ -58,9 +58,9 @@
             });
           },
           onApprove: function (d, actions) {
-            return actions.order.capture().then(function () { c = []; save(c); render(); $('paypal').hidden = true; $('done').hidden = false; });
+            return actions.order.capture().then(function () { c = []; save(c); render(); $('pay-buttons').hidden = true; $('done').hidden = false; });
           }
-        }).render('#paypal');
+        }).render('#pay-buttons');
       }
     });
   }
