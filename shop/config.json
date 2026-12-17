@@ -264,11 +264,201 @@
         "watch",
         "laptop"
       ]
+    },
+    {
+      "q": "packing cubes",
+      "search": [
+        "packing cubes",
+        "travel packing organizer"
+      ],
+      "any": [
+        "packing",
+        "cube",
+        "cubes",
+        "compression"
+      ],
+      "none": [
+        "pet",
+        "dog",
+        "cat",
+        "kid",
+        "kids",
+        "child",
+        "children",
+        "baby",
+        "toy",
+        "shoe rack"
+      ]
+    },
+    {
+      "q": "toiletry bag",
+      "search": [
+        "toiletry bag",
+        "travel cosmetic bag"
+      ],
+      "all": [
+        "bag"
+      ],
+      "any": [
+        "toiletry",
+        "wash",
+        "cosmetic",
+        "makeup"
+      ],
+      "none": [
+        "pet",
+        "dog",
+        "cat",
+        "kid",
+        "kids",
+        "child",
+        "children",
+        "baby",
+        "toy"
+      ]
+    },
+    {
+      "q": "passport holder",
+      "search": [
+        "passport holder",
+        "rfid passport wallet"
+      ],
+      "any": [
+        "passport"
+      ],
+      "none": [
+        "pet",
+        "dog",
+        "cat",
+        "kid",
+        "kids",
+        "child",
+        "children",
+        "baby",
+        "toy"
+      ]
+    },
+    {
+      "q": "wireless mouse",
+      "search": [
+        "wireless mouse",
+        "bluetooth mouse"
+      ],
+      "all": [
+        "mouse"
+      ],
+      "any": [
+        "wireless",
+        "bluetooth"
+      ],
+      "none": [
+        "pad",
+        "mat",
+        "trap",
+        "toy",
+        "cat",
+        "gaming chair"
+      ]
+    },
+    {
+      "q": "wrist rest",
+      "search": [
+        "keyboard wrist rest",
+        "mouse wrist rest"
+      ],
+      "any": [
+        "wrist"
+      ],
+      "none": [
+        "watch",
+        "band",
+        "strap",
+        "brace",
+        "bracelet"
+      ]
+    },
+    {
+      "q": "laptop cooling pad",
+      "search": [
+        "laptop cooling pad",
+        "laptop cooler"
+      ],
+      "any": [
+        "cooling",
+        "cooler"
+      ],
+      "all": [
+        "laptop"
+      ],
+      "none": [
+        "phone",
+        "cup"
+      ]
+    },
+    {
+      "q": "monitor stand",
+      "search": [
+        "monitor stand riser",
+        "desk monitor riser"
+      ],
+      "any": [
+        "monitor",
+        "riser"
+      ],
+      "none": [
+        "baby",
+        "camera",
+        "tv mount",
+        "wall"
+      ]
+    },
+    {
+      "q": "desk organizer",
+      "search": [
+        "desk organizer",
+        "desktop storage organizer"
+      ],
+      "any": [
+        "desk",
+        "desktop"
+      ],
+      "all": [
+        "organizer"
+      ],
+      "none": [
+        "pet",
+        "dog",
+        "cat",
+        "kid",
+        "kids",
+        "child",
+        "children",
+        "baby",
+        "toy",
+        "makeup",
+        "cosmetic"
+      ]
+    },
+    {
+      "q": "tablet stand",
+      "search": [
+        "tablet stand",
+        "foldable tablet holder"
+      ],
+      "any": [
+        "tablet"
+      ],
+      "none": [
+        "pill",
+        "medicine",
+        "car",
+        "bike"
+      ]
     }
   ],
   "sourcing": {
-    "perKeyword": 4,
-    "maxProducts": 48,
+    "perKeyword": 5,
+    "maxProducts": 90,
     "minCostUsd": 3,
     "maxCostUsd": 45,
     "minInventory": 30,
