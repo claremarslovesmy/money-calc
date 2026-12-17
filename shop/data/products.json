@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:21:59.898Z",
+  "generatedAt": "2026-12-17T04:03:31.968Z",
   "products": [
     {
       "pid": "1959882763077206018",
@@ -32,7 +32,7 @@
           "image": "https://cf.cjdropshipping.com/e8930315-0d85-4282-b8ab-936276e485b1.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:15:44.199Z"
+      "updatedAt": "2026-12-17T03:49:49.415Z"
     },
     {
       "pid": "2508270727211626000",
@@ -67,7 +67,7 @@
           "image": "https://oss-cf.cjdropshipping.com/product/2025/08/27/07/e74fc55f-0f65-4d32-8838-39533299a986.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:15:46.793Z"
+      "updatedAt": "2026-12-17T03:49:52.014Z"
     },
     {
       "pid": "2412211010521606800",
@@ -120,7 +120,7 @@
           "image": "https://oss-cf.cjdropshipping.com/product/2024/12/21/10/ff9c1671-6f4b-48f3-9169-0c96dc47f071_trans.jpeg"
         }
       ],
-      "updatedAt": "2026-12-17T01:16:00.684Z"
+      "updatedAt": "2026-12-17T03:50:10.038Z"
     },
     {
       "pid": "2502210309191629601",
@@ -218,7 +218,7 @@
           "image": "https://cf.cjdropshipping.com/quick/product/c2103f99-fe5a-448f-84ef-dcff9270350c.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:16:03.376Z"
+      "updatedAt": "2026-12-17T03:50:12.813Z"
     },
     {
       "pid": "C6FF1D00-6370-4978-9711-49F54F79EA55",
@@ -262,7 +262,7 @@
           "image": "https://cf.cjdropshipping.com/20190222/5307939201812.JPG"
         }
       ],
-      "updatedAt": "2026-12-17T01:16:29.965Z"
+      "updatedAt": "2026-12-17T03:50:44.981Z"
     },
     {
       "pid": "1384438151581405184",
@@ -297,7 +297,7 @@
           "image": "https://cf.cjdropshipping.com/1618910582723.png"
         }
       ],
-      "updatedAt": "2026-12-17T01:16:32.575Z"
+      "updatedAt": "2026-12-17T03:50:48.215Z"
     },
     {
       "pid": "1601850315123470336",
@@ -359,7 +359,7 @@
           "image": "https://cf.cjdropshipping.com/1fbe9251-15b4-4c6d-99d2-8d86234e6a6d.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:16:35.177Z"
+      "updatedAt": "2026-12-17T03:50:50.837Z"
     },
     {
       "pid": "2501070833041606900",
@@ -421,7 +421,105 @@
           "image": "https://oss-cf.cjdropshipping.com/product/2025/01/07/08/77426a1e-0083-432f-b24c-d99ea05d2024.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:16:37.671Z"
+      "updatedAt": "2026-12-17T03:50:53.554Z"
+    },
+    {
+      "pid": "2411091017351629700",
+      "slug": "rj45-network-docking-converter-cable-extension-connector-ne8-9700",
+      "title": "RJ45 Network Docking Converter Cable Extension Connector NE8FF",
+      "keyword": "usb hub",
+      "category": "Computer & Office > Networking > Wireless Routers",
+      "image": "https://oss-cf.cjdropshipping.com/product/2024/11/10/09/ba8f4638-a294-4835-88fd-627ed431e993.jpg",
+      "images": [
+        "https://oss-cf.cjdropshipping.com/product/2024/11/10/09/ba8f4638-a294-4835-88fd-627ed431e993.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2024/11/09/10/59e06a27-496e-42cb-908b-5a91d145e65f_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/11/09/10/15555261-32d5-40e9-b2d1-614004f3173e_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/11/10/09/ba8f4638-a294-4835-88fd-627ed431e993.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2024/11/09/10/bfca28c6-b7da-4aa8-a7e7-acba490cd58e_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/11/09/10/0aba98f7-0b56-438a-87bc-f9ebf03e5b79_trans.jpeg"
+      ],
+      "description": "Product information: Color: CAT6 RJ45 plug cord Line length: 1M, 1.2M,1.5M,2M, 3M, 5M, 10M, 15M, 20M, 25M, 30M, 35M, 40 M, 45 M, 50 M Model: CAT6 Transmission Rate: 350(Kpbs) Tensile strength: 001(N) Packing list: Converter cable * 1",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 7.05,
+        "postageUsd": 7.05,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "iVnzTd",
+          "vid": "2411091017351629900",
+          "name": "CAT6RJ45 Plug Cord-1M",
+          "cost": 4.7,
+          "price": 25.99,
+          "profit": 12.35,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/10/09/ba8f4638-a294-4835-88fd-627ed431e993.jpg"
+        },
+        {
+          "code": "2Waput",
+          "vid": "2411091017361620100",
+          "name": "CAT6RJ45 Plug Cord-120cm",
+          "cost": 5.03,
+          "price": 26.99,
+          "profit": 12.96,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/10/09/ba8f4638-a294-4835-88fd-627ed431e993.jpg"
+        },
+        {
+          "code": "joMxQf",
+          "vid": "2411091017361620200",
+          "name": "CAT6RJ45 Plug Cord-150cm",
+          "cost": 5.32,
+          "price": 26.99,
+          "profit": 12.67,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/10/09/ba8f4638-a294-4835-88fd-627ed431e993.jpg"
+        },
+        {
+          "code": "N1kyNo",
+          "vid": "2411091017361620400",
+          "name": "CAT6RJ45 Plug Cord-2M",
+          "cost": 6.14,
+          "price": 28.99,
+          "profit": 13.74,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/10/09/ba8f4638-a294-4835-88fd-627ed431e993.jpg"
+        },
+        {
+          "code": "j0X1_s",
+          "vid": "2411091017361620600",
+          "name": "CAT6RJ45 Plug Cord-3M",
+          "cost": 7.46,
+          "price": 31.99,
+          "profit": 15.26,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/10/09/ba8f4638-a294-4835-88fd-627ed431e993.jpg"
+        },
+        {
+          "code": "Z5MP76",
+          "vid": "2411091017361620700",
+          "name": "CAT6RJ45 Plug Cord-5M",
+          "cost": 10.28,
+          "price": 37.99,
+          "profit": 18.12,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/10/09/ba8f4638-a294-4835-88fd-627ed431e993.jpg"
+        },
+        {
+          "code": "UhqBA6",
+          "vid": "2411091017361620900",
+          "name": "CAT6RJ45 Plug Cord-10M",
+          "cost": 16.75,
+          "price": 50.99,
+          "profit": 23.95,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/10/09/ba8f4638-a294-4835-88fd-627ed431e993.jpg"
+        },
+        {
+          "code": "tW4f1h",
+          "vid": "2411091017361621100",
+          "name": "CAT6RJ45 Plug Cord-15M",
+          "cost": 5.32,
+          "price": 26.99,
+          "profit": 12.67,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/10/09/ba8f4638-a294-4835-88fd-627ed431e993.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:50:56.342Z"
     },
     {
       "pid": "1703055389602238464",
@@ -465,7 +563,7 @@
           "image": "https://cf.cjdropshipping.com/90a81314-7a9e-4874-a57f-ae7fb6cb13c4.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:17:18.768Z"
+      "updatedAt": "2026-12-17T03:51:49.742Z"
     },
     {
       "pid": "1697499491739381760",
@@ -500,7 +598,7 @@
           "image": "https://cf.cjdropshipping.com/c18505bd-4256-4778-93f5-1523ae381815_trans.jpeg"
         }
       ],
-      "updatedAt": "2026-12-17T01:17:25.138Z"
+      "updatedAt": "2026-12-17T03:51:56.572Z"
     },
     {
       "pid": "1619525256841015296",
@@ -535,7 +633,7 @@
           "image": "https://oss-cf.cjdropshipping.com/product/2024/03/30/09/c5e623f7-0349-4528-8b22-e32d0339c1c1.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:18:14.210Z"
+      "updatedAt": "2026-12-17T03:52:51.531Z"
     },
     {
       "pid": "1588953401667366912",
@@ -597,7 +695,7 @@
           "image": "https://cf.cjdropshipping.com/59c73d91-31c8-4f5e-a64c-beb2e52d499d.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:18:22.299Z"
+      "updatedAt": "2026-12-17T03:53:01.337Z"
     },
     {
       "pid": "981CED52-CDFF-404B-9A39-61E8FF5F4EC3",
@@ -659,7 +757,7 @@
           "image": "https://cf.cjdropshipping.com/20200914/1108938920915.png"
         }
       ],
-      "updatedAt": "2026-12-17T01:18:30.237Z"
+      "updatedAt": "2026-12-17T03:53:09.315Z"
     },
     {
       "pid": "1586990909747638272",
@@ -703,7 +801,105 @@
           "image": "https://cf.cjdropshipping.com/quick/product/0608bc45-12fa-47a9-9bb9-f60813f65b10.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:18:32.808Z"
+      "updatedAt": "2026-12-17T03:53:11.975Z"
+    },
+    {
+      "pid": "1739209765584121856",
+      "slug": "folding-three-in-one-wireless-charger-portable-magnetic-suct-1856",
+      "title": "Folding Three-in-one Wireless Charger Portable Magnetic Suction",
+      "keyword": "wireless charger",
+      "category": "Phones & Accessories > Mobile Phone Accessories > Chargers",
+      "image": "https://oss-cf.cjdropshipping.com/product/2024/03/04/05/e56db74e-e289-4604-a992-815283800025.jpg",
+      "images": [
+        "https://oss-cf.cjdropshipping.com/product/2024/03/04/05/e56db74e-e289-4604-a992-815283800025.jpg",
+        "https://cf.cjdropshipping.com/quick/product/1f5f0f61-a67e-42df-b178-ae720b40ae67.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2024/03/27/06/fb2786e4-2af4-4dbb-be65-d23d918b48ca.jpg",
+        "https://cf.cjdropshipping.com/17034624/1739209770474278912.jpg",
+        "https://cf.cjdropshipping.com/17034624/1739209770210037760.jpg",
+        "https://cf.cjdropshipping.com/17034624/1739209770587525120.jpg"
+      ],
+      "description": "Product information: Item:3 in 1 Foldable Magnetic Wireless Charger Stand Model: TN-WC10 Application: Qi-enabled Devices Charging Efficiency: 78% Materlal: ABS + PC Protection: Over-charging, Overcurrent, Overvoltage Input voltage and current: 12V/2.5A Output Power: 2.5W/5W/7.5W/10W/15W Input Interface: Type-C Product Size: 7X7X2.5cm Package: 11X7.5X2.8cm Packing list: Charger * 1",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 6.59,
+        "postageUsd": 6.59,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "-Xoy0Z",
+          "vid": "1739209765688979456",
+          "name": "White",
+          "cost": 7.94,
+          "price": 31.99,
+          "profit": 15.24,
+          "image": "https://cf.cjdropshipping.com/quick/product/091876c6-7fd2-4109-b23d-994d28ff9caf.jpg?bid=2406180341261942600"
+        },
+        {
+          "code": "GO0gcg",
+          "vid": "1739209765768671232",
+          "name": "Black",
+          "cost": 7.94,
+          "price": 31.99,
+          "profit": 15.24,
+          "image": "https://cf.cjdropshipping.com/quick/product/c83b5eb7-cc4b-4473-b7c4-eb7ad981c468.jpg?bid=2406180341291943700"
+        },
+        {
+          "code": "flrBh9",
+          "vid": "1758770566573596672",
+          "name": "Black storage bag",
+          "cost": 9.95,
+          "price": 35.99,
+          "profit": 17.02,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/02/17/08/051b417a-e25f-47d7-a4e4-50b2ae257689_trans.jpeg?bid=2406180341361945500"
+        },
+        {
+          "code": "EisfsS",
+          "vid": "1758770566623928320",
+          "name": "White storage bag",
+          "cost": 9.95,
+          "price": 35.99,
+          "profit": 17.02,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/02/17/08/8ca930c7-2dbf-4a23-84f4-bfbf823229fa_trans.jpeg?bid=2406180341381949900"
+        },
+        {
+          "code": "ieR_KM",
+          "vid": "1772867782292541440",
+          "name": "Black storage bag BlackEU",
+          "cost": 10.86,
+          "price": 37.99,
+          "profit": 18,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/03/27/06/2311ca62-c70a-4ee0-8f89-28eb965e2d92.jpg?bid=2406180341411944500"
+        },
+        {
+          "code": "MZAEOI",
+          "vid": "1772867782347067392",
+          "name": "Black storage bag WhiteEU",
+          "cost": 10.86,
+          "price": 37.99,
+          "profit": 18,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/03/27/06/fb2786e4-2af4-4dbb-be65-d23d918b48ca.jpg?bid=2406180341431941400"
+        },
+        {
+          "code": "JzmX4H",
+          "vid": "1772867782397399040",
+          "name": "White storage bag BlackEU",
+          "cost": 10.86,
+          "price": 37.99,
+          "profit": 18,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/03/27/06/48921c04-cbe4-4dbc-a582-586d9193bd9d.jpg?bid=2406180341441948300"
+        },
+        {
+          "code": "CxQ57O",
+          "vid": "1772867782447730688",
+          "name": "White storage bag WhiteEU",
+          "cost": 10.86,
+          "price": 37.99,
+          "profit": 18,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/03/27/06/3fd4e336-a803-4919-92b4-621e8b92c59e.jpg?bid=2406180341461948800"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:53:14.596Z"
     },
     {
       "pid": "2097937230317543426",
@@ -747,7 +943,7 @@
           "image": "https://cf.cjdropshipping.com/4ffdfe33-ea77-4fa3-ada6-a39e985b7cb1.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:19:30.686Z"
+      "updatedAt": "2026-12-17T03:54:25.992Z"
     },
     {
       "pid": "2097563761447116801",
@@ -782,7 +978,7 @@
           "image": "https://cf.cjdropshipping.com/f8dd6400-8723-443e-b527-bd66c6da172d.png"
         }
       ],
-      "updatedAt": "2026-12-17T01:19:33.310Z"
+      "updatedAt": "2026-12-17T03:54:28.606Z"
     },
     {
       "pid": "2097554481468588033",
@@ -826,7 +1022,7 @@
           "image": "https://cf.cjdropshipping.com/44d813fc-640b-4ae9-83df-5ef6ecf1c3ff.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:19:36.035Z"
+      "updatedAt": "2026-12-17T03:54:31.199Z"
     },
     {
       "pid": "2087074101906894850",
@@ -879,7 +1075,60 @@
           "image": "https://cf.cjdropshipping.com/7e37fac8-1bbb-4b13-a632-73127788df92.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:19:38.756Z"
+      "updatedAt": "2026-12-17T03:54:33.921Z"
+    },
+    {
+      "pid": "2087092611686129665",
+      "slug": "kp-226-best-selling-bluetooth-earbuds-fabric-wrapped-mini-in-9665",
+      "title": "KP-226 Bluetooth Earbuds Fabric-wrapped Mini In-ear Design With Digital Battery Display Lo",
+      "keyword": "wireless earbuds",
+      "category": "Consumer Electronics / Portable Audio & Video / Earphones & Headphones",
+      "image": "https://cf.cjdropshipping.com/8626f1cb-587a-464c-8d06-6c4028f6edec.png",
+      "images": [
+        "https://cf.cjdropshipping.com/8626f1cb-587a-464c-8d06-6c4028f6edec.png",
+        "https://cf.cjdropshipping.com/1083e306-17cb-4739-a0c9-5f9ca8ee55ad.png",
+        "https://cf.cjdropshipping.com/408d98c9-6f8e-4c84-ad6d-fc32a38bf83f.png",
+        "https://cf.cjdropshipping.com/f857fa9b-8c57-4630-b846-c280d8c91400.jpg",
+        "https://cf.cjdropshipping.com/fcf7855a-0b63-4a2d-b053-e4f7354cbb77.jpg",
+        "https://cf.cjdropshipping.com/417f61b8-e68f-4455-93ab-744afb20e390.png"
+      ],
+      "description": "Chip: 5756T Low Power Ear Battery: 25mAh Warehouse Battery: 300mAh with Protection Board",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 6.09,
+        "postageUsd": 6.09,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "MApaXV",
+          "vid": "2087092611753238530",
+          "name": "Black",
+          "cost": 8.36,
+          "price": 31.99,
+          "profit": 15.32,
+          "image": "https://cf.cjdropshipping.com/1083e306-17cb-4739-a0c9-5f9ca8ee55ad.png"
+        },
+        {
+          "code": "9oWtT4",
+          "vid": "2087092611753238531",
+          "name": "Blue",
+          "cost": 8.36,
+          "price": 31.99,
+          "profit": 15.32,
+          "image": "https://cf.cjdropshipping.com/408d98c9-6f8e-4c84-ad6d-fc32a38bf83f.png"
+        },
+        {
+          "code": "7VjP_G",
+          "vid": "2087092611753238532",
+          "name": "White",
+          "cost": 8.36,
+          "price": 31.99,
+          "profit": 15.32,
+          "image": "https://cf.cjdropshipping.com/8626f1cb-587a-464c-8d06-6c4028f6edec.png"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:54:36.577Z"
     },
     {
       "pid": "2407250317401626300",
@@ -932,7 +1181,7 @@
           "image": "https://cf.cjdropshipping.com/quick/product/411e1b88-3ba0-43af-a457-e0750b6c3499.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:20:12.535Z"
+      "updatedAt": "2026-12-17T03:55:12.529Z"
     },
     {
       "pid": "2508270240011628600",
@@ -994,7 +1243,7 @@
           "image": "https://cf.cjdropshipping.com/quick/product/d0b001d5-3e7a-4019-af24-565c40b6bee3.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:20:30.009Z"
+      "updatedAt": "2026-12-17T03:55:29.525Z"
     },
     {
       "pid": "1717813780857499648",
@@ -1092,7 +1341,7 @@
           "image": "https://cf.cjdropshipping.com/quick/product/de9b0136-e5e3-44cd-94e4-32ed1576888c.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:21:38.909Z"
+      "updatedAt": "2026-12-17T03:56:39.665Z"
     },
     {
       "pid": "1399948411737870336",
@@ -1127,7 +1376,7 @@
           "image": "https://cf.cjdropshipping.com/1622608441091.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:21:54.322Z"
+      "updatedAt": "2026-12-17T03:56:53.267Z"
     },
     {
       "pid": "1597165945188405248",
@@ -1198,7 +1447,7 @@
           "image": "https://cf.cjdropshipping.com/001172d2-d435-4afd-8f8d-ab109fbc88bf.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:21:57.078Z"
+      "updatedAt": "2026-12-17T03:56:55.887Z"
     },
     {
       "pid": "1709516292513861632",
@@ -1260,7 +1509,1845 @@
           "image": "https://oss-cf.cjdropshipping.com/product/2023/12/18/07/1c41b11f-5549-44f0-9264-ee2a88316b91.jpg"
         }
       ],
-      "updatedAt": "2026-12-17T01:21:59.897Z"
+      "updatedAt": "2026-12-17T03:56:58.463Z"
+    },
+    {
+      "pid": "2505060802541627800",
+      "slug": "500ml-iced-brew-coffee-cup-with-ice-cube-tray-leak-proof-ver-7800",
+      "title": "500ML Iced Brew Coffee Cup With Ice Cube Tray Leak Proof Versatile Iced Coffee Bottle For ",
+      "keyword": "packing cubes",
+      "category": "Home, Garden & Furniture > Kitchen, Dining & Bar > Drinkware",
+      "image": "https://oss-cf.cjdropshipping.com/product/2025/07/07/05/61492bf6-0861-4973-a9bb-e792adce4b9f.jpg",
+      "images": [
+        "https://oss-cf.cjdropshipping.com/product/2025/07/07/05/61492bf6-0861-4973-a9bb-e792adce4b9f.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2025/05/06/07/9c620ca1-5921-4a95-b5c4-7807d9875d10_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2025/05/06/07/49e4a591-dcbd-4ff2-89df-5a01f436b046_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2025/05/06/07/0ae069c9-d0fb-4cda-86f9-e2ee78146343_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2025/05/06/07/01eaed02-ab6e-409d-82ee-8116d0feb6b3_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2025/05/06/07/23dd97b6-d887-4983-80eb-5647c353a378_trans.jpeg"
+      ],
+      "description": "Overview: Set Content: You will receive 1 coffee cup, 1 ice cube trays, to meet your daily life repeated use Enjoy Iced Coffee: This coffee mug allows you to enjoy cold brew coffee or iced tea in no time. Especially suitable for work, you can enjoy homemade iced coffee at any time, saving money and time Homemade Ice Cube: Simply fill the ice cubes with the right amount of water, cover and place in the refrigerator, let it sit for about 6 hours and enjoy the ice cubes. One ice cube is the amount of ice for one cup, so you don't have to think about how many ice cubes you need for one cup Leak Proof Design: This coffee mug comes with a sealed lid, which is designed with a thickened sealing ring and spiral mouth, so that the liquid will not leak easily even when tilted or shaken, which is very suitable for home, office or traveling with you Widely Used: This coffee mug is reusable, not only can brew cold coffee and tea, but also can be used as a regular water cup Product information: Color: Cold Cup (with one ice plate), Cold Cup (with three ice plate) Cup Lid: PP (polypropylene) Pressing plate: ABS (acrylic nitrile-butadiene-styrene copolymer) Cup body: tritan (dimethyl terephthalate and 1,4-cyclohexane Capacity: 500ml Single layer product size: 10.4*10.4x 17 Three-layer product size: 10.4x 10.4x 22.5 Packing list: 1*Cup",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 9.04,
+        "postageUsd": 9.04,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "TClr4l",
+          "vid": "2505060802541627900",
+          "name": "Cold Cup With A Ice Tray-500ML",
+          "cost": 3.19,
+          "price": 26.99,
+          "profit": 12.81,
+          "image": "https://oss-cf.cjdropshipping.com/product/2025/05/06/07/14afcfd7-27e3-4bee-875a-5893f1481eda_trans.jpeg"
+        },
+        {
+          "code": "LVgCvK",
+          "vid": "2505060802541628100",
+          "name": "Cold Cup With Three Ice Tray-500ML",
+          "cost": 4.02,
+          "price": 28.99,
+          "profit": 13.87,
+          "image": "https://oss-cf.cjdropshipping.com/product/2025/05/06/07/49e4a591-dcbd-4ff2-89df-5a01f436b046_trans.jpeg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:57:25.857Z"
+    },
+    {
+      "pid": "1716743394741342208",
+      "slug": "handle-top-cosmetic-bag-ins-fashion-shell-shaped-handbag-toi-2208",
+      "title": "Handle-top Cosmetic Bag Ins Fashion Shell-shaped Handbag Toiletry Bags Travel High Capacit",
+      "keyword": "toiletry bag",
+      "category": "Bags & Shoes/Women's Luggage & Bags/Fashion Backpacks",
+      "image": "https://oss-cf.cjdropshipping.com/product/2023/10/24/10/b970050d-b13b-4b29-9abb-05badbf3f876.jpg",
+      "images": [
+        "https://oss-cf.cjdropshipping.com/product/2023/10/24/10/b970050d-b13b-4b29-9abb-05badbf3f876.jpg",
+        "https://cf.cjdropshipping.com/ddde5efc-8b52-4d0f-8e80-36487c88b74b.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2023/10/24/09/86489954-7cce-4333-b38d-9094f3f8d8c7.jpg",
+        "https://cf.cjdropshipping.com/66298d09-7cf9-4d32-8a23-5aef76a86f4b.jpg",
+        "https://cf.cjdropshipping.com/16981056/1716757161234927616.jpg",
+        "https://cf.cjdropshipping.com/16981056/1716757161453031424.jpg"
+      ],
+      "description": "Overview: Unique design, stylish and beautiful. Good material, comfortable wear. A variety of colors, any choice. Product information: Material:pu Lining texture: polyester Color:cream white,mocha brown,pink,elegant black Function:Ultra-lightweight,Storable Size:20*16*8cm Packing list: Bag*1",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 7.41,
+        "postageUsd": 7.41,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "uSeyq4",
+          "vid": "1716743394770702336",
+          "name": "White",
+          "cost": 4.36,
+          "price": 25.99,
+          "profit": 12.33,
+          "image": "https://cf.cjdropshipping.com/ddde5efc-8b52-4d0f-8e80-36487c88b74b.jpg"
+        },
+        {
+          "code": "q5gQsP",
+          "vid": "1716743394770702337",
+          "name": "Brown",
+          "cost": 4.36,
+          "price": 25.99,
+          "profit": 12.33,
+          "image": "https://cf.cjdropshipping.com/eb175250-1d68-402b-aa32-34b16b531ed5.jpg"
+        },
+        {
+          "code": "rHfekn",
+          "vid": "1716743394770702338",
+          "name": "Pink",
+          "cost": 4.36,
+          "price": 25.99,
+          "profit": 12.33,
+          "image": "https://cf.cjdropshipping.com/2cace1a9-7ec7-4d98-9c02-befe3f79cedc.jpg"
+        },
+        {
+          "code": "I3ryGH",
+          "vid": "1716743394770702339",
+          "name": "Black",
+          "cost": 4.36,
+          "price": 25.99,
+          "profit": 12.33,
+          "image": "https://cf.cjdropshipping.com/66298d09-7cf9-4d32-8a23-5aef76a86f4b.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:57:44.476Z"
+    },
+    {
+      "pid": "2605190756331614700",
+      "slug": "travel-friendly-toiletry-bag-with-a-cozy-feel-4700",
+      "title": "Travel-friendly Toiletry Bag With A Cozy Feel",
+      "keyword": "toiletry bag",
+      "category": "Home, Garden & Furniture > Home Storage > Home Office Storage",
+      "image": "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/f160a84e-6b4b-46cd-88e9-21a7fd23e723.jpg",
+      "images": [
+        "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/f160a84e-6b4b-46cd-88e9-21a7fd23e723.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/f160a84e-6b4b-46cd-88e9-21a7fd23e723.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/5a4ce6cc-7f7d-4087-8161-14ed3dcfce34.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/f40d458f-5c0b-4f4a-97a2-30d6d594e323.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/a12c0207-f9ce-4a57-b99d-aa1e378c0386.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/11278e8d-a18f-4d10-9c5d-776febd6240f.jpg"
+      ],
+      "description": "Product information: Lining Material: Polyester Functions: Portable, ultralight, easy to store Popular Elements: Solid color, lettering Style: Instagram style Suitable Scenarios: Home storage Pattern: Lettering Packing list: Makeup bag *1",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 5.66,
+        "postageUsd": 5.66,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "eyE4FE",
+          "vid": "2605190756331615300",
+          "name": "Red-Cotton thread color 1",
+          "cost": 4.7,
+          "price": 22.99,
+          "profit": 10.9,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/569ec56a-cebc-48d9-ae27-b39ceb4c09d0.jpg"
+        },
+        {
+          "code": "bXKLeM",
+          "vid": "2605190756331615800",
+          "name": "Red-Cotton thread color 2",
+          "cost": 4.7,
+          "price": 22.99,
+          "profit": 10.9,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/569ec56a-cebc-48d9-ae27-b39ceb4c09d0.jpg"
+        },
+        {
+          "code": "wVDu42",
+          "vid": "2605190756331616200",
+          "name": "Red-Cotton thread color 3",
+          "cost": 4.7,
+          "price": 22.99,
+          "profit": 10.9,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/569ec56a-cebc-48d9-ae27-b39ceb4c09d0.jpg"
+        },
+        {
+          "code": "pVR-5A",
+          "vid": "2605190756331616700",
+          "name": "Red-Cotton thread color 4",
+          "cost": 4.7,
+          "price": 22.99,
+          "profit": 10.9,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/569ec56a-cebc-48d9-ae27-b39ceb4c09d0.jpg"
+        },
+        {
+          "code": "6QdhMB",
+          "vid": "2605190756331617200",
+          "name": "Red-Cotton thread color 5",
+          "cost": 4.7,
+          "price": 22.99,
+          "profit": 10.9,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/569ec56a-cebc-48d9-ae27-b39ceb4c09d0.jpg"
+        },
+        {
+          "code": "QlaaJQ",
+          "vid": "2605190756331617700",
+          "name": "Red-Cotton thread color 6",
+          "cost": 4.7,
+          "price": 22.99,
+          "profit": 10.9,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/569ec56a-cebc-48d9-ae27-b39ceb4c09d0.jpg"
+        },
+        {
+          "code": "fBqTOX",
+          "vid": "2605190756331618100",
+          "name": "Red-Cotton thread color 7",
+          "cost": 4.7,
+          "price": 22.99,
+          "profit": 10.9,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/569ec56a-cebc-48d9-ae27-b39ceb4c09d0.jpg"
+        },
+        {
+          "code": "H87yIW",
+          "vid": "2605190756331618600",
+          "name": "Red-Cotton thread color 8",
+          "cost": 4.7,
+          "price": 22.99,
+          "profit": 10.9,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/05/19/07/569ec56a-cebc-48d9-ae27-b39ceb4c09d0.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:57:49.821Z"
+    },
+    {
+      "pid": "1850461206495514624",
+      "slug": "new-folding-cosmetic-bag-large-capacity-portable-handbag-wat-4624",
+      "title": "New Folding Cosmetic Bag Large Capacity Portable Handbag Waterproof Travel Storage Washing",
+      "keyword": "toiletry bag",
+      "category": "Bags & Shoes/Women's Luggage & Bags/Shoulder Bags",
+      "image": "https://oss-cf.cjdropshipping.com/product/2024/10/29/02/e14557b2-73b5-442b-9007-84978eaa1103.jpg",
+      "images": [
+        "https://oss-cf.cjdropshipping.com/product/2024/10/29/02/e14557b2-73b5-442b-9007-84978eaa1103.jpg",
+        "https://cf.cjdropshipping.com/17301600/1851094876792557568.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2024/10/29/02/dbd0911f-4709-43c9-b3fc-496167a7db19.jpg",
+        "https://cf.cjdropshipping.com/d8ad0d50-8841-453e-96d7-a062f344b211.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2024/10/29/02/e14557b2-73b5-442b-9007-84978eaa1103.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2024/10/29/02/c2af00ef-6814-40e2-ba27-cebb2fcf48cb.jpg"
+      ],
+      "description": "Overview: Unique design, stylish and beautiful. Good material, comfortable wear. A variety of colors, any choice. Product information: Applicable scenarios: daily matching Style: Urban Simplicity Material: PU Pattern: Solid color Popular element car stitching Lining texture: synthetic leather Color: beige, brown Function: Waterproof, ultra light, can be stored Applicable gender: Female Size: Packing list: Bag*1",
+      "shipping": {
+        "logisticName": "LuWei Ordinary US",
+        "costUsd": 9.99,
+        "postageUsd": 9.99,
+        "days": "4-8"
+      },
+      "variants": [
+        {
+          "code": "Iz19Mt",
+          "vid": "1850461206671675392",
+          "name": "Beige",
+          "cost": 4.71,
+          "price": 31.99,
+          "profit": 15.07,
+          "image": "https://cf.cjdropshipping.com/6363e60c-00d8-42bc-9636-bb7e8665e4d1.jpg"
+        },
+        {
+          "code": "ugxoYE",
+          "vid": "1850461206671675393",
+          "name": "Brown",
+          "cost": 4.71,
+          "price": 31.99,
+          "profit": 15.07,
+          "image": "https://cf.cjdropshipping.com/d8ad0d50-8841-453e-96d7-a062f344b211.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:57:52.374Z"
+    },
+    {
+      "pid": "1845665393068101632",
+      "slug": "new-transparent-cosmetic-bag-women-s-handbag-travel-fashion--1632",
+      "title": "New Transparent Cosmetic Bag Women's Handbag Travel Fashion Portable Make-up Storage Bags",
+      "keyword": "toiletry bag",
+      "category": "Bags & Shoes/Women's Luggage & Bags/Totes",
+      "image": "https://cf.cjdropshipping.com/3ef23489-3952-499a-a17f-9801c51b7195.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/3ef23489-3952-499a-a17f-9801c51b7195.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2024/10/15/05/b7b4fe8c-d3da-4a78-b47d-a668221778bf.jpg",
+        "https://cf.cjdropshipping.com/c3e35e39-b75f-4478-a58b-df892d5f0ff2.jpg",
+        "https://cf.cjdropshipping.com/bef73a55-3cc5-4165-859d-544a060fcc22.jpg",
+        "https://cf.cjdropshipping.com/92dbd510-ab50-46c8-b4d9-8a4092bcda52.jpg",
+        "https://cf.cjdropshipping.com/f73a538e-8ad1-4cf0-a041-13e7c96b0a89.jpg"
+      ],
+      "description": "Product information: Material: PVC Pattern: Solid color Material texture: Nylon Color: Apricot, Pink, Pink Blue, Shell Gold, Water Green, Cloud Grey, Ivory White, Yellow, Black Size: 21*6*16cm Packing list: Bag*1",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 7.37,
+        "postageUsd": 7.37,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "DlLvqb",
+          "vid": "1845665393965682688",
+          "name": "Apricot",
+          "cost": 4.71,
+          "price": 26.99,
+          "profit": 12.96,
+          "image": "https://cf.cjdropshipping.com/3663d472-3ba7-4bdc-81f7-d0dbb28640c4.jpg"
+        },
+        {
+          "code": "x_NH3D",
+          "vid": "1845665393965682689",
+          "name": "Pink",
+          "cost": 4.71,
+          "price": 26.99,
+          "profit": 12.96,
+          "image": "https://cf.cjdropshipping.com/f73a538e-8ad1-4cf0-a041-13e7c96b0a89.jpg"
+        },
+        {
+          "code": "XKfvYJ",
+          "vid": "1845665393965682690",
+          "name": "Pink Blue",
+          "cost": 4.71,
+          "price": 26.99,
+          "profit": 12.96,
+          "image": "https://cf.cjdropshipping.com/92dbd510-ab50-46c8-b4d9-8a4092bcda52.jpg"
+        },
+        {
+          "code": "gaJsMu",
+          "vid": "1845665393965682691",
+          "name": "Shell Gold",
+          "cost": 4.71,
+          "price": 26.99,
+          "profit": 12.96,
+          "image": "https://cf.cjdropshipping.com/eb142260-9c34-44b7-aeea-676ffc1b3717.jpg"
+        },
+        {
+          "code": "nA1kRZ",
+          "vid": "1845665393965682692",
+          "name": "Water Green",
+          "cost": 4.71,
+          "price": 26.99,
+          "profit": 12.96,
+          "image": "https://cf.cjdropshipping.com/c3e35e39-b75f-4478-a58b-df892d5f0ff2.jpg"
+        },
+        {
+          "code": "fzsgw-",
+          "vid": "1845665393965682693",
+          "name": "Cloud Grey",
+          "cost": 4.71,
+          "price": 26.99,
+          "profit": 12.96,
+          "image": "https://cf.cjdropshipping.com/8dc2d3d2-681f-405a-ba77-072124cc9455.jpg"
+        },
+        {
+          "code": "0vaJ5b",
+          "vid": "1845665393965682694",
+          "name": "Ivory White",
+          "cost": 4.71,
+          "price": 26.99,
+          "profit": 12.96,
+          "image": "https://cf.cjdropshipping.com/bef73a55-3cc5-4165-859d-544a060fcc22.jpg"
+        },
+        {
+          "code": "cVK-6M",
+          "vid": "1845665393965682695",
+          "name": "Yellow",
+          "cost": 4.71,
+          "price": 26.99,
+          "profit": 12.96,
+          "image": "https://cf.cjdropshipping.com/efd75f69-044a-4173-8bb0-76dca0884fe2.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:58:00.198Z"
+    },
+    {
+      "pid": "2507300906291608000",
+      "slug": "puyangba-pattern-cosmetic-bag-large-capacity-travel-portable-8000",
+      "title": "Puyangba Pattern Cosmetic Bag Large Capacity Travel Portable",
+      "keyword": "toiletry bag",
+      "category": "Health, Beauty & Hair > Hair Weaves > Hair Styling",
+      "image": "https://oss-cf.cjdropshipping.com/product/2025/07/30/09/63f220c6-ef21-44d1-b04e-d65d8431a1cf_trans.jpeg",
+      "images": [
+        "https://oss-cf.cjdropshipping.com/product/2025/07/30/09/63f220c6-ef21-44d1-b04e-d65d8431a1cf_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2025/07/30/09/128b71e1-e7e5-40b1-8338-95312f34d810_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2025/07/30/09/63f220c6-ef21-44d1-b04e-d65d8431a1cf_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2025/07/30/09/c0af7167-d4c0-46b0-8088-71c1c8a1ed3e_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2025/07/30/09/2dfe7fbf-6336-4d3c-8078-bf2ad78e0a81_trans.jpeg",
+        "https://cf.cjdropshipping.com/quick/product/9ecb36b7-4374-42a5-8a7d-d92296633fd2.jpg"
+      ],
+      "description": "Product information: Pattern: solid color Lining texture: PU Applicable scenario: home storage Applicable Gender: Female Function: waterproof, other Popular elements: sewing line Style: Urban Simplicity Packing list: Makeup bag * 1",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 7.9,
+        "postageUsd": 7.9,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "7sRLwx",
+          "vid": "2507300906291608200",
+          "name": "Mirror Coffee",
+          "cost": 3.1,
+          "price": 23.99,
+          "profit": 11.2,
+          "image": "https://oss-cf.cjdropshipping.com/product/2025/07/30/09/2dfe7fbf-6336-4d3c-8078-bf2ad78e0a81_trans.jpeg"
+        },
+        {
+          "code": "MFuHKC",
+          "vid": "2507300906291608400",
+          "name": "space gray",
+          "cost": 3.1,
+          "price": 23.99,
+          "profit": 11.2,
+          "image": "https://oss-cf.cjdropshipping.com/product/2025/07/30/09/c0af7167-d4c0-46b0-8088-71c1c8a1ed3e_trans.jpeg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:58:02.840Z"
+    },
+    {
+      "pid": "1BA30466-381C-44A5-8A86-8A2DFDF29A4C",
+      "slug": "rfid-antimagnetic-passport-holder-leather-id-case-9a4c",
+      "title": "RFID Antimagnetic Passport Holder Leather ID Case",
+      "keyword": "passport holder",
+      "category": "Bag & Shoes / Men's Luggage & Bags / Man Wallets",
+      "image": "https://cf.cjdropshipping.com/2043/5429491758725.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/2043/5429491758725.jpg",
+        "https://cf.cjdropshipping.com/2043/909304660147.jpg",
+        "https://cf.cjdropshipping.com/2043/4734813257870.jpg",
+        "https://cf.cjdropshipping.com/2043/5429491758725.jpg",
+        "https://cf.cjdropshipping.com/2043/4851845173395.jpg",
+        "https://cf.cjdropshipping.com/2043/34938190909155.jpg"
+      ],
+      "description": "[Material]: genuine leather 【Colour: Black [Size]: 15cm long, 10cm wide, 1cm thick [Weight]: 40g [Structure]: 4 card slots, 1 passport slot, 1 hidden compartment, [Features]: Stylish and simple, soft and comfortable leather, RFID information anti-theft passport bag [Physical comments]: The bag is generous and unique, the size is moderate, the personality is not publicity, simple but not ordinary, natural and beautiful color combination, combined with the easy and practical form, to create a unique and casual style close to nature. [Maintenance method]: wipe with water or a small amount of detergent, do not dry clean, expose to the sun, iron or bleach.",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 5.38,
+        "postageUsd": 5.38,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "W8EoCC",
+          "vid": "268BE4FF-629A-43D0-BA85-A4973954B8A3",
+          "name": "Black",
+          "cost": 3.35,
+          "price": 18.99,
+          "profit": 8.74,
+          "image": "https://cf.cjdropshipping.com/2043/909304660147.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:58:25.644Z"
+    },
+    {
+      "pid": "1382559743557636096",
+      "slug": "handwriting-second-generation-pen-shaped-flying-squirrel-mou-6096",
+      "title": "Handwriting Second-generation Pen-shaped Flying Squirrel Mouse Pen Wireless Gaming Optical",
+      "keyword": "wireless mouse",
+      "category": "Computer & Office > Networking > Wireless Routers",
+      "image": "https://cf.cjdropshipping.com/1618462766541.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/1618462766541.jpg",
+        "https://cf.cjdropshipping.com/1618462766543.jpg",
+        "https://cf.cjdropshipping.com/1618462728137.jpg",
+        "https://cf.cjdropshipping.com/1618462728133.jpg",
+        "https://cf.cjdropshipping.com/1618462728135.jpg",
+        "https://cf.cjdropshipping.com/1618462728081.jpg"
+      ],
+      "description": "Product Type: Optical Mouse Material: ABS Color: red, blue, gray Mouse size: pen shape Connection with computer: wireless Optical resolution: 1600 (dpi) Number of keys: 4 (keys) Interface: USB Wireless transmission frequency: 2.4GHz Product size: 14*2*1.5CM Packing List : mouse*1",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 4.96,
+        "postageUsd": 4.96,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "U_sUKy",
+          "vid": "1382559745055002624",
+          "name": "Red",
+          "cost": 6.62,
+          "price": 24.99,
+          "profit": 11.57,
+          "image": "https://cf.cjdropshipping.com/1618462766542.jpg"
+        },
+        {
+          "code": "wRdHk4",
+          "vid": "1382559745096945664",
+          "name": "Blue",
+          "cost": 6.62,
+          "price": 24.99,
+          "profit": 11.57,
+          "image": "https://cf.cjdropshipping.com/1618462766541.jpg"
+        },
+        {
+          "code": "nRrt4a",
+          "vid": "1382559745109528576",
+          "name": "Gray",
+          "cost": 6.62,
+          "price": 24.99,
+          "profit": 11.57,
+          "image": "https://cf.cjdropshipping.com/1618462766543.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:58:42.043Z"
+    },
+    {
+      "pid": "0C5FFC3C-886A-445E-836C-403563643F1B",
+      "slug": "mx3-mx3-l-backlit-air-mouse-t3-smart-voice-remote-control-2--3f1b",
+      "title": "MX3 MX3-L Backlit Air Mouse T3 Smart Voice Remote Control 2.4G RF Wireless Keyboard For X9",
+      "keyword": "wireless mouse",
+      "category": "Consumer Electronics / Smart Electronics / Smart Remote Controls",
+      "image": "https://cf.cjdropshipping.com/15961248/1975100592208.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/15961248/1975100592208.jpg",
+        "https://cf.cjdropshipping.com/20200731/828478782642.jpg",
+        "https://cf.cjdropshipping.com/20200731/2441760994428.png",
+        "https://cf.cjdropshipping.com/20200731/55518271579.jpg",
+        "https://cf.cjdropshipping.com/20200731/2544055576386.jpg",
+        "https://cf.cjdropshipping.com/20200731/810438037243.jpg"
+      ],
+      "description": "Product information Systerm Support 1. Android OS 2. Mac OS 3. Linux 4. Windows IR learning function There are 5 buttons which could be programmed to your TV remote keys: 1. Power button -Locate the top left corner 2. 4colors buttons-Locate the bottom Note: Please check if your TV remote supports the NEC protocol for learning. IR learning operation as the following steps 1. Pointing IR emitters of the TV remote and the air mouse to each other , 2. Press and hold the TV key on the remote 4-5s until the LED flash slowly, 3. When you see the LED flashing slowly ,press the key on your TV remote to learn, 4. When the remote receiver the IR signal,the LED will be solid. 5. The 5 keys could learn following the step 1-4, 6. Press the TV button to finish the learning process. Specification 1) Transmission and control: 2.4 G RF wireless radio-frequency technique; 2) Sensor: 3-Gyro + 3-Gsensor; 3) The key number:81 keys; 4) Control distance: >5m; 5) Battery Type: AAA*2(not included) 6) Working Power: Less than 10mA in the work condition; 7) Standby Power: Microampere, almost no power, in line with the European \"Energy star\" environmental standard; 8) Material: Plastic and silicone; 9) Size: 172*52*19mm; 10) Weight: About 100g. Package including 1 * MX3 air mouse 1 * USB Wireless Receiver 1 * User Manual",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 7.61,
+        "postageUsd": 7.61,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "aa-XbN",
+          "vid": "44E339D5-2DE2-4687-9D02-C7054C4A5144",
+          "name": "Backlit",
+          "cost": 4.09,
+          "price": 25.99,
+          "profit": 12.4,
+          "image": "https://cf.cjdropshipping.com/20200731/1478508560334.png"
+        },
+        {
+          "code": "Pk-ADf",
+          "vid": "65509B5C-7577-4569-A1B0-55E1833A5322",
+          "name": "Voice",
+          "cost": 5.25,
+          "price": 27.99,
+          "profit": 13.13,
+          "image": "https://cf.cjdropshipping.com/20200731/1419426473250.png"
+        },
+        {
+          "code": "XEV86I",
+          "vid": "6D3F4525-C1A7-4693-AE5A-A6D44B0F17AD",
+          "name": "Voice and Backlit",
+          "cost": 6.3,
+          "price": 29.99,
+          "profit": 13.97,
+          "image": "https://cf.cjdropshipping.com/20200731/2441760994428.png"
+        },
+        {
+          "code": "lTSS7b",
+          "vid": "86D9E5F3-BD69-4671-8B2B-BB38C67E6C37",
+          "name": "Standard",
+          "cost": 3.79,
+          "price": 24.99,
+          "profit": 11.75,
+          "image": "https://cf.cjdropshipping.com/20200731/712552996224.png"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:58:47.210Z"
+    },
+    {
+      "pid": "527B67AC-835B-4E1E-9169-88A19A8CCAAE",
+      "slug": "g20-flying-mouse-2-4g-wireless-voice-remote-control-caae",
+      "title": "G20 flying mouse 2.4G wireless voice remote control",
+      "keyword": "wireless mouse",
+      "category": "Consumer Electronics / Smart Electronics / Smart Remote Controls",
+      "image": "https://cf.cjdropshipping.com/20190827/908723672961.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/20190827/908723672961.jpg",
+        "https://cf.cjdropshipping.com/20190827/908723672961.jpg",
+        "https://cf.cjdropshipping.com/20190827/21165966482.jpg",
+        "https://cf.cjdropshipping.com/20190827/4296901985083.jpg",
+        "https://cf.cjdropshipping.com/20190827/10366801123978.jpg"
+      ],
+      "description": "Product Information: \"FlyMouse\" As the name implies: a mouse that can \"fly\" in the air. Also known as the air mouse, the empty mouse, the flying mouse (Air mouse) Because the flying squirrel has a built-in \"gyro\", it can sense the \"direction\" and \"change in speed\". By simply waving the mouse in the air, you can precisely control the cursor movement of computers, Android players and other electronic products without the need for a traditional keyboard. And the mouse, greatly liberated the hands, increased the fun of use! With it, you can also control computer equipment, play somatosensory games, surf the Internet, chat with friends while sitting on the sofa. Product specifications Transmission method: 2.4G wireless Sensor: 6-axis gyroscope Number of buttons: 18 Transmission distance: 10M Type of battery : AAA*2 Product material: ABS plastic + silicone button Product size: 160*45*20MM how to use: Plug in the USB receiver on the USB port of the device being operated, For the first time, wait 20-60 seconds until the USB receiver driver is installed successfully. When you mouse over, the cursor moves across the screen, meaning the pairing is successful. If the pairing is not successful, first press and hold the “0K” button. Then press the \"Back\" button and the red indicator light starts to flash. When the red indicator stops flashing, the pairing is successful.",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 5.49,
+        "postageUsd": 5.49,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "n9r2RA",
+          "vid": "67E46AA5-8638-4E3C-AECC-8893CA3C245D",
+          "name": "Voice + body gyro",
+          "cost": 4.89,
+          "price": 22.99,
+          "profit": 10.88,
+          "image": "https://cf.cjdropshipping.com/20190827/908723672961.jpg"
+        },
+        {
+          "code": "3nfWG6",
+          "vid": "8ED7A9C0-88F0-4D07-9C74-CCFB6289452E",
+          "name": "Voice",
+          "cost": 3.08,
+          "price": 18.99,
+          "profit": 8.9,
+          "image": "https://cf.cjdropshipping.com/20190827/908723672961.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:58:49.954Z"
+    },
+    {
+      "pid": "1474316891509100544",
+      "slug": "s1-mini-wireless-bygoad-with-mouse-typadnd-0544",
+      "title": "S1 Mini Wireless Bygoad With Mouse Typadnd",
+      "keyword": "wireless mouse",
+      "category": "Consumer Electronics > Video Games > Handheld Game Players",
+      "image": "https://cf.cjdropshipping.com/3666404d-9f60-4e41-9409-81c8c7960487.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/3666404d-9f60-4e41-9409-81c8c7960487.jpg",
+        "https://cf.cjdropshipping.com/0b6f39d0-98eb-4a9b-85de-cef0c769b2cb.jpg",
+        "https://cf.cjdropshipping.com/3666404d-9f60-4e41-9409-81c8c7960487.jpg",
+        "https://cf.cjdropshipping.com/725ab4b0-eb4a-4712-bda2-bc081e0f4bb3.jpg",
+        "https://cf.cjdropshipping.com/ddbf538e-d49f-4286-978d-c5d3ae97046c.jpg",
+        "https://cf.cjdropshipping.com/9fad714e-8646-4858-a72c-e8a868ae840b.jpg"
+      ],
+      "description": "Product information: Model: S1 Interface: USB Connection with computer: wireless Packing list:",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 7.9,
+        "postageUsd": 7.9,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "ZI9rA0",
+          "vid": "1474316891668484096",
+          "name": "S1",
+          "cost": 13.63,
+          "price": 46.99,
+          "profit": 22.43,
+          "image": "https://cf.cjdropshipping.com/3666404d-9f60-4e41-9409-81c8c7960487.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:58:53.694Z"
+    },
+    {
+      "pid": "D1761887-8B28-49A1-9A66-2A7554A4EA03",
+      "slug": "mx3-2-4g-wireless-air-mouse-ea03",
+      "title": "MX3 2.4G Wireless Air Mouse",
+      "keyword": "wireless mouse",
+      "category": "Consumer Electronics / Smart Electronics / Smart Remote Controls",
+      "image": "https://cf.cjdropshipping.com/15797952/339649451200.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/15797952/339649451200.jpg",
+        "https://cf.cjdropshipping.com/20200302/24072890593363.jpg",
+        "https://cf.cjdropshipping.com/20200302/1268866039355.jpg",
+        "https://cf.cjdropshipping.com/20200302/53218026318.jpg",
+        "https://cf.cjdropshipping.com/15797952/339649451200.jpg",
+        "https://cf.cjdropshipping.com/20200302/1979753684142.jpg"
+      ],
+      "description": "Function introduction 1. 2.4G aerial stereo mouse 2.2.4G wireless Russian keyboard 3. Six-axis inertial sensing technology supports somatosensory games 4. Infrared remote control + infrared learning 5. Standard keyboard 6. Cursor one-key lock 7. Free switching between infrared and 2.4G 8. Support Android, Windows, Mac OS, Lilux and other operating systems 9. Control distance is more than 10M Features 1. Built-in 6-axis inertial sensor, 360 ° free space motion recognition and sensing, precise and flexible control; 2. 2.4G wireless radio frequency technology, high bandwidth and high stability; 3. 1: 1 somatosensory manipulation and motion recognition, extraordinary user experience; 4. 2.4G wireless keyboard input function; 5. Infrared remote control and full keyboard learning function; 6. Search input, more convenient operation; 7. Accurately sense gestures, and adapt to support a variety of fast application function control and somatosensory games; support all 2D mouse control, and support mouse gesture-based shortcut control (requires APK application support) Packaging specifications: -1 x mx3 standard flying squirrel -1 USB wireless receiver -1 x user manual",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 9.12,
+        "postageUsd": 9.12,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "EYsBi3",
+          "vid": "6B1E514E-6D28-41F7-94F0-CCECC1C153F5",
+          "name": "MX3 2.4G",
+          "cost": 4.31,
+          "price": 28.99,
+          "profit": 13.5,
+          "image": "https://cf.cjdropshipping.com/20200206/1272433965658.JPG"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:58:56.312Z"
+    },
+    {
+      "pid": "2411180959391613400",
+      "slug": "keyboard-palm-rest-wooden-wrist-rest-mouse-rest-wrist-pad-3400",
+      "title": "Keyboard Palm Rest Wooden Wrist Rest Mouse Rest Wrist Pad",
+      "keyword": "wrist rest",
+      "category": "Consumer Electronics > Video Games > Joysticks",
+      "image": "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/79ada03e-2c27-43e7-a61c-be7bb6b46dfa_trans.jpeg",
+      "images": [
+        "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/79ada03e-2c27-43e7-a61c-be7bb6b46dfa_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/79471ba1-af29-4669-8153-d73fa2edb79d_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/6211b3ac-563d-4619-83b8-d4cb2add9197_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/bffa8f9c-6a36-445f-907e-4a6e53983bd3_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/1eef582a-11b9-4db8-8141-557884dfd3cc_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/7d6a80d2-8b6b-41b0-9768-2afb81b76c1a_trans.jpeg"
+      ],
+      "description": "Product information: Color: beech-armrest mouse tray, black walnut-armrest mouse tray, black walnut-straight edge-300mm-60 key, black walnut-round edge-300mm-60 key, black walnut-straight edge-360mm-87 key, black walnut-round edge-360mm-87 key, black walnut-straight edge-440mm-104 key, black walnut-round edge-440mm-104 key, black walnut-straight edge-388mm-98 key, black walnut-round edge-388mm-98 key, black walnut-straight edge-170mm-single Palm tray, black walnut-round edge-170mm-single Palm tray Material: Black Walnut Size: 440*80*19 Function: wrist strap Packing List: Palm tray, maintenance oil, sandpaper Style: solid color Style: Wristband Process: surface treatment Packing list: Palm tray×1PCS, maintenance oil×1PCS , sandpaper×1PCS",
+      "shipping": {
+        "logisticName": "CJPacket Sensitive Pro",
+        "costUsd": 7.3,
+        "postageUsd": 7.3,
+        "days": "5-11"
+      },
+      "variants": [
+        {
+          "code": "qbyhex",
+          "vid": "2411180959391613600",
+          "name": "Beech Arm Rest Mouse Pallet",
+          "cost": 3.18,
+          "price": 22.99,
+          "profit": 10.78,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/414e5941-7032-408f-ba02-346e84858e38_trans.jpeg"
+        },
+        {
+          "code": "HnWM9H",
+          "vid": "2411180959391613800",
+          "name": "Black Walnut Round Edge 104",
+          "cost": 6.97,
+          "price": 30.99,
+          "profit": 14.56,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/8fcb52db-d2eb-4532-abd9-9b36cadb90e0_trans.jpeg"
+        },
+        {
+          "code": "17Sjm7",
+          "vid": "2411180959391613900",
+          "name": "Black Walnut Round Edge 60",
+          "cost": 5.32,
+          "price": 27.99,
+          "profit": 13.37,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/bffa8f9c-6a36-445f-907e-4a6e53983bd3_trans.jpeg"
+        },
+        {
+          "code": "Qu7xbk",
+          "vid": "2411180959391614100",
+          "name": "Black Walnut Round Edge 98",
+          "cost": 6.8,
+          "price": 30.99,
+          "profit": 14.73,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/ff8f306b-7633-431a-bfa4-c42c20e330d7_trans.jpeg"
+        },
+        {
+          "code": "6LlYmq",
+          "vid": "2411180959391614200",
+          "name": "Black straight wood palm rest",
+          "cost": 3.02,
+          "price": 22.99,
+          "profit": 10.94,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/1eef582a-11b9-4db8-8141-557884dfd3cc_trans.jpeg"
+        },
+        {
+          "code": "5gLkFE",
+          "vid": "2411180959391614400",
+          "name": "Black Walnut Straight Edge 104",
+          "cost": 6.63,
+          "price": 29.99,
+          "profit": 13.95,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/f908e7f9-c06e-423c-9e5c-e38dde58ad2f_trans.jpeg"
+        },
+        {
+          "code": "0PMm7-",
+          "vid": "2411180959391614600",
+          "name": "Black Walnut Straight Edge 60",
+          "cost": 5.03,
+          "price": 26.99,
+          "profit": 12.71,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/84f9847a-50e0-40e0-a370-bc45212971a5_trans.jpeg"
+        },
+        {
+          "code": "010xyw",
+          "vid": "2411180959391614700",
+          "name": "Black Walnut Straight Edge 87",
+          "cost": 5.64,
+          "price": 27.99,
+          "profit": 13.05,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/11/18/09/d350138b-3c60-49cb-8a75-3bb22d39dfad_trans.jpeg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:59:14.328Z"
+    },
+    {
+      "pid": "1355493082740690944",
+      "slug": "mechanical-keyboard-wooden-hand-rest-wrist-support-wrist-pad-0944",
+      "title": "Mechanical Keyboard Wooden Hand Rest Wrist Support Wrist Pad",
+      "keyword": "wrist rest",
+      "category": "Home & Garden， Furniture > Home Storage > Home Office Storage",
+      "image": "https://cf.cjdropshipping.com/1612009447110.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/1612009447110.jpg",
+        "https://cf.cjdropshipping.com/1612009447113.jpg",
+        "https://cf.cjdropshipping.com/1612009447125.jpg",
+        "https://cf.cjdropshipping.com/1612009447110.jpg",
+        "https://cf.cjdropshipping.com/1612009447128.jpg",
+        "https://cf.cjdropshipping.com/1612009447120.jpg"
+      ],
+      "description": "Overview： Mechanical keyboard wooden hand rest wrist support wrist pad support hand mouse wrist rest 87 solid wood palm rest ikbc wooden support wooden support Specification： Material: Other /other Color classification: Walnut-one hand-17cm walnut-small-60 key-30cm walnut-medium-87 key-36cm walnut-medium-87 key upgrade walnut-large-104 key 44cm walnut Wood-Large-104 key upgrade wenge wood-small-60 key-30cm wenge wood-medium-87 key-36cm wenge wood-large-104 key-44cm wenge wood-large-104 key-upgrade Green Sandalwood-Large-104Key-44cm Ebony-Small-60Key-30cm Black Sandalwood-Medium-87Key-36cm Black Sandalwood-Large-104Key-44cm Type: Wrist rest",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 9.03,
+        "postageUsd": 9.03,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "tHeUhq",
+          "vid": "1355493082757468160",
+          "name": "Brown-S",
+          "cost": 7.19,
+          "price": 34.99,
+          "profit": 16.39,
+          "image": "https://cf.cjdropshipping.com/1612009447110.jpg"
+        },
+        {
+          "code": "bXSb-Q",
+          "vid": "1355493082757468161",
+          "name": "Brown-M",
+          "cost": 9.72,
+          "price": 40.99,
+          "profit": 19.54,
+          "image": "https://cf.cjdropshipping.com/1612009447113.jpg"
+        },
+        {
+          "code": "DF4iCH",
+          "vid": "1355493082757468162",
+          "name": "Brown-L",
+          "cost": 10.26,
+          "price": 41.99,
+          "profit": 19.94,
+          "image": "https://cf.cjdropshipping.com/1612009447120.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:59:17.173Z"
+    },
+    {
+      "pid": "CD6A14B6-2DC9-400F-9BD0-B6AFF13B31A0",
+      "slug": "keyboard-wrist-rest-and-mouse-wrist-rest-31a0",
+      "title": "Keyboard wrist rest and mouse wrist rest",
+      "keyword": "wrist rest",
+      "category": "Home & Garden, Furniture / Home Storage / Home Office Storage",
+      "image": "https://cf.cjdropshipping.com/15974208/1117459276053.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/15974208/1117459276053.jpg",
+        "https://cf.cjdropshipping.com/15974208/1117459276053.jpg",
+        "https://cf.cjdropshipping.com/20200815/2688625007268.jpg",
+        "https://cf.cjdropshipping.com/20200815/1601836709536.jpg",
+        "https://cf.cjdropshipping.com/20200815/48060205386793.jpg",
+        "https://cf.cjdropshipping.com/20200815/16285943519743.jpg"
+      ],
+      "description": "Keyboard wrist rest and mouse wrist rest, memory foam gaming wrist pad for office, computer and Mac typing-Erg It rebounds slowly, providing comfortable support for the wrist or palm, effectively relieving the pressure and fatigue of the joints; the surface of the nylon fabric is smooth, skin-friendly, and has excellent wear resistance, antibacterial properties and elasticity. High-quality materials ensure long-term use Ergonomic wrist pad with massageable air holes-can provide a larger connection area between the hand and the pad to withstand greater pressure from the wrist; its edge is curved into a shape that perfectly fits the shape of the wrist, making your hand Maintain a natural posture; the massage hole design is dedicated to dispersing pressure and improving breathability, which other products lack The mini wrist pad is cute and portable, light weight, suitable for traveling men, women or children When we think with our hands on a bare table, we feel uncomfortable, but a thick and soft wrist pad can avoid this pain. It can also be used as a small pillow in your hand, allowing you to take a nap on the desk in the office. The non-slip rubber base provides strong grip and prevents slippage or accidental movement. Computer accessories useful in daily life Ergonomic design: perfectly fits the shape of the wrist, providing a comfortable experience for adults or teenagers Compact size: does not take up much space on the desktop, suitable for most keyboards and mice Novel ma",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 8.43,
+        "postageUsd": 8.43,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "XowSzC",
+          "vid": "5F0A02A8-F767-468F-B368-87AFEF86232D",
+          "name": "Black",
+          "cost": 22.81,
+          "price": 66.99,
+          "profit": 31.64,
+          "image": "https://cf.cjdropshipping.com/15974208/1117459276053.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:59:19.748Z"
+    },
+    {
+      "pid": "1442766083680505856",
+      "slug": "leather-soft-and-comfortable-keyboard-to-protect-the-wrist-r-5856",
+      "title": "Leather Soft And Comfortable Keyboard To Protect The Wrist Rest Pad",
+      "keyword": "wrist rest",
+      "category": "Home, Garden & Furniture > Home Storage > Home Office Storage",
+      "image": "https://cf.cjdropshipping.com/9088da60-cc46-42b4-8b75-34ea2ce198e9.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/9088da60-cc46-42b4-8b75-34ea2ce198e9.jpg",
+        "https://cf.cjdropshipping.com/467d5cb7-68a8-42b3-9f20-188e074fadeb.jpg",
+        "https://cf.cjdropshipping.com/6cf82346-4a81-46db-a379-e5a20b9fbb26.jpg",
+        "https://cf.cjdropshipping.com/69c112c7-c148-4284-9fd8-cf0869392911.jpg",
+        "https://cf.cjdropshipping.com/dd786e21-4e10-407a-b34e-ae08fda17c69.jpg",
+        "https://cf.cjdropshipping.com/9088da60-cc46-42b4-8b75-34ea2ce198e9.jpg"
+      ],
+      "description": "Product information Applicable models: desktop Type: Gaming keyboard Interface: USB Connection with computer: wired Waterproof function: support waterproof Product size: 42.8*6.8*1.6cm Colour: Black Material: memory foam + PU bottom Fabric: PU leather Package: Artificial leather tray *1pc",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 8.25,
+        "postageUsd": 8.25,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "hp-OPq",
+          "vid": "1442766083743420416",
+          "name": "Black",
+          "cost": 3.93,
+          "price": 26.99,
+          "profit": 12.86,
+          "image": "https://cf.cjdropshipping.com/6cf82346-4a81-46db-a379-e5a20b9fbb26.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:59:22.333Z"
+    },
+    {
+      "pid": "1556210694658469888",
+      "slug": "creative-keyboard-hand-rest-mouse-pad-wrist-cartoon-silicone-9888",
+      "title": "Creative Keyboard Hand Rest Mouse Pad Wrist Cartoon Silicone",
+      "keyword": "wrist rest",
+      "category": "Home, Garden & Furniture > Home Storage > Home Office Storage",
+      "image": "https://cf.cjdropshipping.com/02d7a4bd-06b9-4ac7-80ac-a50be09e1d81.png",
+      "images": [
+        "https://cf.cjdropshipping.com/02d7a4bd-06b9-4ac7-80ac-a50be09e1d81.png",
+        "https://cf.cjdropshipping.com/aab5b38d-113d-4326-bbb5-6b5edfdbe62e.jpg",
+        "https://cf.cjdropshipping.com/afcca249-a491-4c02-8112-3c67d943b368.png",
+        "https://cf.cjdropshipping.com/02d7a4bd-06b9-4ac7-80ac-a50be09e1d81.png",
+        "https://cf.cjdropshipping.com/1c10de37-a5ca-44cc-99fd-c28df9f2571c.png",
+        "https://cf.cjdropshipping.com/263aeb4b-1ba8-402a-b81e-4fb5c8663749.png"
+      ],
+      "description": "Product information: Material: memory foam Color classification: Picture color Strong adhesion, not easy to deform during use Not only comfortable, skin-friendly but also delicate and silky Packing list： Mouse Pad*1/*2",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 5.88,
+        "postageUsd": 5.88,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "KIJ6_q",
+          "vid": "1556210694746550272",
+          "name": "Onehand",
+          "cost": 4.82,
+          "price": 23.99,
+          "profit": 11.5,
+          "image": "https://cf.cjdropshipping.com/aafbb27a-216e-414b-9560-aeb74c8abeff.png"
+        },
+        {
+          "code": "DBP5uJ",
+          "vid": "1556210694750744576",
+          "name": "Cat paw mouse pad",
+          "cost": 9.05,
+          "price": 32.99,
+          "profit": 15.79,
+          "image": "https://cf.cjdropshipping.com/263aeb4b-1ba8-402a-b81e-4fb5c8663749.png"
+        },
+        {
+          "code": "_d69dh",
+          "vid": "1556210694750744577",
+          "name": "Keyboard rest",
+          "cost": 8.06,
+          "price": 29.99,
+          "profit": 13.94,
+          "image": "https://cf.cjdropshipping.com/1c10de37-a5ca-44cc-99fd-c28df9f2571c.png"
+        },
+        {
+          "code": "idAdBa",
+          "vid": "1556210694750744578",
+          "name": "One hand keyboard rest",
+          "cost": 12.35,
+          "price": 39.99,
+          "profit": 19.11,
+          "image": "https://cf.cjdropshipping.com/afcca249-a491-4c02-8112-3c67d943b368.png"
+        },
+        {
+          "code": "azmyYi",
+          "vid": "1556210694754938880",
+          "name": "Keyboard rest mousepad wris",
+          "cost": 14.66,
+          "price": 43.99,
+          "profit": 20.58,
+          "image": "https://cf.cjdropshipping.com/02d7a4bd-06b9-4ac7-80ac-a50be09e1d81.png"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:59:24.979Z"
+    },
+    {
+      "pid": "60589CE2-72EE-4094-862C-0E76058726B3",
+      "slug": "rotatable-usb-cooling-fan-pad-2-fans-cooler-notebook-cooler--26b3",
+      "title": "Rotatable USB Cooling Fan Pad 2 Fans Cooler Notebook Cooler Computer USB Fan Stand For 8-1",
+      "keyword": "laptop cooling pad",
+      "category": "Consumer Electronics / Smart Electronics / Smart Home Appliances",
+      "image": "https://cf.cjdropshipping.com/20180914/2251790444984.png",
+      "images": [
+        "https://cf.cjdropshipping.com/20180914/2251790444984.png",
+        "https://cf.cjdropshipping.com/20180914/1916041222461.png",
+        "https://cf.cjdropshipping.com/20180914/1344531425684.png",
+        "https://cf.cjdropshipping.com/20180914/5490412550983.png",
+        "https://cf.cjdropshipping.com/20180914/2251790444984.png",
+        "https://cf.cjdropshipping.com/20180914/3002766413053.png"
+      ],
+      "description": "size：*Basic parameters of the product Size (length × width × height): Folding 17 × 6.5 × 2.2CM Open 27 × 18 × 2.2CM *The volume is very small, as long as you put it in a corner of the computer bag, you can carry it on a business trip. It can be folded without occupying space, and the style can be adjusted freely. * Stylish and lightweight design, stable operation, two 6cm fans, large air volume, can effectively help laptops \"heat and heat\" * This cooling pad is made of alloy material with high wear resistance and heat dissipation. It is not only beautiful, but also popular among consumers. * Two super cooling fans can effectively prevent your computer and CPU from overheating, making the computer performance more stable and easy to use. No special power adapter is needed. It can be directly powered by USB port, plug and play, and share USB port. * Four feet have anti-slip parts, so your love machine will not slip! * In order to protect the safety of the notebook, this cooling pad provides a rubber gasket with a high friction coefficient around it to ensure that the notebook will not be damaged by sliding. *Applicable to all kinds of laptops",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 6.78,
+        "postageUsd": 6.78,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "solk1n",
+          "vid": "A385B61D-F8C2-41B6-B9BB-7A4F7BCB7E8A",
+          "name": "27 × 18 × 2.2CM",
+          "cost": 3.43,
+          "price": 22.99,
+          "profit": 11.05,
+          "image": "https://cf.cjdropshipping.com/20180914/1344531425684.png"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:59:56.491Z"
+    },
+    {
+      "pid": "06F473BE-AEC1-4E7E-8A6D-D9A595956141",
+      "slug": "portable-adjustable-folding-cooling-pad-for-laptop-6141",
+      "title": "Portable Adjustable Folding Cooling Pad For Laptop",
+      "keyword": "laptop cooling pad",
+      "category": "Home & Garden, Furniture / Home Storage / Home Office Storage",
+      "image": "https://cf.cjdropshipping.com/2055/2569656125826.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/2055/2569656125826.jpg",
+        "https://cf.cjdropshipping.com/2055/2569656125826.jpg"
+      ],
+      "description": "Product information Color: Silver，grey Style: portable Material: aluminum alloy Weight: about 80 kg Gear position: 6 gears Product weight: 348g Size: Length 28cm Width 5.3cm Height 2cm",
+      "shipping": {
+        "logisticName": "LuWei Ordinary US",
+        "costUsd": 9.95,
+        "postageUsd": 9.95,
+        "days": "4-8"
+      },
+      "variants": [
+        {
+          "code": "3nMSMY",
+          "vid": "0E427308-328C-46BE-8A50-61738C4878F7",
+          "name": "Silver",
+          "cost": 7.69,
+          "price": 37.99,
+          "profit": 17.81,
+          "image": "https://cf.cjdropshipping.com/2055/1234650190138.jpg"
+        },
+        {
+          "code": "ruh6LE",
+          "vid": "74A9BD76-29AE-450A-A19C-FE5E76C4E0A2",
+          "name": "Grey",
+          "cost": 7.69,
+          "price": 37.99,
+          "profit": 17.81,
+          "image": "https://cf.cjdropshipping.com/2055/1697930522346.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:00:01.823Z"
+    },
+    {
+      "pid": "2607030836261613200",
+      "slug": "12cm-cooling-fan-laptop-cooler-3200",
+      "title": "12cm Cooling Fan Laptop Cooler",
+      "keyword": "laptop cooling pad",
+      "category": "Home, Garden & Furniture > Home Storage > Home Office Storage",
+      "image": "https://oss-cf.cjdropshipping.com/product/2026/07/03/09/a4c3955b-05ee-4813-a9bd-09923f2b95ae.jpg",
+      "images": [
+        "https://oss-cf.cjdropshipping.com/product/2026/07/03/09/a4c3955b-05ee-4813-a9bd-09923f2b95ae.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2026/07/03/08/f4e387bf-fbe1-4937-acfd-ddf3eae7f1e1_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2026/07/03/08/c02861c1-0823-498e-90cc-da4eb1c5d66e_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2026/07/03/08/0130a59c-7a4f-4bc7-a5b4-8996e01d7923_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2026/07/03/08/772d0dae-0a3a-4a41-87d9-facdedca0fdc_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2026/07/03/09/a4c3955b-05ee-4813-a9bd-09923f2b95ae.jpg"
+      ],
+      "description": "Product information: Type: Cooling Fan Color: Black, Dual-Fan USB + Three-Speed Control Cable Size: 12 cm Material: ABS Packing list: 1*Cooling Fan",
+      "shipping": {
+        "logisticName": "LuWei Ordinary US",
+        "costUsd": 11.01,
+        "postageUsd": 11.01,
+        "days": "4-8"
+      },
+      "variants": [
+        {
+          "code": "r2gxo-",
+          "vid": "2607030836261613800",
+          "name": "Black dual fan-Three speed control line",
+          "cost": 3.74,
+          "price": 31.99,
+          "profit": 15.02,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/07/03/08/0130a59c-7a4f-4bc7-a5b4-8996e01d7923_trans.jpeg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:00:35.629Z"
+    },
+    {
+      "pid": "2110603828060663809",
+      "slug": "bamboo-computer-monitor-riser-desktop-office-desk-display-st-3809",
+      "title": "Bamboo Computer Monitor Riser Desktop Office Desk Display Stand Workstation Shelf Wholesal",
+      "keyword": "monitor stand",
+      "category": "Home, Garden & Furniture / Home Storage / Furniture",
+      "image": "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/d9891ad6-6138-4f48-b916-b53ef4c2c8d8.jpg",
+      "images": [
+        "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/d9891ad6-6138-4f48-b916-b53ef4c2c8d8.jpg",
+        "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/f70435a0-f24c-4358-90df-a814a907bc36.jpg",
+        "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/57bc922c-db93-4bb7-8716-f9a3d4928a70.jpg",
+        "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/b33e6800-cd40-48aa-a393-1bf462421fac.jpg",
+        "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/d40b05a9-cc1f-4647-9b2b-bc830c2eaf2b.jpg",
+        "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/5fa783f9-930f-4287-bf36-0195f8af2491.jpg"
+      ],
+      "description": "",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 5.84,
+        "postageUsd": 5.84,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "Yidbb0",
+          "vid": "2110603828148744194",
+          "name": "Walnut color40long",
+          "cost": 3.45,
+          "price": 20.99,
+          "profit": 10.08,
+          "image": "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/110be986-a156-4ab5-ad2c-360e3ebb09f1.jpg"
+        },
+        {
+          "code": "Q4se0j",
+          "vid": "2110603828148744195",
+          "name": "Walnut color60long",
+          "cost": 5.75,
+          "price": 25.99,
+          "profit": 12.51,
+          "image": "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/f1b165c0-7e0d-4fd2-8393-4790836020ac.jpg"
+        },
+        {
+          "code": "cFpVbE",
+          "vid": "2110603828148744196",
+          "name": "Walnut color80long",
+          "cost": 8.05,
+          "price": 29.99,
+          "profit": 13.99,
+          "image": "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/e9020195-7e2a-4cc2-808a-55fdbcb40e23.jpg"
+        },
+        {
+          "code": "Qn22Kn",
+          "vid": "2110603828148744197",
+          "name": "Walnut color100long",
+          "cost": 10.35,
+          "price": 34.99,
+          "profit": 16.42,
+          "image": "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/57bc922c-db93-4bb7-8716-f9a3d4928a70.jpg"
+        },
+        {
+          "code": "rOCJNQ",
+          "vid": "2110603828148744198",
+          "name": "Primary color80long",
+          "cost": 8.05,
+          "price": 29.99,
+          "profit": 13.99,
+          "image": "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/f70435a0-f24c-4358-90df-a814a907bc36.jpg"
+        },
+        {
+          "code": "8Mu_Zt",
+          "vid": "2110603828148744199",
+          "name": "Primary color100long",
+          "cost": 10.35,
+          "price": 34.99,
+          "profit": 16.42,
+          "image": "https://cj-product-center.oss-accelerate.aliyuncs.com/supplier/1688/d40b05a9-cc1f-4647-9b2b-bc830c2eaf2b.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:01:13.561Z"
+    },
+    {
+      "pid": "1422165215474225152",
+      "slug": "portable-laptop-holder-stand-base-aluminum-alloy-computer-no-5152",
+      "title": "Portable Laptop Holder Stand Base Aluminum Alloy Computer Notebook PC Riser Computer Lapto",
+      "keyword": "monitor stand",
+      "category": "Home & Garden， Furniture > Home Storage > Home Office Storage",
+      "image": "https://cf.cjdropshipping.com/05ad7efb-db30-4e38-8fc8-364979652029.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/05ad7efb-db30-4e38-8fc8-364979652029.jpg",
+        "https://cf.cjdropshipping.com/665d8912-571f-46f2-93b2-a2eb05c31a7c.jpg",
+        "https://cf.cjdropshipping.com/c0f2faa1-b67b-471d-98c7-4fc3463f1437.jpg",
+        "https://cf.cjdropshipping.com/e8123638-bb15-4cf4-abd2-a9e9444724c0.jpg",
+        "https://cf.cjdropshipping.com/2610c0e6-86e0-43e6-8892-2d5eb8c81c37.jpg",
+        "https://cf.cjdropshipping.com/05ad7efb-db30-4e38-8fc8-364979652029.jpg"
+      ],
+      "description": "Overview: Dual purpose: Universal stand for laptop/vertical storage rack for laptop. 30° angle, comfortable angle, no need for debugging. Super stable, there are no flexible contact points, so it will not shake. Scientific triangle, one-piece design, stronger load-bearing capacity. Pay attention to every detail. More non-slip silicone pads to protect the machine. Specification: Material: Aluminum alloy Product size: 22.5*21*8.5 cm Applicable models: notebook Line length: wireless Product weight: 400g color: Space Gray, Aurora Silver Package Content: Notebook stand x1",
+      "shipping": {
+        "logisticName": "LuWei Ordinary US",
+        "costUsd": 11,
+        "postageUsd": 11,
+        "days": "4-8"
+      },
+      "variants": [
+        {
+          "code": "rwgeoB",
+          "vid": "1422165216933842944",
+          "name": "Grey",
+          "cost": 8.06,
+          "price": 40.99,
+          "profit": 19.23,
+          "image": "https://cf.cjdropshipping.com/665d8912-571f-46f2-93b2-a2eb05c31a7c.jpg"
+        },
+        {
+          "code": "c2srFR",
+          "vid": "1422165216942231552",
+          "name": "Silver",
+          "cost": 6.1,
+          "price": 36.99,
+          "profit": 17.4,
+          "image": "https://cf.cjdropshipping.com/85b7f7bd-3708-4dc6-84af-c4d82d6270e7.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:01:32.586Z"
+    },
+    {
+      "pid": "5DB92F4C-EF47-4679-91AF-2E68A314AE7E",
+      "slug": "glasses-shape-ergonomic-laptop-stand-for-desk-aluminum-lapto-ae7e",
+      "title": "Glasses Shape Ergonomic Laptop Stand for Desk Aluminum Laptop Riser",
+      "keyword": "monitor stand",
+      "category": "Home & Garden, Furniture / Home Storage / Home Office Storage",
+      "image": "https://cf.cjdropshipping.com/20200820/2428314467310.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/20200820/2428314467310.jpg",
+        "https://cf.cjdropshipping.com/20200820/2236966389688.jpg",
+        "https://cf.cjdropshipping.com/20200820/934019063518.jpg",
+        "https://cf.cjdropshipping.com/20200820/644142989476.jpg",
+        "https://cf.cjdropshipping.com/20200820/2650618599664.jpg",
+        "https://cf.cjdropshipping.com/20200820/2428314467310.jpg"
+      ],
+      "description": "Overview: Foldable & Portable Design: The laptop stand can be used and folded instantly, without assembly. It is easy to store and convenient to take to everywhere. Ideal for home,office,on trip,coffee shop and more places. Aluminum Alloy & Anti-Slip: Made of aluminum alloy,the stand more sturdy and no wobble. With rubber pads on the surface and front lips to hold your laptop stable in place and maximum protect your device from any scratches and sliding. Best Heat Dissipation: Unique open design of the glasses frame,offers great air-ventilation and airflow,helps to cooling your laptop. Prevent your notebook from overheating,keep your laptop running in good condition and perform at relative high speed. Ergonomic Design: According to test,the 18°angle of laptop is the most comfortable position when typing. It elevate the laptop from 3.15 inches to 5.12 inches. That can improve your body posture and helps to relieve neck, back pain and eye strain. Widely Compatibility: Laptop stand is compatible with MacBook Air/Pro, Asus, Surface, Lenovo,Dell,HP,ASUS,Chromebook,Acer,iPad and more 10-16 inches laptops or tablets.The weight supports up to 22 lb (10kg), so you just need this stand to match with your laptop perfectly. Specifications: Material: Aluminum alloy + silicone Applicable models: compatible with tablet /16 inch notebooks Size: 19.85*6.15*1.25 Weight: 77g Package Content: 1 x Laptop Stand",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 5.69,
+        "postageUsd": 5.69,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "DA51al",
+          "vid": "4AB1F7BC-00E8-4DAA-B8B9-D9D938D4C5E6",
+          "name": "Black",
+          "cost": 6.44,
+          "price": 26.99,
+          "profit": 12.91,
+          "image": "https://cf.cjdropshipping.com/20200820/903156885916.jpg"
+        },
+        {
+          "code": "QcIbTt",
+          "vid": "A260FEF7-8995-40BE-BA1C-81577C142A48",
+          "name": "Grey",
+          "cost": 6.44,
+          "price": 26.99,
+          "profit": 12.91,
+          "image": "https://cf.cjdropshipping.com/20200820/934019063518.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:01:35.178Z"
+    },
+    {
+      "pid": "2610250310101636800",
+      "slug": "sculptural-aluminum-laptop-stand-ergonomic-portable-notebook-6800",
+      "title": "Sculptural Aluminum Laptop Stand Ergonomic Portable Notebook Riser For Desk Office Home Us",
+      "keyword": "monitor stand",
+      "category": "Computer & Office > Office Electronics > Computer Tablet Accessories",
+      "image": "https://cf.cjdropshipping.com/quick/product/f584a66d-7651-46a6-8cdd-8b6c6677ebbe.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/quick/product/f584a66d-7651-46a6-8cdd-8b6c6677ebbe.jpg",
+        "https://cf.cjdropshipping.com/quick/product/9c247315-6da5-4a20-a547-84d6e0707ef0.jpg",
+        "https://cf.cjdropshipping.com/quick/product/83b34fe8-f91d-4bdd-91ef-371dbca9e997.jpg",
+        "https://cf.cjdropshipping.com/quick/product/1d48b9bf-382f-4902-8aa4-9cea8f847c33.jpg",
+        "https://cf.cjdropshipping.com/quick/product/0a44c21c-2848-4c62-89b4-90b8751833f2.jpg",
+        "https://cf.cjdropshipping.com/quick/product/8a357406-26dc-4418-a709-d1dd8bb902bd.jpg"
+      ],
+      "description": "Product information: Overview: This laptop stand features a modern minimalist design combined with 3D printing technology, presenting a unique sculptural aesthetic. It serves not only as a practical office accessory but also as a desktop decoration, suitable for various modern office or home environments. Specification: Material: 3D Printed PLA Style: Modern Minimalist Color: Black, White, Red, Blue, Army Green, Pink Craft: 3D Printing Packing list: 1 x Laptop Stand",
+      "shipping": {
+        "logisticName": "LuWei Ordinary US",
+        "costUsd": 10.07,
+        "postageUsd": 10.07,
+        "days": "4-8"
+      },
+      "variants": [
+        {
+          "code": "-YfyYT",
+          "vid": "2610250310101638100",
+          "name": "Black",
+          "cost": 3.13,
+          "price": 28.99,
+          "profit": 13.73,
+          "image": "https://cf.cjdropshipping.com/quick/product/45a9f3be-2f1b-45b6-bb52-ab7d479a3ddf.jpg"
+        },
+        {
+          "code": "e-9SLb",
+          "vid": "2610250310101638101",
+          "name": "White",
+          "cost": 3.13,
+          "price": 28.99,
+          "profit": 13.73,
+          "image": "https://cf.cjdropshipping.com/quick/product/83b34fe8-f91d-4bdd-91ef-371dbca9e997.jpg"
+        },
+        {
+          "code": "ZX6LzJ",
+          "vid": "2610250310101638102",
+          "name": "Red",
+          "cost": 3.13,
+          "price": 28.99,
+          "profit": 13.73,
+          "image": "https://cf.cjdropshipping.com/quick/product/41ab96f5-84a2-4755-8f74-5c0dc4059101.jpg"
+        },
+        {
+          "code": "gFsktH",
+          "vid": "2610250310101638103",
+          "name": "Blue",
+          "cost": 3.13,
+          "price": 28.99,
+          "profit": 13.73,
+          "image": "https://cf.cjdropshipping.com/quick/product/1d48b9bf-382f-4902-8aa4-9cea8f847c33.jpg"
+        },
+        {
+          "code": "5BbfX5",
+          "vid": "2610250310101638104",
+          "name": "Army Green",
+          "cost": 3.13,
+          "price": 28.99,
+          "profit": 13.73,
+          "image": "https://cf.cjdropshipping.com/quick/product/0a44c21c-2848-4c62-89b4-90b8751833f2.jpg"
+        },
+        {
+          "code": "paKTWk",
+          "vid": "2610250310101638105",
+          "name": "Pink",
+          "cost": 3.13,
+          "price": 28.99,
+          "profit": 13.73,
+          "image": "https://cf.cjdropshipping.com/quick/product/1c48fa50-2b6a-460e-b899-2a3e0004eae0.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:01:42.938Z"
+    },
+    {
+      "pid": "2412031140471617500",
+      "slug": "laptop-folding-stand-desktop-riser-with-cooling-function-7500",
+      "title": "Laptop Folding Stand Desktop Riser With Cooling Function",
+      "keyword": "monitor stand",
+      "category": "Home, Garden & Furniture > Home Storage > Home Office Storage",
+      "image": "https://oss-cf.cjdropshipping.com/product/2024/12/03/11/be5d0ffb-c2c8-4565-b2d2-e5cbe6dab681_trans.jpeg",
+      "images": [
+        "https://oss-cf.cjdropshipping.com/product/2024/12/03/11/be5d0ffb-c2c8-4565-b2d2-e5cbe6dab681_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/12/03/11/09357fe2-8fa7-491a-b972-3b2b01258e45_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/12/03/11/c7d3f6fc-1ac4-41b8-8ffc-79fa12ac182c_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/12/03/11/077886de-b0e7-4dd2-9554-3410d06de6f8_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/12/03/11/bdcae720-7b8e-4581-9a37-93f244c21e7d_trans.jpeg",
+        "https://oss-cf.cjdropshipping.com/product/2024/12/03/11/be5d0ffb-c2c8-4565-b2d2-e5cbe6dab681_trans.jpeg"
+      ],
+      "description": "Product information: Accessory type: Other Color: baffle folding bracket-black, baffle folding bracket-light gray, baffle folding bracket-Brown Material: PU, microfiber, magnet Packing list: Laptop stand*1",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 7.54,
+        "postageUsd": 7.54,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "bH95tr",
+          "vid": "2412031140471617700",
+          "name": "Black",
+          "cost": 3.02,
+          "price": 22.99,
+          "profit": 10.7,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/12/03/11/be5d0ffb-c2c8-4565-b2d2-e5cbe6dab681_trans.jpeg"
+        },
+        {
+          "code": "2Nr4qF",
+          "vid": "2412031140471618000",
+          "name": "Light Gray",
+          "cost": 3.02,
+          "price": 22.99,
+          "profit": 10.7,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/12/03/11/c7d3f6fc-1ac4-41b8-8ffc-79fa12ac182c_trans.jpeg"
+        },
+        {
+          "code": "faHGbd",
+          "vid": "2412031140471618100",
+          "name": "Brown",
+          "cost": 3.02,
+          "price": 22.99,
+          "profit": 10.7,
+          "image": "https://oss-cf.cjdropshipping.com/product/2024/12/03/11/077886de-b0e7-4dd2-9554-3410d06de6f8_trans.jpeg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:01:48.218Z"
+    },
+    {
+      "pid": "6AEF9586-CAE8-402F-A811-0C55A2BA3FED",
+      "slug": "office-storage-rack-clip-computer-screen-table-desk-accessor-3fed",
+      "title": "Office Storage Rack Clip Computer Screen Table Desk Accessories Organizer for Shelf Home O",
+      "keyword": "desk organizer",
+      "category": "Home & Garden, Furniture / Home Storage / Home Office Storage",
+      "image": "https://cf.cjdropshipping.com/20200629/106735538084.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/20200629/106735538084.jpg",
+        "https://cf.cjdropshipping.com/20200629/32012703198667.jpg",
+        "https://cf.cjdropshipping.com/20200629/106735538084.jpg"
+      ],
+      "description": "Overview Features: Make full use of space ABS environmental protection material, safe and healthy. High-temperature resistance, no deformation, strong and durable. The two movable stands are perfectly compatible with all types of screens on the market. Stainless steel screw rust - proof, more solid. The surface of the dot convex design to increase friction. Prevent slipperily. Folding design, best utilize the space. Storage tool, suit to the office room. A new way to keep your office neat. Specification Product name: Screen Rack Product material: ABS Color: White Black Green Package Content 1*Screen Rack",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 6.05,
+        "postageUsd": 6.05,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "leqkr3",
+          "vid": "0ACFF6D1-FD10-4CA5-A2E4-0A574BE689A7",
+          "name": "Black",
+          "cost": 3.78,
+          "price": 21.99,
+          "profit": 10.48,
+          "image": "https://cf.cjdropshipping.com/20200629/1847022680920.jpg"
+        },
+        {
+          "code": "P_6hlb",
+          "vid": "73030B7B-5308-4D7D-B260-AA6EF487DE94",
+          "name": "White",
+          "cost": 3.78,
+          "price": 21.99,
+          "profit": 10.48,
+          "image": "https://cf.cjdropshipping.com/20200629/21238068681458.jpg"
+        },
+        {
+          "code": "TYtu_C",
+          "vid": "8152C886-41D2-4A6D-B321-CF9B049A2BC3",
+          "name": "Green",
+          "cost": 3.78,
+          "price": 21.99,
+          "profit": 10.48,
+          "image": "https://cf.cjdropshipping.com/20200629/430220092002.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:02:09.231Z"
+    },
+    {
+      "pid": "1407220813798707200",
+      "slug": "retro-wood-pen-holder-book-shape-desk-organizer-7200",
+      "title": "Retro Wood Pen Holder Book Shape Desk Organizer",
+      "keyword": "desk organizer",
+      "category": "Home & Garden， Furniture > Home Storage > Storage Bottles & Jars",
+      "image": "https://cf.cjdropshipping.com/f37952c2-803b-45be-86c5-2e1151cab0be.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/f37952c2-803b-45be-86c5-2e1151cab0be.jpg",
+        "https://cf.cjdropshipping.com/3bdfe1b7-a73f-4694-b066-72290d67745a.jpg",
+        "https://cf.cjdropshipping.com/9c6dcfce-8f6f-4b1d-a8a1-3801e59b6d98.jpg",
+        "https://cf.cjdropshipping.com/bd72328a-c624-49d0-baf6-dd5160af3341.jpg",
+        "https://cf.cjdropshipping.com/f37952c2-803b-45be-86c5-2e1151cab0be.jpg",
+        "https://cf.cjdropshipping.com/d8286d85-714f-41e9-acc4-9f263a4076b2.jpg"
+      ],
+      "description": "Product information: Material: high quality density board Craft: Purely handmade Category: Storage decoration ornaments Production process: Other Surface technology: other Decorative patterns: various Hanging form: ornaments Style: European Modeling: Abstract Applicable scenarios: Home Production method: handmade Packaging: carton packaging Packing list: Pen holderx1",
+      "shipping": {
+        "logisticName": "LuWei Ordinary US",
+        "costUsd": 9.65,
+        "postageUsd": 9.65,
+        "days": "4-8"
+      },
+      "variants": [
+        {
+          "code": "Ra2nN1",
+          "vid": "1407220816587919360",
+          "name": "small",
+          "cost": 6.14,
+          "price": 33.99,
+          "profit": 15.87,
+          "image": "https://cf.cjdropshipping.com/bd72328a-c624-49d0-baf6-dd5160af3341.jpg"
+        },
+        {
+          "code": "C9Hvk4",
+          "vid": "1407220816759885824",
+          "name": "Large",
+          "cost": 7.44,
+          "price": 36.99,
+          "profit": 17.41,
+          "image": "https://cf.cjdropshipping.com/d8286d85-714f-41e9-acc4-9f263a4076b2.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:02:19.471Z"
+    },
+    {
+      "pid": "1357616258413105152",
+      "slug": "linen-desk-storage-box-sundries-storage-case-organizer-case-5152",
+      "title": "Linen Desk Storage Box Sundries Storage Case Organizer Case",
+      "keyword": "desk organizer",
+      "category": "Home & Garden， Furniture > Home Storage > Home Office Storage",
+      "image": "https://cf.cjdropshipping.com/1612515787103.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/1612515787103.jpg",
+        "https://cf.cjdropshipping.com/1612515793799.jpg",
+        "https://cf.cjdropshipping.com/1612515793558.jpg",
+        "https://cf.cjdropshipping.com/1612515787103.jpg",
+        "https://cf.cjdropshipping.com/1612515793556.jpg",
+        "https://cf.cjdropshipping.com/1612515793568.jpg"
+      ],
+      "description": "Product information: Material: Non-woven fabric Color: orange,white,black,grey,green Material: Cotton sheets",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 7.05,
+        "postageUsd": 7.05,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "jW0BpC",
+          "vid": "1357616258446659584",
+          "name": "Orange",
+          "cost": 4.37,
+          "price": 24.99,
+          "profit": 11.73,
+          "image": "https://cf.cjdropshipping.com/1612515793576.jpg"
+        },
+        {
+          "code": "2bRkE4",
+          "vid": "1357616258446659585",
+          "name": "White",
+          "cost": 4.37,
+          "price": 24.99,
+          "profit": 11.73,
+          "image": "https://cf.cjdropshipping.com/1612515793531.jpg"
+        },
+        {
+          "code": "X8BDOW",
+          "vid": "1357616258446659586",
+          "name": "Black",
+          "cost": 4.37,
+          "price": 24.99,
+          "profit": 11.73,
+          "image": "https://cf.cjdropshipping.com/1612515793799.jpg"
+        },
+        {
+          "code": "vrZP5P",
+          "vid": "1357616258446659587",
+          "name": "Grey",
+          "cost": 4.37,
+          "price": 24.99,
+          "profit": 11.73,
+          "image": "https://cf.cjdropshipping.com/1612515793558.jpg"
+        },
+        {
+          "code": "XMePIn",
+          "vid": "1357616258446659588",
+          "name": "Green",
+          "cost": 4.37,
+          "price": 24.99,
+          "profit": 11.73,
+          "image": "https://cf.cjdropshipping.com/1612515793568.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:02:38.944Z"
+    },
+    {
+      "pid": "2604090049341626700",
+      "slug": "office-desk-multifunctional-stationery-solid-wood-pen-holder-6700",
+      "title": "Office Desk Multifunctional Stationery Solid Wood Pen Holder Organizer Box",
+      "keyword": "desk organizer",
+      "category": "Home, Garden & Furniture > Home Storage > Stationeries",
+      "image": "https://cf.cjdropshipping.com/quick/product/1f2e8e95-48c8-4bb0-98c8-4b67c0952c13.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/quick/product/1f2e8e95-48c8-4bb0-98c8-4b67c0952c13.jpg",
+        "https://cf.cjdropshipping.com/quick/product/41e1f8f6-c73e-4604-b775-8dc9da4b5537.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2026/07/21/08/0d3fbc75-d0f4-4994-b6b4-93f10559073a_trans.jpeg",
+        "https://cf.cjdropshipping.com/quick/product/7f840f5f-eb13-42d1-b888-c045e97aa18c.jpg",
+        "https://cf.cjdropshipping.com/quick/product/f4d91494-4893-4523-8868-dadc31a56b0b.jpg",
+        "https://cf.cjdropshipping.com/quick/product/1f2e8e95-48c8-4bb0-98c8-4b67c0952c13.jpg"
+      ],
+      "description": "Product information: Color: Two-tone pen holder Specifications: 100 mm × 200 mm × 100 mm Material: Wood Shape: Square Packing list: Pen Holder *1PC",
+      "shipping": {
+        "logisticName": "LuWei Ordinary US",
+        "costUsd": 11.49,
+        "postageUsd": 11.49,
+        "days": "4-8"
+      },
+      "variants": [
+        {
+          "code": "QthZ_E",
+          "vid": "2604090049341627200",
+          "name": "Double Pen Holder-100mmx200mmx100mm",
+          "cost": 10.78,
+          "price": 47.99,
+          "profit": 22.64,
+          "image": "https://cf.cjdropshipping.com/quick/product/7f840f5f-eb13-42d1-b888-c045e97aa18c.jpg"
+        },
+        {
+          "code": "SHhFuu",
+          "vid": "2607210840261625500",
+          "name": "D Style-190x109x100mm",
+          "cost": 14.58,
+          "price": 55.99,
+          "profit": 26.41,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/07/21/08/0d3fbc75-d0f4-4994-b6b4-93f10559073a_trans.jpeg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:02:44.503Z"
+    },
+    {
+      "pid": "2604130450251605400",
+      "slug": "sophisticated-creative-pen-holder-office-desk-stationery-org-5400",
+      "title": "Sophisticated Creative Pen Holder Office Desk Stationery Organizer Box",
+      "keyword": "desk organizer",
+      "category": "Home, Garden & Furniture > Home Storage > Home Office Storage",
+      "image": "https://oss-cf.cjdropshipping.com/product/2026/04/13/05/9b89263e-484f-4921-abf0-550d806a1650.jpg",
+      "images": [
+        "https://oss-cf.cjdropshipping.com/product/2026/04/13/05/9b89263e-484f-4921-abf0-550d806a1650.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2026/04/13/04/9d19934c-0c33-4bbf-8d92-1c694528fc18.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2026/04/13/04/9a930da2-4118-441e-876f-5c4495e24af1.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2026/04/13/05/9b89263e-484f-4921-abf0-550d806a1650.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2026/04/13/04/bc92b535-23bd-4f42-b84e-7975bab8fdf5.jpg",
+        "https://oss-cf.cjdropshipping.com/product/2026/04/13/04/17717b62-52e2-4e6f-b0fe-5f456af55f7c.jpg"
+      ],
+      "description": "Product information: Color: cream yellow cave stone pencil case, gold silk white cave stone pencil case, bamboo charcoal black hole stone pencil case Material: sandstone + stone Product Name: Cave Stone Storage Tube Packing list: Pen holder × 1",
+      "shipping": {
+        "logisticName": "LuWei Ordinary US",
+        "costUsd": 11.01,
+        "postageUsd": 11.01,
+        "days": "4-8"
+      },
+      "variants": [
+        {
+          "code": "FK5Pij",
+          "vid": "2604130450251605800",
+          "name": "Bamboo Charcoal Black",
+          "cost": 7.97,
+          "price": 40.99,
+          "profit": 19.31,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/04/13/04/17717b62-52e2-4e6f-b0fe-5f456af55f7c.jpg"
+        },
+        {
+          "code": "s3_4rG",
+          "vid": "2604130450251606100",
+          "name": "Cream Yellow",
+          "cost": 7.96,
+          "price": 40.99,
+          "profit": 19.32,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/04/13/04/bc92b535-23bd-4f42-b84e-7975bab8fdf5.jpg"
+        },
+        {
+          "code": "M2oi2W",
+          "vid": "2604130450251606500",
+          "name": "Golden Silk White",
+          "cost": 7.96,
+          "price": 40.99,
+          "profit": 19.32,
+          "image": "https://oss-cf.cjdropshipping.com/product/2026/04/13/04/9d19934c-0c33-4bbf-8d92-1c694528fc18.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:02:52.586Z"
+    },
+    {
+      "pid": "1571867707266977792",
+      "slug": "cell-phone-stand-desktop-holder-tablet-stand-mount-mobile-ph-7792",
+      "title": "Cell Phone Stand Desktop Holder Tablet Stand Mount Mobile Phone Desktop Tablet Holder Tabl",
+      "keyword": "tablet stand",
+      "category": "Phones & Accessories/Mobile Phone Accessories/Holders & Stands",
+      "image": "https://cf.cjdropshipping.com/69b50271-2fa8-46cb-9e57-adf56b31b1b9.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/69b50271-2fa8-46cb-9e57-adf56b31b1b9.jpg",
+        "https://cf.cjdropshipping.com/de3b4477-79d8-4081-a88d-a5c18bbbeed0.jpg",
+        "https://cf.cjdropshipping.com/d1a3aa16-f160-4eba-8212-faa964bc5296.jpg",
+        "https://cf.cjdropshipping.com/41127c5d-220a-4678-9df3-7e42da69f17f.jpg",
+        "https://cf.cjdropshipping.com/d339b801-bd0c-4b9d-bf6f-511b40b4ff04.jpg",
+        "https://cf.cjdropshipping.com/6ed017b3-2c1c-432a-bf75-6bdc432df89c.jpg"
+      ],
+      "description": "Exquisite Workmanship Durable aluminum body, smooth edge, surface polishing process, this cell phone stand can hold your device steadily. Considerate Design Rubber pads and cusions will protect your device from scratches and sliding. Ergonomic design offers a fabulous viewing when using Face-time and watching films. Reserving Charging Port It's equally stable with charging port and Volume buttons accessible in either landscape or portrait mode while your phone in the holder, easier to use. Cell Phone Stand Desktop Holder Tablet Stand Mount Mobile Phone iPad iPhone USA Features: - Both suitable for mobile phone and tablets. - Easy and simple to storage, no occupy too much space. - Anti-slip silicone cushion to prevent your cellphones from being scratches. - Sturdy stand frees your hand and makes it easy to watch movie & read emails. - Ideal for watching videos, reading, video recording, or simply browsing the web. - Increase height design, conforms with ergonomics principle, well protect the cervical spine and neck. Case-friendly: The hook width of this desk phone stand is 16mm, It can support your phone with the case on,Never hurt your phone or tablet: sturdy cell phone stand, non-slip silicone design, will Never hurt your phone or tablet Universal Compatibility: Compatible with all 4-10.5inch devices Specifications: Material: PC+Silicone Package included: 1 x Phone holder",
+      "shipping": {
+        "logisticName": "Yunexpress CN to US",
+        "costUsd": 3,
+        "postageUsd": 3,
+        "days": "6-12"
+      },
+      "variants": [
+        {
+          "code": "CUdAJK",
+          "vid": "1571867707342475264",
+          "name": "White",
+          "cost": 8.98,
+          "price": 25.99,
+          "profit": 12.12,
+          "image": "https://cf.cjdropshipping.com/de3b4477-79d8-4081-a88d-a5c18bbbeed0.jpg"
+        },
+        {
+          "code": "nWwYxL",
+          "vid": "1571867707342475265",
+          "name": "Black",
+          "cost": 8.98,
+          "price": 25.99,
+          "profit": 12.12,
+          "image": "https://cf.cjdropshipping.com/e0618c9f-de9c-433b-b908-6ea691113a7a.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:03:18.642Z"
+    },
+    {
+      "pid": "1384842421128531968",
+      "slug": "mini-folding-bluetooth-keyboard-wireless-keypad-support3-dev-1968",
+      "title": "Mini Folding Bluetooth Keyboard Wireless Keypad Support3 Devices With Stand Rechargeable F",
+      "keyword": "tablet stand",
+      "category": "Home & Garden， Furniture > Home Storage > Home Office Storage",
+      "image": "https://cf.cjdropshipping.com/1619006863837.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/1619006863837.jpg",
+        "https://cf.cjdropshipping.com/1619006863834.jpg",
+        "https://cf.cjdropshipping.com/62c3169b-117f-4ba9-858a-91b0ebf47e9f.jpg",
+        "https://cf.cjdropshipping.com/1619006863839.jpg",
+        "https://cf.cjdropshipping.com/1619006863837.jpg",
+        "https://cf.cjdropshipping.com/1619006863832.jpg"
+      ],
+      "description": "Overview: 1. Mini Bluetooth wireless keyboard with Hiden stands to hold and prop up your device, can use your tablets and smartphones at an ideal viewing angle. 2. Can connect 3 Bluetooth devices (Enough memory for three separate Bluetooth devices), which gives you the better experience 3. Strong Compatibility and Stability: Supports and Switch easily to three Major Operating System Devices 4. Aluminum Alloy Housing with Stand: Unlike other similar design plastic keyboards, this Bluetooth keyboard housing is made of ALUMINUM ALLOY makes it smooth and luxurious. 5. Portable Design: Open Size:202.5* 89.2*5.5 mm\", Closed Size: 202.5 x 46.51 mm, Convenient to carry in your pocket/Backpack/Messenger bag/Cases. Travel 6. Comfortable Keys: This Ultra-thin keyboard provides you with a very natural and pleasing typing experience. More than 50 hours of effective usage time for Every full charging Product Information: Applicable models: general Number of keys: 60 (keys) Interface: Bluetooth Whether to support plug and play: not supported Connection with computer: Bluetooth Is there a multimedia function key: Yes Shortcut key: Yes With or without handrest: No Waterproof function: does not support waterproof Key technology: X architecture Material: Metal + ABS Color: silver white, black gray Size Information: Packing list: Folding keyboard*1",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 10.72,
+        "postageUsd": 10.72,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "lGo9xg",
+          "vid": "1384842422479097856",
+          "name": "White-USB",
+          "cost": 24.71,
+          "price": 75.99,
+          "profit": 35.97,
+          "image": "https://cf.cjdropshipping.com/1619006863839.jpg"
+        },
+        {
+          "code": "cXMf6t",
+          "vid": "1384842422491680768",
+          "name": "Black-USB",
+          "cost": 24.71,
+          "price": 75.99,
+          "profit": 35.97,
+          "image": "https://cf.cjdropshipping.com/1619006863834.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:03:21.320Z"
+    },
+    {
+      "pid": "0C0F6EA8-08FD-4AFC-8EEC-60D8FFDB6346",
+      "slug": "folding-lifting-desktop-notebook-tablet-computer-stand-6346",
+      "title": "Folding Lifting Desktop Notebook Tablet Computer Stand",
+      "keyword": "tablet stand",
+      "category": "Computer & Office / Office Electronics / Office & School Supplies",
+      "image": "https://cf.cjdropshipping.com/20200305/413401109282.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/20200305/413401109282.jpg",
+        "https://cf.cjdropshipping.com/20200305/413401109282.jpg",
+        "https://cf.cjdropshipping.com/20200305/5309619128343.jpg",
+        "https://cf.cjdropshipping.com/20200305/2366341930493.jpg",
+        "https://cf.cjdropshipping.com/20200305/1781603660177.jpg",
+        "https://cf.cjdropshipping.com/20200305/9537155585233.jpg"
+      ],
+      "description": "Specification: Color: Silver, black Size: 24x17x20cm Fold size: 24x5x2cm Item type: Adjustable folding laptop stand Suit: For 11 - 17 inch laptop and tablet Function: Laptop heightening bracket and cooling pad Feature: 1. Portable and foldable 2. Adjustable view angle 3. Hollow bottom heat dissipation 4. Non-Slip silicone Package 1* Laptop stand",
+      "shipping": {
+        "logisticName": "LuWei Ordinary US",
+        "costUsd": 10.76,
+        "postageUsd": 10.76,
+        "days": "4-8"
+      },
+      "variants": [
+        {
+          "code": "tCvLcp",
+          "vid": "101C67C3-FD13-4D31-B042-2E57A3710319",
+          "name": "Silver-Q1pc",
+          "cost": 11.22,
+          "price": 46.99,
+          "profit": 21.98,
+          "image": "https://cf.cjdropshipping.com/20200305/413401109282.jpg"
+        },
+        {
+          "code": "hJVn8n",
+          "vid": "63ABD8F2-9683-4DDB-8ACA-06208E5A4E5E",
+          "name": "Black-Q1pc",
+          "cost": 10.89,
+          "price": 46.99,
+          "profit": 22.31,
+          "image": "https://cf.cjdropshipping.com/2046/1967859138279.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:03:24.014Z"
+    },
+    {
+      "pid": "1729723634354638848",
+      "slug": "laptop-phone-holder-adjustable-laptop-side-mount-clip-magnet-8848",
+      "title": "Laptop Phone Holder, Adjustable Laptop Side Mount Clip, Magnetic Laptop Monitor Mount, Com",
+      "keyword": "tablet stand",
+      "category": "Phones & Accessories/Mobile Phone Accessories/Holders & Stands",
+      "image": "https://cf.cjdropshipping.com/679f3121-b2a5-4252-81d9-ec1d6cddb53c.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/679f3121-b2a5-4252-81d9-ec1d6cddb53c.jpg",
+        "https://cf.cjdropshipping.com/359b0b66-9cee-4663-aab4-26b7f1418c34.jpg",
+        "https://cf.cjdropshipping.com/31d83408-fd82-4c4d-9594-b68ff9022dbc.jpg",
+        "https://cf.cjdropshipping.com/dca14343-10c7-4287-86ce-59d718af4c2b.jpg",
+        "https://cf.cjdropshipping.com/bec6d258-5251-4379-8614-50598e748b63.jpg",
+        "https://cf.cjdropshipping.com/4a53d258-e7a3-416c-aa87-d824401f673a.jpg"
+      ],
+      "description": "✔️New Upgraded Laptop Phone Holder -- Smartphone mounts for Laptop or desktop monitor. Fitting for all kinds of flat computer displays, easily view text messages or answer calls at work, enjoying dual screen at the same time, improve office efficiency. ✔️Magnetic Expansion Bracket -- It can not only Hold your cell phone to monitor or laptop to get a multi-display computing experience, extend your screen, increase your productivity, and Perform multitasking. Even if the phone is in silent mode, you will not miss any important information. ✔️Easy to Use -- Phone holder for computer monitor uses a magnetic design, which can firmly adsorb the mobile phone next to the laptop or display. It is very simple to install, carry, and use. Easily perform multiple tasks between phone and laptop without picking up the phone. ✔️Widely Compatibility -- Foldable Phone Stand Universal Compatible with 4-8 inches Smartphones. Also, you can use it as a headphone hanger to eliminate desk clutter. Especially suitable for office or video conferences.",
+      "shipping": {
+        "logisticName": "Yunexpress CN to US",
+        "costUsd": 3,
+        "postageUsd": 3,
+        "days": "6-12"
+      },
+      "variants": [
+        {
+          "code": "O3JaIC",
+          "vid": "1729723634413359104",
+          "name": "Black",
+          "cost": 7.341,
+          "price": 22.99,
+          "profit": 10.92,
+          "image": "https://cf.cjdropshipping.com/359b0b66-9cee-4663-aab4-26b7f1418c34.jpg"
+        },
+        {
+          "code": "mlh8fR",
+          "vid": "1729723634413359105",
+          "name": "Silver",
+          "cost": 7.341,
+          "price": 22.99,
+          "profit": 10.92,
+          "image": "https://cf.cjdropshipping.com/d4be040a-e1dd-4ac2-9fe2-bdf27fd22f3c.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:03:26.737Z"
+    },
+    {
+      "pid": "4F449B7E-311B-4091-B6EE-B525E98E005E",
+      "slug": "mobile-phone-tablet-stand-005e",
+      "title": "Mobile phone tablet stand",
+      "keyword": "tablet stand",
+      "category": "Phones & Accessories / Mobile Phone Accessories / Holders & Stands",
+      "image": "https://cf.cjdropshipping.com/20200411/2542550117388.jpg",
+      "images": [
+        "https://cf.cjdropshipping.com/20200411/2542550117388.jpg",
+        "https://cf.cjdropshipping.com/20200411/2542550117388.jpg",
+        "https://cf.cjdropshipping.com/20200411/1190278155991.jpg",
+        "https://cf.cjdropshipping.com/20200411/387227066020.jpg",
+        "https://cf.cjdropshipping.com/20200411/2171933158642.jpg",
+        "https://cf.cjdropshipping.com/20200411/2133037344641.jpg"
+      ],
+      "description": "Type: Lazy bracket",
+      "shipping": {
+        "logisticName": "CJPacket SP Sensitive",
+        "costUsd": 7.08,
+        "postageUsd": 7.08,
+        "days": "7-13"
+      },
+      "variants": [
+        {
+          "code": "n6YKoH",
+          "vid": "93B6585B-307B-4401-AE07-DD3CAEF50F49",
+          "name": "Black",
+          "cost": 3.36,
+          "price": 22.99,
+          "profit": 10.82,
+          "image": "https://cf.cjdropshipping.com/20200411/2542550117388.jpg"
+        },
+        {
+          "code": "LtzoFY",
+          "vid": "B5977771-4F24-4B29-82C3-3D1D6A177110",
+          "name": "White",
+          "cost": 3.36,
+          "price": 22.99,
+          "profit": 10.82,
+          "image": "https://cf.cjdropshipping.com/20200411/2133037344641.jpg"
+        }
+      ],
+      "updatedAt": "2026-12-17T04:03:31.968Z"
     }
   ]
 }
