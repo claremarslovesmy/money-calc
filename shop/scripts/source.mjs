@@ -15,6 +15,7 @@ const out = [];
 const firstPart = (str) => String(str || '').split(/[;,]/)[0].trim();
 const days = (aging) => Math.max(...String(aging || '99').split('-').map(Number).filter(Number.isFinite));
 
+const num = (x) => (Number.isFinite(Number(x)) ? Number(x) : 0);
 const titles = new Set();
 // Words are compared without a plural ending, so "pets" is caught by "pet" and "earbuds" by "earbud".
 const stem = (x) => (x.length > 3 ? x.replace(/(es|s)$/, '') : x);
@@ -58,7 +59,10 @@ for (const n of cfg.niche) {
       const variants = (d.variants || []).filter((v) => v.variantSellPrice > 0).slice(0, 8);
       if (!variants.length) continue;
       const fr = (await cj.freight(cfg.shipFrom, cfg.shipTo, variants[0].vid)) || [];
+      // CJ lists US taxes and customs clearance next to the postage; what we pay is all of them together.
+      const shipCost = (f) => Math.max(num(f.totalPostageFee), num(f.logisticPrice) + num(f.taxesFee) + num(f.clearanceOperationFee));
       const opt = fr.filter((f) => days(f.logisticAging) <= s.maxShippingDays)
+        .map((f) => ({ ...f, postageOnly: num(f.logisticPrice), logisticPrice: Math.round(shipCost(f) * 100) / 100 }))
         .sort((a, b) => a.logisticPrice - b.logisticPrice)[0];
       if (!opt || opt.logisticPrice > (s.maxShipUsd ?? Infinity)) continue;
       const vs = variants.map((v) => {
@@ -80,7 +84,7 @@ for (const n of cfg.niche) {
         title: cleanTitle(d.productNameEn), keyword: kw, category: d.categoryName || kw,
         image: d.bigImage || item.bigImage, images: [d.bigImage, ...images].filter(Boolean).slice(0, 6),
         description: desc.slice(0, 1500),
-        shipping: { logisticName: opt.logisticName, costUsd: opt.logisticPrice, days: opt.logisticAging },
+        shipping: { logisticName: opt.logisticName, costUsd: opt.logisticPrice, postageUsd: opt.postageOnly, days: opt.logisticAging },
         variants: vs, updatedAt: new Date().toISOString(),
       });
       seen.add(item.id); taken++;
