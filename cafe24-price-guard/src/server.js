@@ -8,6 +8,7 @@ import { createClient, authorizeUrl, isValidMallId } from './cafe24.js';
 import { scanAll, scanMall, planOf, syncPayments, PLAN, PRICE } from './scan.js';
 import { DEFAULT_SETTINGS } from './rules.js';
 import { createResendNotifier } from './mail.js';
+import { legalPages } from './legal.js';
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -56,7 +57,8 @@ ${changes.length ? `<table><tr><th>시각</th><th>상품번호</th><th>항목</t
 <label>이만큼 이상 오르면 알림 (%) <input type="number" name="risePct" min="50" max="5000" value="${esc(s.risePct)}"></label>
 <label>이 금액 미만이면 알림 (원) <input type="number" name="minPrice" min="0" value="${esc(s.minPrice)}"></label>
 <label><input type="checkbox" name="checkBelowCost" ${s.checkBelowCost ? 'checked' : ''}> 판매가가 공급가보다 낮으면 알림</label>
-<button>저장</button></form>`);
+<button>저장</button></form>
+<p class="muted"><a href="/privacy">개인정보처리방침</a> · <a href="/terms">이용약관</a></p>`);
 }
 
 const clamp = (v, lo, hi, d) => { const n = Number(v); return Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : d; };
@@ -83,6 +85,13 @@ export function createApp({ store, client, config, notify, now = () => new Date(
     try {
       const url = new URL(req.url, 'http://localhost');
       const route = `${req.method} ${url.pathname}`;
+
+      if (route === 'GET /privacy' || route === 'GET /terms') {
+        const legal = legalPages({ operator: config.operator, contact: config.contact });
+        const doc = route === 'GET /privacy' ? legal.privacy : legal.terms;
+        return send(res, 200, page(doc.title, `<h1>${esc(doc.title)}</h1><p class="muted">가격 실수 지킴이 · 시행일 ${esc(legal.updated)}</p>` +
+          doc.body.map(([h, t]) => `<h2>${esc(h)}</h2><p>${esc(t)}</p>`).join('')));
+      }
 
       if (route === 'GET /healthz') return send(res, 200, 'ok', { 'Content-Type': 'text/plain' });
 
@@ -179,6 +188,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     redirectUri: need('APP_BASE_URL').replace(/\/$/, '') + '/oauth/callback',
     sessionSecret: need('SESSION_SECRET'),
     cronSecret: need('CRON_SECRET'),
+    operator: process.env.OPERATOR_NAME,
+    contact: process.env.CONTACT_EMAIL,
   };
   const store = openStore(process.env.DB_PATH ?? './data.sqlite', { tokenSecret: need('TOKEN_SECRET') });
   const client = createClient({ clientId: config.clientId, clientSecret: need('CAFE24_CLIENT_SECRET') });

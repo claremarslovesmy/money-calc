@@ -97,3 +97,17 @@ test('유료 전환 흐름', async () => {
     assert.equal((await get('/app/upgrade')).status, 500);
   } finally { server.close(); }
 });
+
+test('개인정보처리방침과 이용약관 화면', async () => {
+  const { store, client } = setup();
+  const config = { clientId: 'cid', redirectUri: 'https://app.example/oauth/callback', sessionSecret: 'ss', cronSecret: 'cs', operator: '<b>상점</b>', contact: 'help@example.com' };
+  const server = http.createServer(createApp({ store, client, config })).listen(0);
+  const base = `http://127.0.0.1:${server.address().port}`;
+  try {
+    const p = await (await fetch(base + '/privacy')).text();
+    assert.match(p, /고객 정보와 주문 정보를 수집하지 않습니다/);
+    assert.match(p, /help@example\.com/);
+    assert.ok(!p.includes('<b>상점</b>'));
+    assert.match(await (await fetch(base + '/terms')).text(), /카페24 앱 결제/);
+  } finally { server.close(); }
+});
