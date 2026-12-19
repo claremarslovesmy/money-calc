@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:35:34.565Z",
+  "updatedAt": "2026-12-19T19:28:00.918Z",
   "fee": 0.136,
   "perOrder": 0.4,
   "items": [
@@ -1516,54 +1516,6 @@
       "shipDays": "7-13"
     },
     {
-      "pid": "E150EF9F-DBB9-44BB-BD43-E8B0C34EF400",
-      "vid": "2A0FD04C-2CF5-45F2-A771-48B2C564F56F",
-      "sku": "KVtnyx",
-      "title": "LEING FST Virtual Laser Keyboard Bluetooth Wireless Projector Phone Keyboard For Computer",
-      "variant": "Small keyboard",
-      "keyword": "bluetooth keyboard",
-      "landedUsd": 9.37,
-      "ebayPriceUsd": 15.99,
-      "profitUsd": 4.05,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "E150EF9F-DBB9-44BB-BD43-E8B0C34EF400",
-      "vid": "3917C410-A562-42AC-A68F-79130E382BAF",
-      "sku": "LjUm6U",
-      "title": "LEING FST Virtual Laser Keyboard Bluetooth Wireless Projector Phone Keyboard For Computer",
-      "variant": "Black mouse",
-      "keyword": "bluetooth keyboard",
-      "landedUsd": 11.16,
-      "ebayPriceUsd": 18.99,
-      "profitUsd": 4.85,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "E150EF9F-DBB9-44BB-BD43-E8B0C34EF400",
-      "vid": "A41E5D8C-FC96-480F-9647-4E29F472E0B8",
-      "sku": "yz2N7Z",
-      "title": "LEING FST Virtual Laser Keyboard Bluetooth Wireless Projector Phone Keyboard For Computer",
-      "variant": "Two fold keyboard",
-      "keyword": "bluetooth keyboard",
-      "landedUsd": 12.21,
-      "ebayPriceUsd": 19.99,
-      "profitUsd": 4.66,
-      "shipDays": "7-13"
-    },
-    {
-      "pid": "E150EF9F-DBB9-44BB-BD43-E8B0C34EF400",
-      "vid": "B328523B-EF1B-4602-8A1F-2BCEF80F022F",
-      "sku": "jaXx9O",
-      "title": "LEING FST Virtual Laser Keyboard Bluetooth Wireless Projector Phone Keyboard For Computer",
-      "variant": "Three fold keyboard",
-      "keyword": "bluetooth keyboard",
-      "landedUsd": 20.3,
-      "ebayPriceUsd": 30.99,
-      "profitUsd": 6.08,
-      "shipDays": "7-13"
-    },
-    {
       "pid": "1543819570610450432",
       "vid": "1543819570639810560",
       "sku": "QP1V80",
@@ -1657,6 +1609,18 @@
       "landedUsd": 26.59,
       "ebayPriceUsd": 39.99,
       "profitUsd": 7.56,
+      "shipDays": "7-13"
+    },
+    {
+      "pid": "94A2059B-2487-48F5-80BC-279CC1CAD33D",
+      "vid": "A6FA0825-8CB5-426A-A1E4-4274229A8C21",
+      "sku": "XIYFmp",
+      "title": "Bluetooth folding silicone keyboard Foldable silicone Bluetooth keyboard waterproof wirele",
+      "variant": "Black",
+      "keyword": "bluetooth keyboard",
+      "landedUsd": 21.05,
+      "ebayPriceUsd": 31.99,
+      "profitUsd": 6.19,
       "shipDays": "7-13"
     },
     {
