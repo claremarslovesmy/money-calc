@@ -21,7 +21,7 @@ window.SITE = {
   tossApps: [
     { live: true, name: "매일 돈 상식 퀴즈", desc: "하루 5문제로 쌓는 생활 속 돈 상식" },
     { live: true, name: "돈 궁합 테스트", desc: "친구와 보는 16가지 돈 성향 궁합" },
-    { live: false, name: "오늘의 재물운", desc: "매일 바뀌는 나의 돈 운세" },
+    { live: true, name: "오늘의 재물운", desc: "매일 바뀌는 나의 돈 운세" },
     { live: false, name: "내 연봉 몇 등", desc: "직장인 중 내 연봉 순위 확인" }
   ]
 };
